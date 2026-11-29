@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:30:09.031Z",
+  "generatedAt": "2026-11-29T02:33:29.527Z",
   "futures": {
     "secid": "225.lc2701",
     "name": "碳酸锂2701",
@@ -2542,19 +2542,12 @@
         "price": 84600,
         "changePct": 0.28,
         "volume": 7646
-      },
-      {
-        "contract": "lc2702",
-        "name": "碳酸锂2702",
-        "price": 83340,
-        "changePct": 1.39,
-        "volume": 1976
       }
     ]
   },
   "spot": {
     "price": 84350,
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "dayPct": -2.03,
     "monthPct": -15.69,
     "yearPct": -10.03,
@@ -106817,8 +106810,8 @@
     },
     {
       "label": "现货参考",
-      "ok": false,
-      "message": "Spot source unavailable: HTTP 401"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "新闻",
