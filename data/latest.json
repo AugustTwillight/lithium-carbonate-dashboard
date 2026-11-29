@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:33:29.527Z",
+  "generatedAt": "2026-11-29T11:26:31.131Z",
   "futures": {
     "secid": "225.lc2701",
     "name": "碳酸锂2701",
@@ -106489,6 +106489,20 @@
   ],
   "news": [
     {
+      "id": "3323412150",
+      "title": "【碳酸锂周报】宽松预期下锂价破位下跌，矿端负反馈初现 - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRHV6T2lQbjBiWXV2aXFLdEJKb3p6UTFueWdGVUFDcTRxZjlLbm8xdTAtOGRvWlJNMG9rQVRLOVdnRkJzNGl3QW9iT3VNWmllVDFSeFBGWG9SUURibXNqQjctenh4a0lUVldaTVlERkJxNzl1cFNycGFGalZHRGJ2Z1I4VzBtVHRYdUE?oc=5",
+      "pubDate": "2026-11-28 13:48:52",
+      "author": "新浪财经",
+      "summary": "【碳酸锂周报】宽松预期下锂价破位下跌，矿端负反馈初现 新浪财经",
+      "lang": "zh",
+      "source": "新浪财经",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": -0.3333333333333333
+    },
+    {
       "id": "2391950424",
       "title": "Lithium Price Outlook as Sellers Target 80,000 Yuan After Failed Recovery - Brave New Coin",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXlkQno5NjhrR3VzRm10T0NjRV81c1NjMzc2TE93NmRyTng3TFduN21taGc5WGhwMXJDaHBtdVBGZW5GbHJma3FSeHVQb2p0WHVXOVJKZS03Qmw1Zk9iQWJ0RTEydzc1OHRTRVVMNXNSeGQwdlBheFl4RFF0VXJiLXJJcHR2RFRVMW1oTW9kLUwwMFM5LTcweU9TdW9FcC1CdHV3eEpSVUJoZw?oc=5",
@@ -106503,34 +106517,6 @@
       "sentiment": 0
     },
     {
-      "id": "2864750502",
-      "title": "Brazil spodumene falls to $1,105/t as lithium carbonate slips below cost - Shanghai Metals Market",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONWlsN1BqbERjRzF6RnNOMzhBWGNSbVpDY0JnOXZrX0NSVTVrcnFKWjBfRGtMSzVYemdEYzdVeWxBNlJpRXVBbWtvVGY0VnBlSFZGUVdSNHVBUFJuaGVNTWctZUxtR2YxYTI4aHIxMUhlZWZjY3FXT0lCWUNLQXpYMXFoRzBpWVBJSHhEM3lrdEpaOWQ4TnhRendRUk1BazFyZnV0TmtTQlM3T3JLY29HQWk4ZHp2QnBlbHl5R09fdWNfWkdWek1aVk5BcUlLV2tUNTFMZlBvV19aREYx?oc=5",
-      "pubDate": "2026-11-27 19:45:00",
-      "author": "Shanghai Metals Market",
-      "summary": "Brazil spodumene falls to $1,105/t as lithium carbonate slips below cost Shanghai Metals Market",
-      "lang": "en",
-      "source": "Shanghai Metals Market",
-      "categories": [
-        "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3656116550",
-      "title": "氢氧化锂期货首日成交53.3亿元 - 新浪财经_金融信息服务商",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wcXlsVjhaMkpON3dnZl9OYm5WNW5zdlZYYzhLQWhlMUl5YnRONFFaTGc5cTBrMElvWW5iNWduUkJnYm1TYUZ6OTk4Nk8zN3ljbEh2NktfYkIxbU9iblZCVEF0WmthV0NUcEdSc00zLWJfdHZWMDBfdg?oc=5",
-      "pubDate": "2026-11-27 13:30:00",
-      "author": "新浪财经_金融信息服务商",
-      "summary": "氢氧化锂期货首日成交53.3亿元 新浪财经_金融信息服务商",
-      "lang": "zh",
-      "source": "新浪财经_金融信息服务商",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
       "id": "1369637879",
       "title": "碳酸锂价格创年内新低，天齐锂业拟77.93亿元关联收购锂矿资产 - 虎嗅网",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPV2g3a04yU09vNE5LdVcxNjc3UC1aX0JWbmdtWVd2Wlc5ZE5aZW4tRi1SQU9zUmQydmFGdnhueHE5blMtOXVsVVhJaXh3U0xXR3VlVQ?oc=5",
@@ -106539,34 +106525,6 @@
       "summary": "碳酸锂价格创年内新低，天齐锂业拟77.93亿元关联收购锂矿资产 虎嗅网",
       "lang": "zh",
       "source": "虎嗅网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3746390411",
-      "title": "广期所发布关于调整多晶硅期货相关合约交易限额的通知 - 上海有色金属网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZU9IZmdETExCX21aSjhjZC1XWE5ESGtHT1RpQzdZWDdaX003MVNlOF92a0xTNFNreGRRTEN1RDhUNHE2d0VHTkhQYkN2NlBRSEdJdDZtNkQyT1ZKVnlTUVloZFNtZl9lQU04NDlpN3BLQQ?oc=5",
-      "pubDate": "2026-11-27 11:04:05",
-      "author": "上海有色金属网",
-      "summary": "广期所发布关于调整多晶硅期货相关合约交易限额的通知 上海有色金属网",
-      "lang": "zh",
-      "source": "上海有色金属网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2860437684",
-      "title": "氢氧化锂期货和期权在广期所上市 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUUw2V0pUamtYQnpJNV9XQWY4bVVNQTY0OHV3a0VUb3NmNGEzdFJ1aUllRjF5X2Uta21BZ0o4MVJ6emtUVnFkREZ1dVJmWWo3Q1NrNGdKeG0tem16WEQtUnBoOVlLMFMzTFpjcGtRakFYUVFEdEwyNlpjd1J4anFfUlFDQlFlMWhiTV9BeQ?oc=5",
-      "pubDate": "2026-11-27 10:24:51",
-      "author": "Sohu",
-      "summary": "氢氧化锂期货和期权在广期所上市 Sohu",
-      "lang": "zh",
-      "source": "Sohu",
       "categories": [
         "demand"
       ],
@@ -106615,20 +106573,6 @@
       "sentiment": 0
     },
     {
-      "id": "3022700938",
-      "title": "西藏矿业：对扎布耶二期的碳酸锂工艺及部分科研项目进行了论证_公司新闻 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TUDVPLVB6dmRYaWV2eUsxbzZwSmI3dU9SY2lWeHBnMUg5Ym95SWo4bmhWY1ctc09USGt4WVhLdlNtR3RtVjA2dnNVU0o3aTRoUUljc1g2cXhiWjduSVktQg?oc=5",
-      "pubDate": "2026-11-27 08:30:25",
-      "author": "证券之星",
-      "summary": "西藏矿业：对扎布耶二期的碳酸锂工艺及部分科研项目进行了论证_公司新闻 证券之星",
-      "lang": "zh",
-      "source": "证券之星",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
       "id": "1805039420",
       "title": "10月电池材料进出口数据出炉 碳酸锂进口增超30% 其他环节如何【SMM专题】 - 同花顺财经",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zd1dEVWtfcXl6VWNDTkNVcVpHRTMzS19jSjN6b0RzM2cwLUVJbFQ0UlFjZDdac0piSG1IdTJMMU04ZUN3d200Slg0eW0wamx4YUZBeTU3YjJwVGhic1E?oc=5",
@@ -106658,14 +106602,84 @@
       "sentiment": 0
     },
     {
+      "id": "189301140",
+      "title": "Lithium Carbonate Prices Hit 2024 New Low | Tianqi Lithium Acquires Mining Asset for Over 6.8 Billion Yuan - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1eHJrRUpTTHlBam1KaXdvbjlEQ2N1alpoVy1TOEVTdXF2andjd3RGc2dLZ2JRdG05U1hVLWluZklHR1oySzZ2dTAtQThrak9jWThn?oc=5",
+      "pubDate": "2026-11-26 09:14:47",
+      "author": "36Kr",
+      "summary": "Lithium Carbonate Prices Hit 2024 New Low | Tianqi Lithium Acquires Mining Asset for Over 6.8 Billion Yuan 36Kr",
+      "lang": "en",
+      "source": "36Kr",
+      "categories": [
+        "supply"
+      ],
+      "sentiment": 0
+    },
+    {
       "id": "2606341733",
       "title": "广期所氢氧化锂期货正式上市，新能源金属板块再添避险工具 - 21财经",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUpqQ0d2UHRsVUk1TVF0bzJLLURndFdzUy1jM3IzWGF5a2Jtdms5UlFqUjM2R0hBTWpueTB5TUlJREdVQ0J4WUQ4TE91MDdJcHJvV2w1T2VFSHZIXzlHdFhvVk5jakdnLTZzMnJxLTNqendFQVE4QUsyZDIyXzRva1Uyb3RVOXZhTGtaQUQxTQ?oc=5",
-      "pubDate": "2026-11-26 07:29:21",
+      "pubDate": "2026-11-26 07:29:00",
       "author": "21财经",
       "summary": "广期所氢氧化锂期货正式上市，新能源金属板块再添避险工具 21财经",
       "lang": "zh",
       "source": "21财经",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "4211175763",
+      "title": "Silicon, Lithium Carbonate and Germanium: China’s Mineral Sourcing, 2020–2025 - The China-Global South Project",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkpYZnFIMGx0NlV0eVd2REZhQmh3RDZkMzg3QWtEcGIwMWRsblJrRnJtLW94MU14YnlPZEF6aENPQmVyVUJ0blJvUUJ6ZDgwWWU4YUFXaHhUSXRxb1J0NDl5eTdyMkszMGx1RjFOYkhydFlJTXJLc2FqUVZWT3hEUUhoZHpEOXBqVHE1WnVqYmJaR3dtTG1QTHFFUy1kZHBv?oc=5",
+      "pubDate": "2026-11-26 06:14:16",
+      "author": "",
+      "summary": "Silicon, Lithium Carbonate and Germanium: China’s Mineral Sourcing, 2020–2025 The China-Global South Project",
+      "lang": "en",
+      "source": "Global lithium news",
+      "categories": [
+        "supply"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "4050915330",
+      "title": "广期所氢氧化锂期货和期权上市 - 大洋网",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zdER5M2lzU1pRcy1MV2Y2b0tpaHdiY2RwNEtNVUo0aEN0dEo3LXFBQ0ZPUmh2MGh5bVhRZ3BTckZkMVpuMlpxeGdDVW50N2VKMS1FQTJPWHJXc3dKa2V5ZkM1Qmtpc25NeXhpMw?oc=5",
+      "pubDate": "2026-11-26 03:12:00",
+      "author": "大洋网",
+      "summary": "广期所氢氧化锂期货和期权上市 大洋网",
+      "lang": "zh",
+      "source": "大洋网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "4180529790",
+      "title": "碳酸锂跌幅超六成，车企咋还没过上好日子 - 投中网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Jb3BNa21PZkI3TGVmTk1IZ3pWRkZIdWR3ZlloTVNkM19ieVBJNXVhVkFtNkU0cnNyWjNLT3hOTnp5UFRFUS0zczdkbTk5X3RFREpVSEtMdVBaV1lxb2dmdmR2N2l4allRSkxR?oc=5",
+      "pubDate": "2026-11-26 02:04:05",
+      "author": "投中网",
+      "summary": "碳酸锂跌幅超六成，车企咋还没过上好日子 投中网",
+      "lang": "zh",
+      "source": "投中网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2573026658",
+      "title": "碳酸锂期货主力合约跌超8% - 经济观察网",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tZDMwWnI2Y1ROcWpGaDFwTVFIbjZVMUJUQWJHZnpCQU01SUROQnNyTVF4SlQ5UXFFcmJjZTQ5S1Q1dnhYcUZjWjR5REpPX1owTHllMjF5VFc?oc=5",
+      "pubDate": "2026-11-25 06:42:00",
+      "author": "经济观察网",
+      "summary": "碳酸锂期货主力合约跌超8% 经济观察网",
+      "lang": "zh",
+      "source": "经济观察网",
       "categories": [
         "demand"
       ],
@@ -106686,47 +106700,45 @@
       "sentiment": 0
     },
     {
-      "id": "2840329245",
-      "title": "Lithium carbonate falls back to 80,000 yuan range; lithium battery industry bids farewell to universal tax exemption, with many small and mid-sized manufacturers potentially exiting within three years - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBT3RiZWtGeFdzczZYb0h5UWdwS1llN01XeHlzeW50SkVqQnpSeF82Ui1HOEpvMHpOT0V5dUcybDhTVE9pYXAxZWVaaHZvOE5sb0FpdUZPRzdDbmRhZ0RKOHNwUU9FdmFraU55cmdaLXFNblhKeXc?oc=5",
-      "pubDate": "2026-11-23 13:25:00",
-      "author": "BigGo Finance",
-      "summary": "Lithium carbonate falls back to 80,000 yuan range; lithium battery industry bids farewell to universal tax exemption, with many small and mid-sized manufacturers potentially exiting within three years BigGo Finance",
+      "id": "3193876518",
+      "title": "Trending Industry Today: Sigma Lithium Leads Gains In Lithium Mining Stocks - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRWsyTHJwMVRCOTlvT01ETzVDZmZXaExvOHVjTWsta2k4cXkwb1Z0XzB2VnIzR3Y5bjRZM2tFX1JUa3JIc05BZ21sNVBnWFAyaERjb194RUFOXy0yTG1Ed3dsQlZqazJSNDc1cXlnZHZwZWRmRG55QWVpN09ld0NaczlXN0htRFc0ZnllOU54MHlZQjNkVkZpaWdLeWYyRzFmaE5EN1h5d1ZGd3pYRDBRaw?oc=5",
+      "pubDate": "2026-11-23 18:10:00",
+      "author": "Moomoo",
+      "summary": "Trending Industry Today: Sigma Lithium Leads Gains In Lithium Mining Stocks Moomoo",
       "lang": "en",
-      "source": "BigGo Finance",
-      "categories": [
-        "policy",
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3454515664",
-      "title": "Lithium Mining in Australia - International Institute for Sustainable Development",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YbV9GSF9FUDF4M25PSEFtbzhYYV9RZ2gzdzgyMmF5a3BmclJRcy01d3h4TDdXT0FGWlliZDFrNERiR2VHajBBcU0xOXdRV01vYm5ST2F6UXcwblB4QzQ1cndRMTh4Q3V2NXhvVnRxWHp5d2s?oc=5",
-      "pubDate": "2026-09-15 15:14:30",
-      "author": "International Institute for Sustainable Development",
-      "summary": "Lithium Mining in Australia International Institute for Sustainable Development",
-      "lang": "en",
-      "source": "International Institute for Sustainable Development",
+      "source": "Moomoo",
       "categories": [
         "supply",
-        "demand"
+        "macro"
       ],
       "sentiment": 0
     },
     {
-      "id": "3147601872",
-      "title": "When water meets rock: Water quality impacts from lithium mining - North Carolina Health News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUJGblhqUGlTejBaNzNUX0ZjQy16dmRGZUhQZWxxZ2ZhN0x6b3lPT0hocnNZSGFKNnVsbXFsS0FOTHBUVHlESmRmU3c4RW9oeU5nSGFhYXE0U25EZklhRjFQcUQ1VHJ6R2xwNUF6SVVpZF9ITTdmazJ1eHpsZG5FU3dXZlNCOS16T3l6RzU1VmJQLTFYSEpId1VMMlFvUFplZDhCdDNOcG41UkNjSW0tYU9NeTdRQQ?oc=5",
-      "pubDate": "2026-06-06 07:00:00",
-      "author": "North Carolina Health News",
-      "summary": "When water meets rock: Water quality impacts from lithium mining North Carolina Health News",
+      "id": "3425996089",
+      "title": "Can lithium mining take off in Europe? - C&amp;EN",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa01nb3B6SjJnSXo3ZzJDOXVMWlNsdm9VT0RzTjFFRGd6ankwc2U4OUtKMkwxWHVOZVphUU1sMFd2cFRPR2M2eF9ITG1qQldvbkQ5WTdIZjcycGlaNi1fT1NIc2VLMjN2eVhfQ0FZdlVZTE1NSWhnbUJIY1Ntd3hETm5DRVl5SzVQVHRzbGhuSmlCRVlYUFNmdlM0SQ?oc=5",
+      "pubDate": "2026-11-12 08:00:00",
+      "author": "C&amp;EN",
+      "summary": "Can lithium mining take off in Europe? C&EN",
       "lang": "en",
-      "source": "North Carolina Health News",
+      "source": "C&amp;EN",
       "categories": [
-        "environment",
         "supply"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1537599092",
+      "title": "Fastmarkets publishes backdated FOB China price calculations for lithium hydroxide, lithium carbonate - Fastmarkets",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUERPQ2JjNWNEVTAxdEFNcmZZbHZoX3pfLUtQc3NoOFotX3RjTnd2OU1TUXpwSzFhMTJEZGxlS3hEeFJyWlFfeG1qbjd2ZGtNZ2pVOWN4RWZuZEJuRTlNWl83dEpJSGo0SWtxeU0tTFRiSHRKcmpXTzJCbWswakxvMVpKMWpKOFhRVTNBR2doWUd4U3JPTjBLdnd3eUk3QnZycm0wYndEYlFIZVk1RkRrSHBLU28wYUVZWUdvenJXeDlJRjdVR0dNdzJjOUhqMnRrTnBrWg?oc=5",
+      "pubDate": "2026-11-09 08:00:00",
+      "author": "Fastmarkets",
+      "summary": "Fastmarkets publishes backdated FOB China price calculations for lithium hydroxide, lithium carbonate Fastmarkets",
+      "lang": "en",
+      "source": "Fastmarkets",
+      "categories": [
+        "macro"
       ],
       "sentiment": 0
     },
@@ -106744,21 +106756,6 @@
         "supply"
       ],
       "sentiment": 0
-    },
-    {
-      "id": "2537053242",
-      "title": "Water scarcity could undercut U.S. lithium mining - Northwestern Now News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY3dGXzZFd0hKRjJnZFJTV3NwMFJVbmU4bV92Z2doWDgxUnBXWHFSTzBOTmdkWkk1RlJ1dE5La3hnaGZYMzBGa0JSMFBFUXpyMzhaTG90aGNzZjg3aXdfdmNzd2xyNVpKZVMyNnJnUXJnQzcxWW1vRVRrZ0NXV3Y5eWlBSmZiUlp3ZVFKM09oelRnV1AxNzVOQi1R?oc=5",
-      "pubDate": "2026-05-28 07:00:00",
-      "author": "Northwestern Now News",
-      "summary": "Water scarcity could undercut U.S. lithium mining Northwestern Now News",
-      "lang": "en",
-      "source": "Northwestern Now News",
-      "categories": [
-        "environment",
-        "supply"
-      ],
-      "sentiment": 0.3333333333333333
     },
     {
       "id": "3847838595",
