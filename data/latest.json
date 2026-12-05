@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:34:59.860Z",
+  "generatedAt": "2026-12-05T08:44:42.124Z",
   "futures": {
     "secid": "225.lc2701",
     "name": "碳酸锂2701",
@@ -107283,30 +107283,185 @@
   ],
   "news": [
     {
-      "id": "4232741209",
-      "title": "碳酸锂连续主力合约日内涨5%，现报88400.00元。 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oYUNaRXV4OEJYaFBtOFlfWXczVDRQZU9Lb2txYlpvUENIWWduOU0wemRxN0U3Y09CZjdCbEZqU2ZoSzBhTnRDME80WQ?oc=5",
-      "pubDate": "2026-12-02 02:09:19",
-      "author": "新浪网",
-      "summary": "碳酸锂连续主力合约日内涨5%，现报88400.00元。 新浪网",
+      "id": "1377112639",
+      "title": "天齐锂业12月4日回应锂矿话题：77.93亿现金收购实控人锂矿资产，扩界审批存不确定性_公司新闻 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TazRuN3d5LW1PVkZCUE1VcTV3aE8yUVh6SzhqU1I5V3NzWEViSjBLUGdSR2pkREpXSXFScGs4X0s2SE1xZDNQcDZfeDVQcmUyMTJQMlY1YmktYTNRY0I5MQ?oc=5",
+      "pubDate": "2026-12-04 23:10:14",
+      "author": "证券之星",
+      "summary": "天齐锂业12月4日回应锂矿话题：77.93亿现金收购实控人锂矿资产，扩界审批存不确定性_公司新闻 证券之星",
       "lang": "zh",
-      "source": "新浪网",
+      "source": "证券之星",
       "categories": [
         "demand"
       ],
       "sentiment": 0
     },
     {
-      "id": "2250540963",
-      "title": "碳酸锂期货主力合约日内涨幅扩大至4%，报87540元/吨 - 每日经济新闻",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tWlN0T0luUUY3UVp2NXBjQkdGT09tc0gwTE0xVDJVeUNzdmZ6WkFDdEp0M2ZqM2JxSm5XRWVxZXczOVI1blNrN0VSaDFpV3UybnZoSXpaZmQ1bWRNcDRoZWptby1zRkJj?oc=5",
-      "pubDate": "2026-12-02 02:05:00",
+      "id": "2771985325",
+      "title": "SQM stock rating upgraded to Buy by Goldman Sachs on lithium price dip - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVk9LLTNpVGZYcXdiYlB4WVgwSFNsWlJ6TFpGZndHZWdOWTdhVjNOTEd0aU9PU0hvOFBybXVkeVFBWlRIV21hOUdSU2dXZEt2TEJJenk1eDc3a0ZTcXZfQWN5MnNqRG1SNGFxS2ZpS1RkeS1abjR0ZXJmRnZ0NHRCTWlEcjd5SHpJRHMzSmRYVVRrSC1DeEMzUzduRHZMd2l1aVVaaXh3QkhUcUVud0s1Tkd0bThXVmhUdlFYaXpKZWsybTIybTFDMDRR?oc=5",
+      "pubDate": "2026-12-04 07:34:51",
+      "author": "Investing.com",
+      "summary": "SQM stock rating upgraded to Buy by Goldman Sachs on lithium price dip Investing.com",
+      "lang": "en",
+      "source": "Investing.com",
+      "categories": [
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2358424023",
+      "title": "锂矿股午后跌幅扩大，截至发稿，赣锋锂业(01772.HK)跌6.14%，报19.11港元-证券之星 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZNVZTOFRaZW5xOXExQmNQeEZRMWVmZVRULWExRnBQS1lxblk0ZEdkRzlLN0lRQ1JOWExpa05TMkd2cFBfQUZyR2ktREF0Mnd5ZkRIR0xPZnBaWDg3cmc?oc=5",
+      "pubDate": "2026-12-04 07:10:34",
+      "author": "证券之星",
+      "summary": "锂矿股午后跌幅扩大，截至发稿，赣锋锂业(01772.HK)跌6.14%，报19.11港元-证券之星 证券之星",
+      "lang": "zh",
+      "source": "证券之星",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3887392956",
+      "title": "期货收评：沪锡暴跌超6%！氢氧化锂、碳酸锂集体走弱 - 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MejRLOTNRWVhZWXdXNFNGVWo3TFZhbXN3TFAxUC1YV0M3elM5cFJYSDNFRmgwdlJvbjRSNlVndU5QeF9qOVRBOXBYMlVLRlo1ZlhEbzlRZWNJRmJxVWc?oc=5",
+      "pubDate": "2026-12-04 07:05:47",
+      "author": "同花顺财经",
+      "summary": "期货收评：沪锡暴跌超6%！氢氧化锂、碳酸锂集体走弱 同花顺财经",
+      "lang": "zh",
+      "source": "同花顺财经",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2266857779",
+      "title": "广期所氢氧化锂主力合约大跌5% - 大河财立方",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jQ2FBTW03NDBrLUxmTG9yVU9IOWVtQ0U1cnVBOFVHZC1wd05HSm1MSmhRT3R1UWZXemdBaTNoSktycWc3RTFxdDUtMnhGcVN1bkQw?oc=5",
+      "pubDate": "2026-12-04 02:36:18",
+      "author": "大河财立方",
+      "summary": "广期所氢氧化锂主力合约大跌5% 大河财立方",
+      "lang": "zh",
+      "source": "大河财立方",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "956753980",
+      "title": "金属多下行 锡、纽银、氢氧化锂、碳酸锂领跌 铜、沪铝沪镍、铂钯下挫【SMM午评】 - 上海有色金属网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TZUNYeXBVQTFXd3laNWRrTk96aTMtNmMzaGZ0QjM4Q1JscERTMDVTSHlrck5ydk91ajJWNVlOOHJJZ1EwaVhZY1A2V3BkOURPbmlPOTZjcnc2ZHB2NDhvaTgtcVZtVVVPZVV4cmpYS2ZDUQ?oc=5",
+      "pubDate": "2026-12-03 14:24:00",
+      "author": "上海有色金属网",
+      "summary": "金属多下行 锡、纽银、氢氧化锂、碳酸锂领跌 铜、沪铝沪镍、铂钯下挫【SMM午评】 上海有色金属网",
+      "lang": "zh",
+      "source": "上海有色金属网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1724693827",
+      "title": "\"Lithium Carbonate Prices Surge 4.7% Weekly, Driven by Short Covering and Stable Production\" - Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSGdhWk1uampidHV3TVo2V3liOElvMURjNEdNSGJIMFRzSWNPNjdQWkN2ZFN6YU9tdUtEcUcyMWcwSEVQZDcySkJ5S3BrNmh1NHloeFhuV2VlbENHZm5OcjZWMkQ2bktUaTAydVMtZHhTd0R2NWpMR0lMcG9RczJwVmRuNVRrYkRjMnRwbm90dTYzNVJ3WHNONjhVeE9HUDQtQkpfR0JNVkZYeEtTUEl0M28zTnlabVlEcnpIVWE1VUtqaHZwU1ZaakdYdTJCclNUaTEtVXhMeUtIUF91U3VsS01pQ2lKTFlJZC16cWNJVmdBLTRt?oc=5",
+      "pubDate": "2026-12-03 08:54:00",
+      "author": "Shanghai Metals Market",
+      "summary": "\"Lithium Carbonate Prices Surge 4.7% Weekly, Driven by Short Covering and Stable Production\" Shanghai Metals Market",
+      "lang": "en",
+      "source": "Shanghai Metals Market",
+      "categories": [
+        "supply",
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "37980367",
+      "title": "A股异动丨碳酸锂主力合约大涨超4%，锂矿股全线走强，雅化集团涨超7% - 新浪财经_金融信息服务商",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JXzl3TXRCUUVhTjN1OTl0SVJ1aTIyRjdiU1BIY0gybUEyU1c5RlpMb2ZrRFA1MXFYSFFybllVOGwtVGRlQVBiUU9jdVp6OFpHUHdKRlFGZFhkb1k0clNhWWNwbDZiemVlNUNoR29pYTI4UXZnMllqZQ?oc=5",
+      "pubDate": "2026-12-03 03:24:57",
+      "author": "新浪财经_金融信息服务商",
+      "summary": "A股异动丨碳酸锂主力合约大涨超4%，锂矿股全线走强，雅化集团涨超7% 新浪财经_金融信息服务商",
+      "lang": "zh",
+      "source": "新浪财经_金融信息服务商",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "20398323",
+      "title": "碳酸锂期货主力合约日内涨5%，报90640元/吨 - 每日经济新闻",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zdjNnQy1CR01sSWFJRndVRUpHU0tBSnBiMU9zNW1nZGVPSXpZQVF1N2MybXQtdmtveTlMM0pnU200V05haEQ2dnIxdnFBNjBpMUVNYXJkYk90YW9NY3pZTWh3VUx5ODBB?oc=5",
+      "pubDate": "2026-12-03 03:24:00",
       "author": "每日经济新闻",
-      "summary": "碳酸锂期货主力合约日内涨幅扩大至4%，报87540元/吨 每日经济新闻",
+      "summary": "碳酸锂期货主力合约日内涨5%，报90640元/吨 每日经济新闻",
       "lang": "zh",
       "source": "每日经济新闻",
       "categories": [
         "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1498953466",
+      "title": "碳酸锂期货主力合约日内涨幅达4% 报89780元/吨 - 东方财富网",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wdUwtNDI5TXBvUk9HNkpNU1FXSGZiTDFfV2kyUm1PX2hmc0I1c3FNNDlKdlBKQjZQNVhUWWFJQThIS2tzYTU4RlpLZUUzVTlSTnRNTHJyTlNwM0hUWjNUVQ?oc=5",
+      "pubDate": "2026-12-03 03:12:56",
+      "author": "东方财富网",
+      "summary": "碳酸锂期货主力合约日内涨幅达4% 报89780元/吨 东方财富网",
+      "lang": "zh",
+      "source": "东方财富网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1726878586",
+      "title": "碳酸锂期货主力合约日内涨幅扩大至4% - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zcmlPdk9EZnlpb1NjVkpHeHRRR3c1dkhKbVVLVTFxTmt0eVkxbjlHLWdwNVhZOGhjOVJNOEhDZXFLclJfZjdVSDRrTU9YN2NKX210bUxzUmdTcXM4SjE0QQ?oc=5",
+      "pubDate": "2026-12-02 21:11:36",
+      "author": "东方财富",
+      "summary": "碳酸锂期货主力合约日内涨幅扩大至4% 东方财富",
+      "lang": "zh",
+      "source": "东方财富",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "338707933",
+      "title": "Fastmarkets to launch calculated FOB South America lithium carbonate, hydroxide prices - Fastmarkets",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFVXZ3YtbDU5aWxEVkVIMTV6ZDN1YVRfOXRuOFdia1M5OFF4OEFKTWtVdmp6ZEppQXJCdUVmcndnYTVIVFMwYkFWVEhfVzlSOWJsbmsxbkZCaTZ2aVhnbGp3OER6WmFFUTZoWlZfMzUzU2hzQ3hfbWJacFUzd09yWjduSDBva1M1RVFJdjNfeTFPYk5tS2VXUEVGdkhKSXJUOUJ5c0dIQ3lmYWtHOElnTmk2em5vcmQ2NHk2MnFzTXM?oc=5",
+      "pubDate": "2026-12-02 17:53:47",
+      "author": "Fastmarkets",
+      "summary": "Fastmarkets to launch calculated FOB South America lithium carbonate, hydroxide prices Fastmarkets",
+      "lang": "en",
+      "source": "Fastmarkets",
+      "categories": [
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2297073517",
+      "title": "Lithium Ark hits 99.9% purity in lithium carbonate test - Canadian Mining Journal",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTZ0NXpHN2dSYVkzTm9lLWdTRXFhVUQ3bVBFV0hHN25pdzBCY1ZIRE5HNUZySk42ZDFtTUo1czBwRlRsOU5EcEZ4dExiTlFHbU82MTV3YXE4TkxtNFFuYnhFOEYwZFVPYjZPS2lyckFiUE4tZE9oSlBESS1GcGtSenpfU0NxSzdNYlNmWnVsZlFDcnBRR0JfV0lpNUNGblk?oc=5",
+      "pubDate": "2026-12-02 17:05:40",
+      "author": "Canadian Mining Journal",
+      "summary": "Lithium Ark hits 99.9% purity in lithium carbonate test Canadian Mining Journal",
+      "lang": "en",
+      "source": "Canadian Mining Journal",
+      "categories": [
+        "supply"
       ],
       "sentiment": 0
     },
@@ -107339,156 +107494,16 @@
       "sentiment": 0
     },
     {
-      "id": "2196756396",
-      "title": "金属普涨 氢氧化锂一度逼近涨停 碳酸锂、沪镍沪锡沪铜沪铝涨幅居前【SMM午评】 - 上海有色金属网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uU3p6elNTZmtRdEE0ZmIwMlM2UWlVSHNaSmZVRnVoRGl4Vk5UdG1mMHlYejVkNjUyWUtER05oNWp5elh1Q0g1ek54TDI1QkE2bVJKM1g4bUQtMDhLV3RaUllhRlI5Xzl0aWxwX3dUalB6Zw?oc=5",
-      "pubDate": "2026-12-01 14:22:00",
-      "author": "上海有色金属网",
-      "summary": "金属普涨 氢氧化锂一度逼近涨停 碳酸锂、沪镍沪锡沪铜沪铝涨幅居前【SMM午评】 上海有色金属网",
-      "lang": "zh",
-      "source": "上海有色金属网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1879663609",
-      "title": "MLCC：AI硬件里最像“锂矿”的那个分支 - 凤凰网财经",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tbUxFVE4yOVlqb0tMdFlYNE5ubHBObXE1dTJUQ0k5U2pCQkFxeWhYOXU5M0g3Mmk1eFNZM29NMXJVVTBMVWE2Rl9fLU9YZkoz?oc=5",
-      "pubDate": "2026-12-01 13:38:05",
-      "author": "凤凰网财经",
-      "summary": "MLCC：AI硬件里最像“锂矿”的那个分支 凤凰网财经",
-      "lang": "zh",
-      "source": "凤凰网财经",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "4283949657",
-      "title": "广期所调整碳酸锂期货指定交割库新增厦门建发仓储为交割仓库_公司新闻_财经 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IcXFNd3NzQVFodml2R2F4Vy1vbG9wWFo5cC1HMkJjWXRibTMyU0JFWWNSNTg3bHFKZUlWeHV2VG42RnEwbHF1UEV0RVdLWXhtZEt2UERnbllXbTJJUzd1Rw?oc=5",
-      "pubDate": "2026-12-01 11:51:00",
-      "author": "证券之星",
-      "summary": "广期所调整碳酸锂期货指定交割库新增厦门建发仓储为交割仓库_公司新闻_财经 证券之星",
-      "lang": "zh",
-      "source": "证券之星",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1711348479",
-      "title": "Lithium Ark independently verifies high-purity carbonate production process - Mining Weekly",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaU5VY09ub1FZQkJLN055ekJPU3ZlNEFNSXVadGI1aGhhU091czZBR0NJSVdsVmdoWUItYV90ZkltUDFOUDk1U3pTR2JDWVFZNGpuNlNYb3QyQmloVWY0OF9JMEx5NDZEVnpKeXpIdlBXMG9sSTRUeEVTUURhdFA0R1Y0VFdPdHY4djFFY053UHNETUJRMGNxTHZOdkx2eC1HUDVCemtHLVRiaXM3TURoTWo1QWk3ZjVlUzdiTGlBT28?oc=5",
-      "pubDate": "2026-12-01 09:13:00",
-      "author": "Mining Weekly",
-      "summary": "Lithium Ark independently verifies high-purity carbonate production process Mining Weekly",
-      "lang": "en",
-      "source": "Mining Weekly",
-      "categories": [
-        "supply"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2651478508",
-      "title": "广期所：调整碳酸锂期货指定交割库 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVGFKTk5BMVF1enI2WUJ4UW00U2Vua2JLU1FpQ2lBdV9kVjAwUHlxcUZ6UTcwbTIwYTVtR1piYUN6V3BUdVFLcTM1V0pLUjF0YXFfbDRhdHR3Yk9xWDA1Zkk4VDBqYmhKM29Ebm9sYnV1TVROdEhKaWxCbnExXzBNYlVFdXF2R2lqbGYzRw?oc=5",
-      "pubDate": "2026-12-01 08:51:00",
-      "author": "Sohu",
-      "summary": "广期所：调整碳酸锂期货指定交割库 Sohu",
-      "lang": "zh",
-      "source": "Sohu",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2530306591",
-      "title": "Lithium Price Volatility: 4 Stocks With Long-Term Potential - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVm1sMlF6MkVPV09KTlNHYXpGR3VqU2ItRUJ5VEw5VnF1cmZJRkhZMVdhak9GUnc1WHlDemZUM3NmWkVYQWY4dTNvM001WUJmaXVoY285Tl9OWGUwS2hOOU1sZE9EeGtYNmE1ZlRIdVc2RGpXN2gwSW0zTUpTczgwUkJkV0hSRkFmSEV0c0FOT2RraUQ1eWNaQmxiYW5TejVjNG1INDJUYVpxRWVtVlYzMTFTTmk?oc=5",
+      "id": "1489980482",
+      "title": "Lithium Price Volatility: 4 Stocks With Long-Term Potential - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDNDZTI2TnExUkcxTEtaaFRHWGhHaHVIVTAyYk5lRGtpWmtoLVFoMHdLMTgxaEI4NGVyWDRzMmdmR18tZEVfNklkMlZpUDZXZExuRkRWYS1ENnlWb3ltY0c2TUVIQVo2ODVkaTRwcGxQUjFOTUY4VFNrUmhPY3hrVWZfem1zaExQMm1uQVVyaXBpeklqVkVKRkthZkhQeTA?oc=5",
       "pubDate": "2026-11-30 11:57:00",
-      "author": "TradingView",
-      "summary": "Lithium Price Volatility: 4 Stocks With Long-Term Potential TradingView",
+      "author": "Yahoo Finance",
+      "summary": "Lithium Price Volatility: 4 Stocks With Long-Term Potential Yahoo Finance",
       "lang": "en",
-      "source": "TradingView",
+      "source": "Yahoo Finance",
       "categories": [
         "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2255730672",
-      "title": "Copper, Uranium and Lithium Price Forecast: Rebounds Face Resistance - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjJlZ1lHaERXSm1aT3JWMXhudTBPMVlQajl5QV93Y05uWWx1SWZ1UjlCZzZXYjl4RVZEMVVNOHk5WGJNbU1KODdIWUpyeHJFQzFOOWQwRS1mZG1mQ3JZNm5kcVJiYUU3V2dUR21XSUwxd2VCeXJfQnJlTUZhdHB1YzBGc09fd3dxNmpNNkpuZmJWNGtkcGUyaXpqczQ3c2FlaENVWWVoMXVDVHU2TUotUG90TkpLd1R1?oc=5",
-      "pubDate": "2026-11-30 10:05:25",
-      "author": "FXEmpire",
-      "summary": "Copper, Uranium and Lithium Price Forecast: Rebounds Face Resistance FXEmpire",
-      "lang": "en",
-      "source": "FXEmpire",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1369637879",
-      "title": "碳酸锂价格创年内新低，天齐锂业拟77.93亿元关联收购锂矿资产 - 虎嗅网",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPV2g3a04yU09vNE5LdVcxNjc3UC1aX0JWbmdtWVd2Wlc5ZE5aZW4tRi1SQU9zUmQydmFGdnhueHE5blMtOXVsVVhJaXh3U0xXR3VlVQ?oc=5",
-      "pubDate": "2026-11-27 11:25:25",
-      "author": "虎嗅网",
-      "summary": "碳酸锂价格创年内新低，天齐锂业拟77.93亿元关联收购锂矿资产 虎嗅网",
-      "lang": "zh",
-      "source": "虎嗅网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2182176112",
-      "title": "持仓资金较峰值回落331亿元，碳酸锂期货、现货再创年内新低 - 东方财富网",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRlhOaDJUOHJtMU9Nd0k2UlltRTV3MU5OMFlHaUNSZmpSaThpTUQxU01yajNQaVpzUVMtTnZzbnpJY1NWSFBiNkFNcktySHloNWU0TmxFLWc5QXM2ZTl6M1lFdnZqdw?oc=5",
-      "pubDate": "2026-11-26 18:40:26",
-      "author": "东方财富网",
-      "summary": "持仓资金较峰值回落331亿元，碳酸锂期货、现货再创年内新低 东方财富网",
-      "lang": "zh",
-      "source": "东方财富网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1399360550",
-      "title": "广期所氢氧化锂期货26日挂牌上市，新能源期货品种补上关键“拼图” - 东方财富网",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1UWFrdGtOZnJiclJsM1Zucmw5cVFoMWVJY3I3R1Bxc3JKN1dmLWMwYlpCelEzWDZzSXp4d1R2R3dMRDhlZjhkV0JZNUp2cTI2ZnFMTV9keGZWV2tPaDVQdmFuU1dqUQ?oc=5",
-      "pubDate": "2026-11-26 09:19:51",
-      "author": "东方财富网",
-      "summary": "广期所氢氧化锂期货26日挂牌上市，新能源期货品种补上关键“拼图” 东方财富网",
-      "lang": "zh",
-      "source": "东方财富网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "4211175763",
-      "title": "Silicon, Lithium Carbonate and Germanium: China’s Mineral Sourcing, 2020–2025 - The China-Global South Project",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkpYZnFIMGx0NlV0eVd2REZhQmh3RDZkMzg3QWtEcGIwMWRsblJrRnJtLW94MU14YnlPZEF6aENPQmVyVUJ0blJvUUJ6ZDgwWWU4YUFXaHhUSXRxb1J0NDl5eTdyMkszMGx1RjFOYkhydFlJTXJLc2FqUVZWT3hEUUhoZHpEOXBqVHE1WnVqYmJaR3dtTG1QTHFFUy1kZHBv?oc=5",
-      "pubDate": "2026-11-26 06:14:16",
-      "author": "",
-      "summary": "Silicon, Lithium Carbonate and Germanium: China’s Mineral Sourcing, 2020–2025 The China-Global South Project",
-      "lang": "en",
-      "source": "Global lithium news",
-      "categories": [
-        "supply"
       ],
       "sentiment": 0
     },
@@ -107496,7 +107511,7 @@
       "id": "4256731783",
       "title": "Lithium Carbonate CIF CJK (Fastmarkets) Futures - CME Group",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUlhrOWx5dE5BdFpaSFNJTXJINVhoRnpBWGNzakNsdzMyWU00TjI3c0QwVWVzaUZyYWN4NXhuUzNLS3VsREo0dWFla29CblE2SjY2U0RGMDBoQjhEVGNqeW8yZG41aV8xZzBtVkgwdVdZa2NMS3pHbGYtUGliY3VnVjZCYlZfWEZyMmZPRm15eWpicnNRaFcw?oc=5",
-      "pubDate": "2026-11-24 15:29:22",
+      "pubDate": "2026-11-24 08:00:00",
       "author": "CME Group",
       "summary": "Lithium Carbonate CIF CJK (Fastmarkets) Futures CME Group",
       "lang": "en",
@@ -107508,29 +107523,15 @@
     },
     {
       "id": "3425996089",
-      "title": "Can lithium mining take off in Europe? - C&amp;EN",
+      "title": "Can lithium mining take off in Europe? - Chemical &amp; Engineering News",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa01nb3B6SjJnSXo3ZzJDOXVMWlNsdm9VT0RzTjFFRGd6ankwc2U4OUtKMkwxWHVOZVphUU1sMFd2cFRPR2M2eF9ITG1qQldvbkQ5WTdIZjcycGlaNi1fT1NIc2VLMjN2eVhfQ0FZdlVZTE1NSWhnbUJIY1Ntd3hETm5DRVl5SzVQVHRzbGhuSmlCRVlYUFNmdlM0SQ?oc=5",
       "pubDate": "2026-11-12 08:00:00",
-      "author": "C&amp;EN",
-      "summary": "Can lithium mining take off in Europe? C&EN",
+      "author": "Chemical &amp; Engineering News",
+      "summary": "Can lithium mining take off in Europe? Chemical & Engineering News",
       "lang": "en",
-      "source": "C&amp;EN",
+      "source": "Chemical &amp; Engineering News",
       "categories": [
         "supply"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1537599092",
-      "title": "Fastmarkets publishes backdated FOB China price calculations for lithium hydroxide, lithium carbonate - Fastmarkets",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUERPQ2JjNWNEVTAxdEFNcmZZbHZoX3pfLUtQc3NoOFotX3RjTnd2OU1TUXpwSzFhMTJEZGxlS3hEeFJyWlFfeG1qbjd2ZGtNZ2pVOWN4RWZuZEJuRTlNWl83dEpJSGo0SWtxeU0tTFRiSHRKcmpXTzJCbWswakxvMVpKMWpKOFhRVTNBR2doWUd4U3JPTjBLdnd3eUk3QnZycm0wYndEYlFIZVk1RkRrSHBLU28wYUVZWUdvenJXeDlJRjdVR0dNdzJjOUhqMnRrTnBrWg?oc=5",
-      "pubDate": "2026-11-09 08:00:00",
-      "author": "Fastmarkets",
-      "summary": "Fastmarkets publishes backdated FOB China price calculations for lithium hydroxide, lithium carbonate Fastmarkets",
-      "lang": "en",
-      "source": "Fastmarkets",
-      "categories": [
-        "macro"
       ],
       "sentiment": 0
     },
@@ -107593,8 +107594,8 @@
   "sourceStatus": [
     {
       "label": "期货主力",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "现货参考",
@@ -107608,63 +107609,63 @@
     },
     {
       "label": "股价 赣锋锂业",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 天齐锂业",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 盐湖股份",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 宁德时代",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 赣锋锂业H",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 天齐锂业H",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 Albemarle",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 SQM",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "宏观 美元指数",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "宏观 沪深300",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "宏观 纳斯达克",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "宏观 NYMEX原油",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     }
   ]
 }
