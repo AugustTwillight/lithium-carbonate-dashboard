@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-09T01:23:04.786Z",
+  "generatedAt": "2026-12-09T13:12:12.522Z",
   "futures": {
     "secid": "225.lc2701",
     "name": "碳酸锂2701",
     "code": "lc2701",
-    "price": 84720,
-    "changePct": -0.68,
-    "volume": 149839,
-    "amount": 12771273620,
+    "price": 85800,
+    "changePct": 0.68,
+    "volume": 106747,
+    "amount": 9115932540,
     "contract": "lc2701",
     "klines": [
       {
@@ -2585,70 +2585,82 @@
         "h": 86580,
         "l": 84120,
         "v": 149839,
-        "amount": 12771273620,
+        "amount": 12771273728,
         "amp": 2.88,
         "chg": -0.68,
         "delta": -580
+      },
+      {
+        "d": "2026-12-09",
+        "o": 84520,
+        "c": 85800,
+        "h": 86240,
+        "l": 84400,
+        "v": 106747,
+        "amount": 9115932540,
+        "amp": 2.16,
+        "chg": 0.68,
+        "delta": 580
       }
     ],
     "contracts": [
       {
         "contract": "lc2701",
         "name": "碳酸锂2701",
-        "price": 84720,
-        "changePct": -0.68,
-        "volume": 149839
+        "price": 85800,
+        "changePct": 0.68,
+        "volume": 106747
       },
       {
         "contract": "lc2705",
         "name": "碳酸锂2705",
-        "price": 82920,
-        "changePct": -0.93,
-        "volume": 87237
+        "price": 83920,
+        "changePct": 0.6,
+        "volume": 81279
       },
       {
         "contract": "lc2703",
         "name": "碳酸锂2703",
-        "price": 82760,
-        "changePct": -0.86,
-        "volume": 9423
+        "price": 83700,
+        "changePct": 0.6,
+        "volume": 5755
       },
       {
         "contract": "lc2702",
         "name": "碳酸锂2702",
-        "price": 83660,
-        "changePct": -0.69,
-        "volume": 5148
+        "price": 84380,
+        "changePct": 0.05,
+        "volume": 3944
       },
       {
         "contract": "lc2706",
         "name": "碳酸锂2706",
-        "price": 82800,
-        "changePct": -0.84,
-        "volume": 2225
+        "price": 84100,
+        "changePct": 0.96,
+        "volume": 3685
       },
       {
         "contract": "lc2704",
         "name": "碳酸锂2704",
-        "price": 83340,
-        "changePct": -0.41,
-        "volume": 676
+        "price": 84280,
+        "changePct": 1.2,
+        "volume": 849
       },
       {
         "contract": "lc2612",
         "name": "碳酸锂2612",
-        "price": 85760,
-        "changePct": 0.05,
-        "volume": 155
+        "price": 85700,
+        "changePct": -0.09,
+        "volume": 665
       }
     ]
   },
   "spot": {
     "price": 87050,
     "date": "2026-12-09",
-    "dayPct": 0.64,
-    "monthPct": -5.89,
-    "yearPct": -6.15,
+    "dayPct": 0,
+    "monthPct": -4.6,
+    "yearPct": -6.09,
     "unit": "CNY/T",
     "sourceName": "Trading Economics / Jina Reader",
     "sourceUrl": "https://tradingeconomics.com/commodity/lithium"
@@ -2660,10 +2672,10 @@
       "name": "天齐锂业",
       "code": "09696",
       "role": "上游锂矿",
-      "price": 20.26,
-      "changePct": 2.12,
-      "volume": 1762298,
-      "amount": 35554804,
+      "price": 19.98,
+      "changePct": -1.38,
+      "volume": 971476,
+      "amount": 19382803,
       "klines": [
         {
           "d": "2024-01-02",
@@ -11328,6 +11340,18 @@
           "amp": 3.93,
           "chg": 2.12,
           "delta": 0.42
+        },
+        {
+          "d": "2026-12-09",
+          "o": 20.04,
+          "c": 19.98,
+          "h": 20.14,
+          "l": 19.85,
+          "v": 971476,
+          "amount": 19382803,
+          "amp": 1.43,
+          "chg": -1.38,
+          "delta": -0.28
         }
       ]
     },
@@ -11337,10 +11361,10 @@
       "name": "赣锋锂业",
       "code": "002460",
       "role": "上游锂盐",
-      "price": 33.53,
-      "changePct": 2.32,
-      "volume": 241098,
-      "amount": 805207099.62,
+      "price": 33.1,
+      "changePct": -1.28,
+      "volume": 157921,
+      "amount": 522792848,
       "klines": [
         {
           "d": "2024-01-02",
@@ -19861,6 +19885,18 @@
           "amp": 4.46,
           "chg": 2.32,
           "delta": 0.76
+        },
+        {
+          "d": "2026-12-09",
+          "o": 33.25,
+          "c": 33.1,
+          "h": 33.45,
+          "l": 32.82,
+          "v": 157921,
+          "amount": 522792848,
+          "amp": 1.88,
+          "chg": -1.28,
+          "delta": -0.43
         }
       ]
     },
@@ -19870,10 +19906,10 @@
       "name": "天齐锂业",
       "code": "002466",
       "role": "上游锂矿",
-      "price": 32.48,
-      "changePct": 2.3,
-      "volume": 228968,
-      "amount": 741426582.99,
+      "price": 32.12,
+      "changePct": -1.11,
+      "volume": 130173,
+      "amount": 417827595.37,
       "klines": [
         {
           "d": "2024-01-02",
@@ -28394,6 +28430,18 @@
           "amp": 4.28,
           "chg": 2.3,
           "delta": 0.73
+        },
+        {
+          "d": "2026-12-09",
+          "o": 32.2,
+          "c": 32.12,
+          "h": 32.39,
+          "l": 31.9,
+          "v": 130173,
+          "amount": 417827595.37,
+          "amp": 1.51,
+          "chg": -1.11,
+          "delta": -0.36
         }
       ]
     },
@@ -28403,10 +28451,10 @@
       "name": "盐湖股份",
       "code": "000792",
       "role": "盐湖提锂",
-      "price": 23.7,
-      "changePct": 3.4,
-      "volume": 675842,
-      "amount": 1588928245.38,
+      "price": 23.76,
+      "changePct": 0.25,
+      "volume": 351529,
+      "amount": 833064455.35,
       "klines": [
         {
           "d": "2024-01-02",
@@ -36927,6 +36975,18 @@
           "amp": 3.8,
           "chg": 3.4,
           "delta": 0.78
+        },
+        {
+          "d": "2026-12-09",
+          "o": 23.6,
+          "c": 23.76,
+          "h": 23.84,
+          "l": 23.5,
+          "v": 351529,
+          "amount": 833064455.35,
+          "amp": 1.43,
+          "chg": 0.25,
+          "delta": 0.06
         }
       ]
     },
@@ -36936,10 +36996,10 @@
       "name": "宁德时代",
       "code": "300750",
       "role": "下游电池",
-      "price": 201.25,
-      "changePct": -2.21,
-      "volume": 431135,
-      "amount": 8734912991.72,
+      "price": 199.58,
+      "changePct": -0.83,
+      "volume": 395311,
+      "amount": 7914469390.62,
       "klines": [
         {
           "d": "2024-01-02",
@@ -45456,10 +45516,22 @@
           "h": 205.22,
           "l": 201.2,
           "v": 431135,
-          "amount": 8734912991.72,
+          "amount": 8734912991,
           "amp": 1.95,
           "chg": -2.21,
           "delta": -4.55
+        },
+        {
+          "d": "2026-12-09",
+          "o": 199,
+          "c": 199.58,
+          "h": 202.35,
+          "l": 197.66,
+          "v": 395311,
+          "amount": 7914469390.62,
+          "amp": 2.33,
+          "chg": -0.83,
+          "delta": -1.67
         }
       ]
     },
@@ -45469,10 +45541,10 @@
       "name": "赣锋锂业",
       "code": "01772",
       "role": "上游锂盐",
-      "price": 19.52,
-      "changePct": 1.72,
-      "volume": 8878109,
-      "amount": 173643823,
+      "price": 19.2,
+      "changePct": -1.64,
+      "volume": 4823866,
+      "amount": 92480568,
       "klines": [
         {
           "d": "2024-01-02",
@@ -54149,6 +54221,18 @@
           "amp": 5.78,
           "chg": 1.72,
           "delta": 0.33
+        },
+        {
+          "d": "2026-12-09",
+          "o": 19.41,
+          "c": 19.2,
+          "h": 19.47,
+          "l": 19.05,
+          "v": 4823866,
+          "amount": 92480568,
+          "amp": 2.15,
+          "chg": -1.64,
+          "delta": -0.32
         }
       ]
     },
@@ -54158,10 +54242,10 @@
       "name": "美国雅保",
       "code": "ALB",
       "role": "国际锂业",
-      "price": 81.23,
-      "changePct": -3.78,
-      "volume": 311852,
-      "amount": 25814392,
+      "price": 79.71,
+      "changePct": -5.58,
+      "volume": 2528902,
+      "amount": 202777577,
       "klines": [
         {
           "d": "2024-01-02",
@@ -62997,15 +63081,15 @@
         },
         {
           "d": "2026-12-08",
-          "o": 84.385,
-          "c": 81.23,
+          "o": 84.335,
+          "c": 79.71,
           "h": 84.385,
-          "l": 81.16,
-          "v": 311852,
-          "amount": 25814392,
-          "amp": 3.82,
-          "chg": -3.78,
-          "delta": -3.19
+          "l": 78.78,
+          "v": 2528902,
+          "amount": 202777577,
+          "amp": 6.64,
+          "chg": -5.58,
+          "delta": -4.71
         }
       ]
     },
@@ -80729,9 +80813,9 @@
       "secid": "102.CL00Y",
       "name": "NYMEX原油",
       "code": "CL00Y",
-      "price": 82.07,
-      "changePct": -0.27,
-      "volume": 3200,
+      "price": 82.58,
+      "changePct": 0.35,
+      "volume": 42748,
       "amount": 0,
       "klines": [
         {
@@ -89845,14 +89929,14 @@
         {
           "d": "2026-12-09",
           "o": 82.27,
-          "c": 82.07,
-          "h": 82.28,
-          "l": 81.98,
-          "v": 3200,
+          "c": 82.58,
+          "h": 82.94,
+          "l": 81.87,
+          "v": 42748,
           "amount": 0,
-          "amp": 0.36,
-          "chg": -0.27,
-          "delta": -0.22
+          "amp": 1.3,
+          "chg": 0.35,
+          "delta": 0.29
         }
       ]
     },
@@ -89861,8 +89945,8 @@
       "secid": "100.UDI",
       "name": "美元指数",
       "code": "UDI",
-      "price": 104.75,
-      "changePct": 0.02,
+      "price": 104.61,
+      "changePct": -0.11,
       "volume": 0,
       "amount": 0,
       "klines": [
@@ -99073,14 +99157,14 @@
         {
           "d": "2026-12-09",
           "o": 104.73,
-          "c": 104.75,
-          "h": 104.81,
-          "l": 104.7,
+          "c": 104.61,
+          "h": 104.87,
+          "l": 104.61,
           "v": 0,
           "amount": 0,
-          "amp": 0.11,
-          "chg": 0.02,
-          "delta": 0.02
+          "amp": 0.25,
+          "chg": -0.11,
+          "delta": -0.12
         }
       ]
     },
@@ -99089,10 +99173,10 @@
       "secid": "1.000300",
       "name": "沪深300",
       "code": "000300",
-      "price": 4013.67,
-      "changePct": 0,
-      "volume": 0,
-      "amount": 0,
+      "price": 3995.85,
+      "changePct": -0.45,
+      "volume": 161351786,
+      "amount": 362830241284.4,
       "klines": [
         {
           "d": "2024-01-02",
@@ -107613,6 +107697,18 @@
           "amp": 1.41,
           "chg": 0.49,
           "delta": 19.73
+        },
+        {
+          "d": "2026-12-09",
+          "o": 3999.21,
+          "c": 3995.85,
+          "h": 4004.77,
+          "l": 3981.29,
+          "v": 161351786,
+          "amount": 362830241284.4,
+          "amp": 0.58,
+          "chg": -0.45,
+          "delta": -17.99
         }
       ]
     }
@@ -107932,8 +108028,8 @@
   "sourceStatus": [
     {
       "label": "期货主力",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "现货参考",
@@ -107947,38 +108043,38 @@
     },
     {
       "label": "股价 赣锋锂业",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 天齐锂业",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 盐湖股份",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 宁德时代",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 赣锋锂业H",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 天齐锂业H",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 Albemarle",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 SQM",
