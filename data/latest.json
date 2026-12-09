@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:15:34.454Z",
+  "generatedAt": "2026-12-09T01:23:04.786Z",
   "futures": {
     "secid": "225.lc2701",
     "name": "碳酸锂2701",
@@ -2645,7 +2645,7 @@
   },
   "spot": {
     "price": 87050,
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "dayPct": 0.64,
     "monthPct": -5.89,
     "yearPct": -6.15,
@@ -63015,10 +63015,10 @@
       "name": "智利矿业化工",
       "code": "SQM",
       "role": "国际锂业",
-      "price": 46.52,
-      "changePct": -3.45,
-      "volume": 79381,
-      "amount": 3736397,
+      "price": 46.84,
+      "changePct": -2.78,
+      "volume": 987817,
+      "amount": 46105357,
       "klines": [
         {
           "d": "2024-01-02",
@@ -71854,15 +71854,15 @@
         },
         {
           "d": "2026-12-08",
-          "o": 48.14,
-          "c": 46.52,
-          "h": 48.14,
-          "l": 46.5,
-          "v": 79381,
-          "amount": 3736397,
-          "amp": 3.4,
-          "chg": -3.45,
-          "delta": -1.66
+          "o": 48.04,
+          "c": 46.84,
+          "h": 48.17,
+          "l": 46.03,
+          "v": 987817,
+          "amount": 46105357,
+          "amp": 4.44,
+          "chg": -2.78,
+          "delta": -1.34
         }
       ]
     }
@@ -71873,9 +71873,9 @@
       "secid": "100.NDX",
       "name": "纳斯达克",
       "code": "NDX",
-      "price": 23880.1,
-      "changePct": 0.23,
-      "volume": 1957898096,
+      "price": 24026.1,
+      "changePct": 0.84,
+      "volume": 7790792704,
       "amount": 0,
       "klines": [
         {
@@ -80713,14 +80713,14 @@
         {
           "d": "2026-12-08",
           "o": 23899.27,
-          "c": 23880.1,
+          "c": 24026.1,
           "h": 24086.85,
-          "l": 23861.96,
-          "v": 1957898096,
+          "l": 23804.6,
+          "v": 7790792704,
           "amount": 0,
-          "amp": 0.94,
-          "chg": 0.23,
-          "delta": 54.06
+          "amp": 1.18,
+          "chg": 0.84,
+          "delta": 200.06
         }
       ]
     },
@@ -80729,9 +80729,9 @@
       "secid": "102.CL00Y",
       "name": "NYMEX原油",
       "code": "CL00Y",
-      "price": 81.82,
-      "changePct": 0.28,
-      "volume": 92052,
+      "price": 82.07,
+      "changePct": -0.27,
+      "volume": 3200,
       "amount": 0,
       "klines": [
         {
@@ -89833,14 +89833,26 @@
         {
           "d": "2026-12-08",
           "o": 81.32,
-          "c": 81.82,
+          "c": 82.28,
           "h": 82.65,
           "l": 80.8,
-          "v": 92052,
+          "v": 181312,
           "amount": 0,
           "amp": 2.27,
-          "chg": 0.28,
-          "delta": 0.23
+          "chg": 0.85,
+          "delta": 0.69
+        },
+        {
+          "d": "2026-12-09",
+          "o": 82.27,
+          "c": 82.07,
+          "h": 82.28,
+          "l": 81.98,
+          "v": 3200,
+          "amount": 0,
+          "amp": 0.36,
+          "chg": -0.27,
+          "delta": -0.22
         }
       ]
     },
@@ -89849,8 +89861,8 @@
       "secid": "100.UDI",
       "name": "美元指数",
       "code": "UDI",
-      "price": 104.88,
-      "changePct": 0.22,
+      "price": 104.75,
+      "changePct": 0.02,
       "volume": 0,
       "amount": 0,
       "klines": [
@@ -99049,14 +99061,26 @@
         {
           "d": "2026-12-08",
           "o": 104.65,
-          "c": 104.88,
+          "c": 104.73,
           "h": 104.94,
           "l": 104.6,
           "v": 0,
           "amount": 0,
           "amp": 0.32,
-          "chg": 0.22,
-          "delta": 0.23
+          "chg": 0.08,
+          "delta": 0.08
+        },
+        {
+          "d": "2026-12-09",
+          "o": 104.73,
+          "c": 104.75,
+          "h": 104.81,
+          "l": 104.7,
+          "v": 0,
+          "amount": 0,
+          "amp": 0.11,
+          "chg": 0.02,
+          "delta": 0.02
         }
       ]
     },
@@ -99065,10 +99089,10 @@
       "secid": "1.000300",
       "name": "沪深300",
       "code": "000300",
-      "price": 4013.84,
-      "changePct": 0.49,
-      "volume": 174472626,
-      "amount": 397348678083.2,
+      "price": 4013.67,
+      "changePct": 0,
+      "volume": 0,
+      "amount": 0,
       "klines": [
         {
           "d": "2024-01-02",
@@ -107908,8 +107932,8 @@
   "sourceStatus": [
     {
       "label": "期货主力",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "现货参考",
@@ -107923,38 +107947,38 @@
     },
     {
       "label": "股价 赣锋锂业",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 天齐锂业",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 盐湖股份",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 宁德时代",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 赣锋锂业H",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 天齐锂业H",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 Albemarle",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 SQM",
