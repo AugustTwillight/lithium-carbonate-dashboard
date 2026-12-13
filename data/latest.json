@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:14:22.916Z",
+  "generatedAt": "2026-12-13T08:04:23.858Z",
   "futures": {
     "secid": "225.lc2705",
     "name": "碳酸锂2705",
@@ -107464,7 +107464,7 @@
     {
       "label": "股价 赣锋锂业H",
       "ok": false,
-      "message": "fetch failed"
+      "message": "HTTP 502"
     },
     {
       "label": "股价 天齐锂业H",
@@ -107474,7 +107474,7 @@
     {
       "label": "股价 Albemarle",
       "ok": false,
-      "message": "fetch failed"
+      "message": "HTTP 502"
     },
     {
       "label": "股价 SQM",
@@ -107489,7 +107489,7 @@
     {
       "label": "宏观 沪深300",
       "ok": false,
-      "message": "fetch failed"
+      "message": "HTTP 502"
     },
     {
       "label": "宏观 纳斯达克",
@@ -107499,7 +107499,7 @@
     {
       "label": "宏观 NYMEX原油",
       "ok": false,
-      "message": "fetch failed"
+      "message": "HTTP 502"
     }
   ]
 }
