@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:04:23.858Z",
+  "generatedAt": "2026-12-13T23:59:11.687Z",
   "futures": {
     "secid": "225.lc2705",
     "name": "碳酸锂2705",
@@ -1733,7 +1733,7 @@
   },
   "spot": {
     "price": 85600,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dayPct": -1.21,
     "monthPct": -5.57,
     "yearPct": -9.42,
@@ -80141,9 +80141,9 @@
       "secid": "102.CL00Y",
       "name": "NYMEX原油",
       "code": "CL00Y",
-      "price": 76.95,
-      "changePct": -6.06,
-      "volume": 275114,
+      "price": 77.24,
+      "changePct": 0.05,
+      "volume": 1849,
       "amount": 0,
       "klines": [
         {
@@ -89289,6 +89289,18 @@
           "amp": 6.97,
           "chg": -6.06,
           "delta": -4.96
+        },
+        {
+          "d": "2026-12-14",
+          "o": 76.81,
+          "c": 77.24,
+          "h": 77.3,
+          "l": 76.78,
+          "v": 1849,
+          "amount": 0,
+          "amp": 0.67,
+          "chg": 0.05,
+          "delta": 0.04
         }
       ]
     },
@@ -89298,7 +89310,7 @@
       "name": "美元指数",
       "code": "UDI",
       "price": 105.49,
-      "changePct": -0.18,
+      "changePct": 0,
       "volume": 0,
       "amount": 0,
       "klines": [
@@ -98541,6 +98553,18 @@
           "amp": 0.72,
           "chg": -0.18,
           "delta": -0.19
+        },
+        {
+          "d": "2026-12-14",
+          "o": 105.45,
+          "c": 105.49,
+          "h": 105.51,
+          "l": 105.39,
+          "v": 0,
+          "amount": 0,
+          "amp": 0.11,
+          "chg": 0,
+          "delta": 0
         }
       ]
     },
@@ -107115,6 +107139,134 @@
   ],
   "news": [
     {
+      "id": "2738051167",
+      "title": "Lithium Price Analysis: Lithium Holds Near Yearly Lows as 2027 Supply Risks Build - Brave New Coin",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPejJzQUpFV3ItYWFfZU01MndsN0hZMEVvRjRvWXdJUW5fc0dKR0FVR2xSTjIya3ZFeDlUY05ZVzUycnNVRmV3aXpLeGhvRzhqUmxhZ3lybng0bTdmZDdhTUFxc1dqZ3lpa2hZZ2pqNDRNWWFaRVNVSVN6YlZRd1dmMk5wc3VrUjZsTEItNTRld01lODN5Ym5xUmhBc1l6WEFCTERzNnc1Vm5zVmJlUGR6dHZRQTQ?oc=5",
+      "pubDate": "2026-12-11 21:55:25",
+      "author": "Brave New Coin",
+      "summary": "Lithium Price Analysis: Lithium Holds Near Yearly Lows as 2027 Supply Risks Build Brave New Coin",
+      "lang": "en",
+      "source": "Brave New Coin",
+      "categories": [
+        "supply"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3575266717",
+      "title": "Copper, Uranium and Lithium Price Forecast: Weak Demand Limits Upside - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkhKQ1FOMzJzTjFYZTJOSWxkemtsVXRUeXR3QnN5OGthSXJaTEptUzBFbkNDdk00WkkzdVlMa01kUWZnei1JTUtJQ051OGtZUERzTGpNenU5c2N2cVFuZFJjRWo4U3R1V2pick9DVlNhN2VYM01Dcm9la0xTSmlQOXY4S2k5bGZ5V2d0TmFHX3NmQUZjSWJtTGx3d0NnWS16NVpjLUtSQkRvVlVVVlEydU9FZ3pSVHdWTWc?oc=5",
+      "pubDate": "2026-12-11 10:00:42",
+      "author": "FXEmpire",
+      "summary": "Copper, Uranium and Lithium Price Forecast: Weak Demand Limits Upside FXEmpire",
+      "lang": "en",
+      "source": "FXEmpire",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1739948280",
+      "title": "POSCO acquires 30% stake in Australian lithium mining subsidiary - The Korea Times",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR2UycTl0MUg0UUVlM01tUU96VXNzYlo2MGJaeHc1TUZIT1V0M1ltVnV3NXd1VEU5ejcwSmtBdXl0cXZFSmhNbXBqOVRndzNPbGhhVTRBRmVndGE1cnVUbmJwc3ZWMS1HUkRhaExLcHloZ1FYY2lHMkRZV3ZkNGZ4WW8xS0RkSVNPV1lzUG03ZGU4a3dpV1hsMGFpRUFvZElNMGFkMWtmaTYtMU56SlhVdkNrOE10UjNCSzZYc9IBwgFBVV95cUxQWFRWU0gwSWNBQzR0LV9UOWthZkp0WloxQWhzc3BPUE5Ib1o5Z2xEUzdzNXJRUzU1MW01bFREOWc3LUJXM3ZpcDB6Rlh3b0pSWDBxSTVqTEU5aG1STDJwYWlwb09SVlNteXVsNDhISkI4TElnMXFjTmRSY3VSQjRlS18xd2R5NmNNQjY3S2xLQ29jVzg4X05PNVM3MkV2cU1qMENfUndHZGFEenhienpGeldZTGY4azJUZzRZLXJEODQ4dw?oc=5",
+      "pubDate": "2026-12-11 04:39:04",
+      "author": "The Korea Times",
+      "summary": "POSCO acquires 30% stake in Australian lithium mining subsidiary The Korea Times",
+      "lang": "en",
+      "source": "The Korea Times",
+      "categories": [
+        "supply"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1674226512",
+      "title": "Lithium’s next dependency: Who sets the price? - Benchmark Source",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWx3ZlBLWHlSR3lBdVBHdWtBOUFSdGdrV0NMWHJYdnNWR2xQWHA3YUF0Qm1EMXpOaDNJQ0FLakZlNWJON3I5akNGWnYxTUQyT2hnS0Mwb0VJLS00cmxhcURrbnoxTHlzY1IwVjZSZFpNNXgyeC1JSGNBZDVhaGtXMGJMRE5IZGNOQXdod2J3NFBkZw?oc=5",
+      "pubDate": "2026-12-11 00:00:00",
+      "author": "Benchmark Source",
+      "summary": "Lithium’s next dependency: Who sets the price? Benchmark Source",
+      "lang": "en",
+      "source": "Benchmark Source",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1954583329",
+      "title": "Albemarle Abandons Kemerton Restart Amid Lithium Price Weakness - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb2E1bkduN0hMMkE0MkNmLTl5bzNtRmNPdDBNT0VQUktLTHFjZ1ZaOVJRQ3p0OU85eURnTG5GUTBxbGlZd0lyY19WdUNOOVh5YWxlaUZxaUN4Qi1qenpWVlhCMU85V1VEUkdxcy05SDJ2YWRVUUhRSE1HbF9IbnpSOThRZU8wcXpRSXc5SmVMNVJQM1Y2NEl0V1l6Zw?oc=5",
+      "pubDate": "2026-12-10 12:45:00",
+      "author": "Nasdaq",
+      "summary": "Albemarle Abandons Kemerton Restart Amid Lithium Price Weakness Nasdaq",
+      "lang": "en",
+      "source": "Nasdaq",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0.3333333333333333
+    },
+    {
+      "id": "3573865947",
+      "title": "SMM Lithium Flash | Argentina's October lithium carbonate output hits 12,058 t, up 12.6% YoY - Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOFdKRXI2MUp1VXQ2OFlPN3pUbDdPNU9sZWM3d3JJSFhqV0JpRG56Vmw1WldxRUJCWTBkeTVwdU1feFlFQUt2Q21qbm0tdjVUNnhiQzktSWhpSGJucHIzdUtpV3gxYllkTXUwY2FuYW1STUdzSi1LaXJiaWlIZGtsR1p6TzZEQU83NUs5MW50bXAyMzBLMDFwNV9PZ3pRTlRrYmtfeWZJWHJKaTE3am42ZFR1X2ZGUjZHT3BScXBrVEU2T3FTbXE4RUVjTW5hTW1NaDFOd1dVS1BGRVpkWHh1LVRNU1ZEdFBqcnhiQUVhQng1UQ?oc=5",
+      "pubDate": "2026-12-10 01:37:00",
+      "author": "Shanghai Metals Market",
+      "summary": "SMM Lithium Flash | Argentina's October lithium carbonate output hits 12,058 t, up 12.6% YoY Shanghai Metals Market",
+      "lang": "en",
+      "source": "Shanghai Metals Market",
+      "categories": [
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1189695966",
+      "title": "Kodal Minerals advances lithium mining in Mali - African Mining Market",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN3FmQ1BXVjdpWE16QWpEMUJ1Y2VXMGUtWndwTnBlWVZaZkV3cTU2SXFKd0VodVZnMzFTMDdvTkRBcXFZWEF5Xzd5dEphOG5uMzdpWElTckc5RDJkZ3g0UUdiS0ZPMmt5WGJDUTY2VnpfZzFGbl9oNEtpNlJ1UEptbmxpQjhCTnV2YWRobHN3?oc=5",
+      "pubDate": "2026-12-09 13:47:32",
+      "author": "African Mining Market",
+      "summary": "Kodal Minerals advances lithium mining in Mali African Mining Market",
+      "lang": "en",
+      "source": "African Mining Market",
+      "categories": [
+        "supply",
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2626225974",
+      "title": "Lithium Price Outlook Worsens as Demand Faces Headwinds -- Market Talk - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVNKX2llR0JIVE44M3Vvc21BbGQ5R0Z5T010WDNTUm9reGU3ampObWpYT0gwRFFWM1BPVnEwZzM4d3FqUWNVLTVJWlZOdnFCeFFqdEFWWGc5TEd3TVk5SVRTU3FjQS1uRTZaZXYwQlJoNmxUa216YW5tNzJ3OFVvNE5sRGQ2UGhFTTcxSHZUcmlvaFNkam5aSm9uQkdfeU0xZ1dFRk5CYTBzdEdERjZCeg?oc=5",
+      "pubDate": "2026-12-08 06:26:24",
+      "author": "Moomoo",
+      "summary": "Lithium Price Outlook Worsens as Demand Faces Headwinds -- Market Talk Moomoo",
+      "lang": "en",
+      "source": "Moomoo",
+      "categories": [
+        "demand",
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "4256731783",
+      "title": "Lithium Carbonate CIF CJK (Fastmarkets) Futures - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUlhrOWx5dE5BdFpaSFNJTXJINVhoRnpBWGNzakNsdzMyWU00TjI3c0QwVWVzaUZyYWN4NXhuUzNLS3VsREo0dWFla29CblE2SjY2U0RGMDBoQjhEVGNqeW8yZG41aV8xZzBtVkgwdVdZa2NMS3pHbGYtUGliY3VnVjZCYlZfWEZyMmZPRm15eWpicnNRaFcw?oc=5",
+      "pubDate": "2026-12-07 00:00:00",
+      "author": "CME Group",
+      "summary": "Lithium Carbonate CIF CJK (Fastmarkets) Futures CME Group",
+      "lang": "en",
+      "source": "CME Group",
+      "categories": [
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
       "id": "2656356874",
       "title": "天华新能宜春锂矿获采矿证，公司称矿山尚未开建 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0gyNDdsQnBaVkhoUUlzYk9yaXY2RVBiRGVtbnRybktCODZNcklQQ0lhSVFlSkh6cDFNc3E3dUt1RElWcVFPRG9qLVNVMmFtQ29Ec0FYM09zTG1lYWRKUDNzbXBWVjFVSVloMF9feFBWQl9ka29Zem1SMXhXRThqSzZDM3BpSmg3?oc=5",
@@ -107255,146 +107407,16 @@
       "sentiment": 0
     },
     {
-      "id": "338707933",
-      "title": "Fastmarkets to launch calculated FOB South America lithium carbonate, hydroxide prices - Fastmarkets",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFVXZ3YtbDU5aWxEVkVIMTV6ZDN1YVRfOXRuOFdia1M5OFF4OEFKTWtVdmp6ZEppQXJCdUVmcndnYTVIVFMwYkFWVEhfVzlSOWJsbmsxbkZCaTZ2aVhnbGp3OER6WmFFUTZoWlZfMzUzU2hzQ3hfbWJacFUzd09yWjduSDBva1M1RVFJdjNfeTFPYk5tS2VXUEVGdkhKSXJUOUJ5c0dIQ3lmYWtHOElnTmk2em5vcmQ2NHk2MnFzTXM?oc=5",
-      "pubDate": "2026-12-02 17:53:47",
-      "author": "Fastmarkets",
-      "summary": "Fastmarkets to launch calculated FOB South America lithium carbonate, hydroxide prices Fastmarkets",
-      "lang": "en",
-      "source": "Fastmarkets",
-      "categories": [
-        "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2297073517",
-      "title": "Lithium Ark hits 99.9% purity in lithium carbonate test - Canadian Mining Journal",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTZ0NXpHN2dSYVkzTm9lLWdTRXFhVUQ3bVBFV0hHN25pdzBCY1ZIRE5HNUZySk42ZDFtTUo1czBwRlRsOU5EcEZ4dExiTlFHbU82MTV3YXE4TkxtNFFuYnhFOEYwZFVPYjZPS2lyckFiUE4tZE9oSlBESS1GcGtSenpfU0NxSzdNYlNmWnVsZlFDcnBRR0JfV0lpNUNGblk?oc=5",
-      "pubDate": "2026-12-02 17:05:40",
-      "author": "Canadian Mining Journal",
-      "summary": "Lithium Ark hits 99.9% purity in lithium carbonate test Canadian Mining Journal",
-      "lang": "en",
-      "source": "Canadian Mining Journal",
-      "categories": [
-        "supply"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1794424747",
-      "title": "US Lithium Carbonate Prices Decline in November as Cautious Battery Procurement Weighs on Demand - ChemAnalyst",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS2RxQWFzOFQ5dWdlUmxnU0VYbGVCTW9uc1BNR1htZXJsSGlaS2R5c2hxYlZCbWhwUnQ4RERFNDdSX0pobUlmdlZ4UURNMG80NFRuNHQ0Wml3OUpxYndZdThPbFIxdkVCOFBTZ1hnbzYzcGc5WHJWeUNia0szaDBHb3BMaFhkM1paWlg5YS1jT090dWwwWTFyMjJNZ1d0b0NYbXplYklrUzlVRVhkeFJIQ1lKQXhSTnRVbWc?oc=5",
-      "pubDate": "2026-12-01 20:09:57",
-      "author": "ChemAnalyst",
-      "summary": "US Lithium Carbonate Prices Decline in November as Cautious Battery Procurement Weighs on Demand ChemAnalyst",
-      "lang": "en",
-      "source": "ChemAnalyst",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
       "id": "1489980482",
       "title": "Lithium Price Volatility: 4 Stocks With Long-Term Potential - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDNDZTI2TnExUkcxTEtaaFRHWGhHaHVIVTAyYk5lRGtpWmtoLVFoMHdLMTgxaEI4NGVyWDRzMmdmR18tZEVfNklkMlZpUDZXZExuRkRWYS1ENnlWb3ltY0c2TUVIQVo2ODVkaTRwcGxQUjFOTUY4VFNrUmhPY3hrVWZfem1zaExQMm1uQVVyaXBpeklqVkVKRkthZkhQeTA?oc=5",
-      "pubDate": "2026-11-30 11:57:00",
+      "pubDate": "2026-11-30 08:00:00",
       "author": "Yahoo Finance",
       "summary": "Lithium Price Volatility: 4 Stocks With Long-Term Potential Yahoo Finance",
       "lang": "en",
       "source": "Yahoo Finance",
       "categories": [
         "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "4256731783",
-      "title": "Lithium Carbonate CIF CJK (Fastmarkets) Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUlhrOWx5dE5BdFpaSFNJTXJINVhoRnpBWGNzakNsdzMyWU00TjI3c0QwVWVzaUZyYWN4NXhuUzNLS3VsREo0dWFla29CblE2SjY2U0RGMDBoQjhEVGNqeW8yZG41aV8xZzBtVkgwdVdZa2NMS3pHbGYtUGliY3VnVjZCYlZfWEZyMmZPRm15eWpicnNRaFcw?oc=5",
-      "pubDate": "2026-11-24 08:00:00",
-      "author": "CME Group",
-      "summary": "Lithium Carbonate CIF CJK (Fastmarkets) Futures CME Group",
-      "lang": "en",
-      "source": "CME Group",
-      "categories": [
-        "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3425996089",
-      "title": "Can lithium mining take off in Europe? - Chemical &amp; Engineering News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa01nb3B6SjJnSXo3ZzJDOXVMWlNsdm9VT0RzTjFFRGd6ankwc2U4OUtKMkwxWHVOZVphUU1sMFd2cFRPR2M2eF9ITG1qQldvbkQ5WTdIZjcycGlaNi1fT1NIc2VLMjN2eVhfQ0FZdlVZTE1NSWhnbUJIY1Ntd3hETm5DRVl5SzVQVHRzbGhuSmlCRVlYUFNmdlM0SQ?oc=5",
-      "pubDate": "2026-11-12 08:00:00",
-      "author": "Chemical &amp; Engineering News",
-      "summary": "Can lithium mining take off in Europe? Chemical & Engineering News",
-      "lang": "en",
-      "source": "Chemical &amp; Engineering News",
-      "categories": [
-        "supply"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "513767009",
-      "title": "Q3 2026 Lithium Price Review - Benchmark Source",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUpwTHRuYnptMlcyRDZXdDhIUnRUZWVpcFo0RnVaUkdsNkQtMlJldm0xcmVJT094RjhjdXF1WHZfSUV4dFpJWTgxb3pyOWFoQzVKNkQtOTdTdktTUDV6UUR2U0JPMlRQaF9ZRElGQWJZU1ZINjByT1YzLUloUi1WUVNWVURpdEsyalRzVkEyd2YzT1Z2blg2dF9DMDNyQUVTLVZrN3hBdFpYU1pfUGc3NFVUOXBoYjcyUkJxdFNYcw?oc=5",
-      "pubDate": "2026-10-02 07:00:00",
-      "author": "Benchmark Source",
-      "summary": "Q3 2026 Lithium Price Review Benchmark Source",
-      "lang": "en",
-      "source": "Benchmark Source",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3555869058",
-      "title": "Lithium mining in the Americas: planning to address community and environmental impacts - Stockholm Environment Institute",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2puSDQwY1RlcEpjM2gwa3loLWdDeEpLTEItd2RxYmRMWVFBWUNvQmxJMzdmeGo1cmtTSFB6bDVnSnR2ZkpzRXZHRlNaNV92VmN6dHNqYUhETFNHMThjNlJTQjlFSkJtSmxhOHRKR3NNZ19EcFVIRlFjNGtXbHJaMw?oc=5",
-      "pubDate": "2026-09-10 02:58:21",
-      "author": "Stockholm Environment Institute",
-      "summary": "Lithium mining in the Americas: planning to address community and environmental impacts Stockholm Environment Institute",
-      "lang": "en",
-      "source": "Stockholm Environment Institute",
-      "categories": [
-        "environment",
-        "supply",
-        "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3727937909",
-      "title": "Future water constraints on United States lithium mining under climate change | Communications Earth &amp; Environment - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82eHlZN2Nqd29DNm15ZHdBX1RqTmd3Q0Z4cnl4U3J0RW93QmFoUzVwMFIxVC16NzlZNEFKWkJYdmljRHpYX1p2Q21DSi1Kd3Rub3dSTHRPaV9PNHZNS2ZN?oc=5",
-      "pubDate": "2026-05-28 07:00:00",
-      "author": "Nature",
-      "summary": "Future water constraints on United States lithium mining under climate change | Communications Earth & Environment Nature",
-      "lang": "en",
-      "source": "Nature",
-      "categories": [
-        "environment",
-        "supply"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3847838595",
-      "title": "USA: Boom in lithium mining across Nevada is violating the rights of Indigenous Peoples - Amnesty International",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd0JPb1I5eEswZlZwRHQtNm5XZDdIV2V0TVluUDNaT3pQY0VkQWJGZWduLWFoQUJhcXZaUnpRMXFNYUtrUEFNbl9ZY1VCWDB4dWZNbG9rR0t3Z2pPNW5QaGFEdnF2aGJSWXl2aUFOUWN6N2lPa09RNzI4OHVtZ0xKZU4tVmVScnJhMmtMSnU1dkxzbGdTUzZIWDJPSEE4UHdMSlltN3c2MWNhVnQ4VjhDd0pTX0VRNTNXYmc2UTFzR3VfanMxc3hSOUVfeEdIRWc?oc=5",
-      "pubDate": "2026-05-12 07:00:00",
-      "author": "Amnesty International",
-      "summary": "USA: Boom in lithium mining across Nevada is violating the rights of Indigenous Peoples Amnesty International",
-      "lang": "en",
-      "source": "Amnesty International",
-      "categories": [
-        "supply",
-        "demand"
       ],
       "sentiment": 0
     }
@@ -107428,13 +107450,13 @@
   "sourceStatus": [
     {
       "label": "期货主力",
-      "ok": false,
-      "message": "No futures quote"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "现货参考",
-      "ok": false,
-      "message": "Spot source unavailable: HTTP 401"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "新闻",
@@ -107443,63 +107465,63 @@
     },
     {
       "label": "股价 赣锋锂业",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 天齐锂业",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 盐湖股份",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 宁德时代",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 赣锋锂业H",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 天齐锂业H",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 Albemarle",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 SQM",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "宏观 美元指数",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "宏观 沪深300",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "宏观 纳斯达克",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "宏观 NYMEX原油",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     }
   ]
 }
