@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T10:57:51.122Z",
+  "generatedAt": "2026-12-16T04:57:56.709Z",
   "futures": {
     "secid": "225.lc2705",
     "name": "碳酸锂2705",
     "code": "lc2705",
-    "price": 85060,
-    "changePct": 4.6,
-    "volume": 187641,
-    "amount": 15912343300,
+    "price": 89020,
+    "changePct": 5.08,
+    "volume": 218734,
+    "amount": 19198836100,
     "contract": "lc2705",
     "klines": [
       {
@@ -1685,70 +1685,87 @@
         "h": 85720,
         "l": 83640,
         "v": 187641,
-        "amount": 15912343300,
+        "amount": 15912343296,
         "amp": 2.56,
         "chg": 4.6,
         "delta": 3740
+      },
+      {
+        "d": "2026-12-15",
+        "o": 84940,
+        "c": 85160,
+        "h": 85900,
+        "l": 83180,
+        "v": 150712,
+        "amount": 12770683136,
+        "amp": 3.21,
+        "chg": 0.42,
+        "delta": 360
+      },
+      {
+        "d": "2026-12-16",
+        "o": 85100,
+        "c": 89020,
+        "h": 89880,
+        "l": 84960,
+        "v": 218734,
+        "amount": 19198836100,
+        "amp": 5.81,
+        "chg": 5.08,
+        "delta": 4300
       }
     ],
     "contracts": [
       {
         "contract": "lc2705",
         "name": "碳酸锂2705",
-        "price": 85060,
-        "changePct": 4.6,
-        "volume": 187641
+        "price": 89020,
+        "changePct": 5.08,
+        "volume": 218734
       },
       {
         "contract": "lc2701",
         "name": "碳酸锂2701",
-        "price": 86480,
-        "changePct": 3.22,
-        "volume": 94924
+        "price": 89900,
+        "changePct": 4,
+        "volume": 77082
       },
       {
         "contract": "lc2703",
         "name": "碳酸锂2703",
-        "price": 84320,
-        "changePct": 4.07,
-        "volume": 9049
+        "price": 88420,
+        "changePct": 4.94,
+        "volume": 15264
       },
       {
         "contract": "lc2702",
         "name": "碳酸锂2702",
-        "price": 84940,
-        "changePct": 3.33,
-        "volume": 5593
+        "price": 88640,
+        "changePct": 4.33,
+        "volume": 7515
       },
       {
         "contract": "lc2706",
         "name": "碳酸锂2706",
-        "price": 85080,
-        "changePct": 4.75,
-        "volume": 3531
+        "price": 89020,
+        "changePct": 5.3,
+        "volume": 2935
       },
       {
         "contract": "lc2704",
         "name": "碳酸锂2704",
-        "price": 85280,
-        "changePct": 4.31,
-        "volume": 960
-      },
-      {
-        "contract": "lc2612",
-        "name": "碳酸锂2612",
-        "price": 86400,
-        "changePct": 3.52,
-        "volume": 776
+        "price": 89200,
+        "changePct": 4.65,
+        "volume": 739
       }
     ]
   },
   "spot": {
-    "price": 86900,
-    "date": "2026-12-15",
-    "dayPct": -0.4,
-    "monthPct": -2.96,
-    "yearPct": -9.34,
+    "price": 88500,
+    "date": "2026-12-16",
+    "dayPct": 1.84,
+    "monthPct": -0.62,
+    "yearPct": -8.81,
     "unit": "CNY/T",
     "sourceName": "Trading Economics / Jina Reader",
     "sourceUrl": "https://tradingeconomics.com/commodity/lithium"
@@ -1760,10 +1777,10 @@
       "name": "天齐锂业",
       "code": "09696",
       "role": "上游锂矿",
-      "price": 20.16,
-      "changePct": 1.46,
-      "volume": 2483200,
-      "amount": 50085728,
+      "price": 20.88,
+      "changePct": 3.47,
+      "volume": 3955600,
+      "amount": 81485804,
       "klines": [
         {
           "d": "2024-01-02",
@@ -10476,6 +10493,30 @@
           "amp": 2.26,
           "chg": 1.46,
           "delta": 0.29
+        },
+        {
+          "d": "2026-12-15",
+          "o": 20,
+          "c": 20.18,
+          "h": 20.28,
+          "l": 19.68,
+          "v": 2094000,
+          "amount": 41843302,
+          "amp": 2.98,
+          "chg": 0.1,
+          "delta": 0.02
+        },
+        {
+          "d": "2026-12-16",
+          "o": 20.16,
+          "c": 20.88,
+          "h": 21.04,
+          "l": 20,
+          "v": 3955600,
+          "amount": 81485804,
+          "amp": 5.15,
+          "chg": 3.47,
+          "delta": 0.7
         }
       ]
     },
@@ -10485,10 +10526,10 @@
       "name": "赣锋锂业",
       "code": "002460",
       "role": "上游锂盐",
-      "price": 33.8,
-      "changePct": 1.41,
-      "volume": 274554,
-      "amount": 934747708.76,
+      "price": 34.31,
+      "changePct": 1.93,
+      "volume": 264273,
+      "amount": 904044426.12,
       "klines": [
         {
           "d": "2024-01-02",
@@ -19057,6 +19098,30 @@
           "amp": 2.79,
           "chg": 1.41,
           "delta": 0.47
+        },
+        {
+          "d": "2026-12-15",
+          "o": 33.47,
+          "c": 33.66,
+          "h": 33.8,
+          "l": 32.91,
+          "v": 190723,
+          "amount": 636890228.85,
+          "amp": 2.63,
+          "chg": -0.41,
+          "delta": -0.14
+        },
+        {
+          "d": "2026-12-16",
+          "o": 33.57,
+          "c": 34.31,
+          "h": 34.6,
+          "l": 33.56,
+          "v": 264273,
+          "amount": 904044426.12,
+          "amp": 3.09,
+          "chg": 1.93,
+          "delta": 0.65
         }
       ]
     },
@@ -19066,10 +19131,10 @@
       "name": "天齐锂业",
       "code": "002466",
       "role": "上游锂矿",
-      "price": 32.64,
-      "changePct": 1.52,
-      "volume": 246497,
-      "amount": 809499080.17,
+      "price": 33.19,
+      "changePct": 2,
+      "volume": 241574,
+      "amount": 798322351.46,
       "klines": [
         {
           "d": "2024-01-02",
@@ -27638,6 +27703,30 @@
           "amp": 2.89,
           "chg": 1.52,
           "delta": 0.49
+        },
+        {
+          "d": "2026-12-15",
+          "o": 32.43,
+          "c": 32.54,
+          "h": 32.68,
+          "l": 31.88,
+          "v": 177091,
+          "amount": 572391178.29,
+          "amp": 2.45,
+          "chg": -0.31,
+          "delta": -0.1
+        },
+        {
+          "d": "2026-12-16",
+          "o": 32.58,
+          "c": 33.19,
+          "h": 33.45,
+          "l": 32.41,
+          "v": 241574,
+          "amount": 798322351.46,
+          "amp": 3.2,
+          "chg": 2,
+          "delta": 0.65
         }
       ]
     },
@@ -27647,10 +27736,10 @@
       "name": "盐湖股份",
       "code": "000792",
       "role": "盐湖提锂",
-      "price": 24.06,
-      "changePct": 2.82,
-      "volume": 604317,
-      "amount": 1461816292.87,
+      "price": 24.17,
+      "changePct": 0.42,
+      "volume": 308987,
+      "amount": 751072236.47,
       "klines": [
         {
           "d": "2024-01-02",
@@ -36219,6 +36308,30 @@
           "amp": 3.38,
           "chg": 2.82,
           "delta": 0.66
+        },
+        {
+          "d": "2026-12-15",
+          "o": 23.99,
+          "c": 24.07,
+          "h": 24.17,
+          "l": 23.75,
+          "v": 365138,
+          "amount": 875010499.96,
+          "amp": 1.75,
+          "chg": 0.04,
+          "delta": 0.01
+        },
+        {
+          "d": "2026-12-16",
+          "o": 24.06,
+          "c": 24.17,
+          "h": 24.55,
+          "l": 24.01,
+          "v": 308987,
+          "amount": 751072236.47,
+          "amp": 2.24,
+          "chg": 0.42,
+          "delta": 0.1
         }
       ]
     },
@@ -36228,10 +36341,10 @@
       "name": "宁德时代",
       "code": "300750",
       "role": "下游电池",
-      "price": 207.84,
-      "changePct": 0.73,
-      "volume": 366643,
-      "amount": 7627379168.08,
+      "price": 206.76,
+      "changePct": 0.71,
+      "volume": 161829,
+      "amount": 3317959866.62,
       "klines": [
         {
           "d": "2024-01-02",
@@ -44796,10 +44909,34 @@
           "h": 210.55,
           "l": 205.76,
           "v": 366643,
-          "amount": 7627379168.08,
+          "amount": 7627379168,
           "amp": 2.32,
           "chg": 0.73,
           "delta": 1.5
+        },
+        {
+          "d": "2026-12-15",
+          "o": 207.88,
+          "c": 205.3,
+          "h": 207.88,
+          "l": 201.88,
+          "v": 354408,
+          "amount": 7225720780,
+          "amp": 2.89,
+          "chg": -1.22,
+          "delta": -2.54
+        },
+        {
+          "d": "2026-12-16",
+          "o": 204.2,
+          "c": 206.76,
+          "h": 207.8,
+          "l": 202.89,
+          "v": 161829,
+          "amount": 3317959866.62,
+          "amp": 2.39,
+          "chg": 0.71,
+          "delta": 1.46
         }
       ]
     },
@@ -44809,10 +44946,10 @@
       "name": "赣锋锂业",
       "code": "01772",
       "role": "上游锂盐",
-      "price": 19.42,
-      "changePct": 2.1,
-      "volume": 12704093,
-      "amount": 245999718,
+      "price": 19.94,
+      "changePct": 2.36,
+      "volume": 8433925,
+      "amount": 165617353,
       "klines": [
         {
           "d": "2024-01-02",
@@ -53537,6 +53674,30 @@
           "amp": 3.42,
           "chg": 2.1,
           "delta": 0.4
+        },
+        {
+          "d": "2026-12-15",
+          "o": 19.14,
+          "c": 19.48,
+          "h": 19.58,
+          "l": 18.9,
+          "v": 6577200,
+          "amount": 126955273,
+          "amp": 3.5,
+          "chg": 0.31,
+          "delta": 0.06
+        },
+        {
+          "d": "2026-12-16",
+          "o": 19.2,
+          "c": 19.94,
+          "h": 19.99,
+          "l": 19.16,
+          "v": 8433925,
+          "amount": 165617353,
+          "amp": 4.26,
+          "chg": 2.36,
+          "delta": 0.46
         }
       ]
     },
@@ -53546,10 +53707,10 @@
       "name": "美国雅保",
       "code": "ALB",
       "role": "国际锂业",
-      "price": 78.61,
-      "changePct": 0.58,
-      "volume": 2037814,
-      "amount": 160558839,
+      "price": 76.77,
+      "changePct": -1.8,
+      "volume": 1709457,
+      "amount": 132075261,
       "klines": [
         {
           "d": "2024-01-02",
@@ -62430,6 +62591,30 @@
           "amp": 2.05,
           "chg": 0.58,
           "delta": 0.45
+        },
+        {
+          "d": "2026-12-14",
+          "o": 79.25,
+          "c": 78.18,
+          "h": 81.77,
+          "l": 78.14,
+          "v": 1575900,
+          "amount": 125113035,
+          "amp": 4.62,
+          "chg": -0.55,
+          "delta": -0.43
+        },
+        {
+          "d": "2026-12-15",
+          "o": 78.37,
+          "c": 76.77,
+          "h": 79.505,
+          "l": 76.62,
+          "v": 1709457,
+          "amount": 132075261,
+          "amp": 3.69,
+          "chg": -1.8,
+          "delta": -1.41
         }
       ]
     },
@@ -62439,10 +62624,10 @@
       "name": "智利矿业化工",
       "code": "SQM",
       "role": "国际锂业",
-      "price": 47.46,
-      "changePct": 0.66,
-      "volume": 667353,
-      "amount": 31735289,
+      "price": 47.79,
+      "changePct": 0.7,
+      "volume": 875801,
+      "amount": 42143401,
       "klines": [
         {
           "d": "2024-01-02",
@@ -71335,6 +71520,18 @@
           "amp": 2.36,
           "chg": 0.66,
           "delta": 0.31
+        },
+        {
+          "d": "2026-12-15",
+          "o": 47.94,
+          "c": 47.79,
+          "h": 48.9,
+          "l": 47.543,
+          "v": 875801,
+          "amount": 42143401,
+          "amp": 2.86,
+          "chg": 0.7,
+          "delta": 0.33
         }
       ]
     }
@@ -71345,9 +71542,9 @@
       "secid": "100.NDX",
       "name": "纳斯达克",
       "code": "NDX",
-      "price": 23308.75,
-      "changePct": -1.18,
-      "volume": 7579645952,
+      "price": 23106.43,
+      "changePct": -0.87,
+      "volume": 8690359296,
       "amount": 0,
       "klines": [
         {
@@ -80241,6 +80438,18 @@
           "amp": 2.58,
           "chg": -1.18,
           "delta": -279.21
+        },
+        {
+          "d": "2026-12-15",
+          "o": 23525.23,
+          "c": 23106.43,
+          "h": 23543.52,
+          "l": 23104.2,
+          "v": 8690359296,
+          "amount": 0,
+          "amp": 1.88,
+          "chg": -0.87,
+          "delta": -202.32
         }
       ]
     },
@@ -80249,9 +80458,9 @@
       "secid": "102.CL00Y",
       "name": "NYMEX原油",
       "code": "CL00Y",
-      "price": 76.65,
-      "changePct": -1.12,
-      "volume": 33621,
+      "price": 76.57,
+      "changePct": 0.64,
+      "volume": 9337,
       "amount": 0,
       "klines": [
         {
@@ -89413,14 +89622,26 @@
         {
           "d": "2026-12-15",
           "o": 77.4,
-          "c": 76.65,
+          "c": 76.12,
           "h": 78.05,
-          "l": 76.5,
-          "v": 33621,
+          "l": 75.57,
+          "v": 175160,
           "amount": 0,
-          "amp": 2,
-          "chg": -1.12,
-          "delta": -0.87
+          "amp": 3.2,
+          "chg": -1.81,
+          "delta": -1.4
+        },
+        {
+          "d": "2026-12-16",
+          "o": 76.1,
+          "c": 76.57,
+          "h": 76.75,
+          "l": 75.81,
+          "v": 9337,
+          "amount": 0,
+          "amp": 1.24,
+          "chg": 0.64,
+          "delta": 0.49
         }
       ]
     },
@@ -89429,8 +89650,8 @@
       "secid": "100.UDI",
       "name": "美元指数",
       "code": "UDI",
-      "price": 105.8,
-      "changePct": 0.29,
+      "price": 106,
+      "changePct": 0.17,
       "volume": 0,
       "amount": 0,
       "klines": [
@@ -98677,14 +98898,38 @@
         {
           "d": "2026-12-14",
           "o": 105.45,
-          "c": 105.8,
-          "h": 105.83,
+          "c": 105.92,
+          "h": 105.97,
           "l": 105.39,
           "v": 0,
           "amount": 0,
+          "amp": 0.55,
+          "chg": 0.41,
+          "delta": 0.43
+        },
+        {
+          "d": "2026-12-15",
+          "o": 105.91,
+          "c": 105.82,
+          "h": 106.11,
+          "l": 105.67,
+          "v": 0,
+          "amount": 0,
           "amp": 0.42,
-          "chg": 0.29,
-          "delta": 0.31
+          "chg": -0.09,
+          "delta": -0.1
+        },
+        {
+          "d": "2026-12-16",
+          "o": 105.82,
+          "c": 106,
+          "h": 106.02,
+          "l": 105.78,
+          "v": 0,
+          "amount": 0,
+          "amp": 0.23,
+          "chg": 0.17,
+          "delta": 0.18
         }
       ]
     },
@@ -98693,10 +98938,10 @@
       "secid": "1.000300",
       "name": "沪深300",
       "code": "000300",
-      "price": 3991.33,
-      "changePct": -0.17,
-      "volume": 144589158,
-      "amount": 363857203893,
+      "price": 4003.67,
+      "changePct": 0.31,
+      "volume": 80261877,
+      "amount": 243789973462,
       "klines": [
         {
           "d": "2024-01-02",
@@ -107277,22 +107522,218 @@
           "amp": 0.66,
           "chg": -0.17,
           "delta": -6.92
+        },
+        {
+          "d": "2026-12-16",
+          "o": 3967.76,
+          "c": 4003.67,
+          "h": 4012.61,
+          "l": 3965.31,
+          "v": 80261877,
+          "amount": 243789973462,
+          "amp": 1.19,
+          "chg": 0.31,
+          "delta": 12.34
         }
       ]
     }
   ],
   "news": [
     {
-      "id": "2738051167",
-      "title": "Lithium Price Analysis: Lithium Holds Near Yearly Lows as 2027 Supply Risks Build - Brave New Coin",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPejJzQUpFV3ItYWFfZU01MndsN0hZMEVvRjRvWXdJUW5fc0dKR0FVR2xSTjIya3ZFeDlUY05ZVzUycnNVRmV3aXpLeGhvRzhqUmxhZ3lybng0bTdmZDdhTUFxc1dqZ3lpa2hZZ2pqNDRNWWFaRVNVSVN6YlZRd1dmMk5wc3VrUjZsTEItNTRld01lODN5Ym5xUmhBc1l6WEFCTERzNnc1Vm5zVmJlUGR6dHZRQTQ?oc=5",
-      "pubDate": "2026-12-11 21:55:25",
-      "author": "Brave New Coin",
-      "summary": "Lithium Price Analysis: Lithium Holds Near Yearly Lows as 2027 Supply Risks Build Brave New Coin",
+      "id": "2104416540",
+      "title": "Singaporean firm targets West Africa’s first battery-grade lithium carbonate refinery with plans to produce 18,270 tonnes annually - Business Insider Africa",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZTVhTmVrN0ZhaWQxUUdPRHFOUjBjaXZmejBSQkU2dUVudWs4MDhSSzk0U0c5cTZaQ1dWclFXb3BjbVZMZzdtcnhjX3VIb2RzU1hxZ0NNbk1GMmpCMmtRMk1rbElTYklKYVZ4NV9fZnd3R3JjSW8zRjF0SGxod1hzMDZ5RktnVjVWcTZEbHRhaEd1MTZTbjl2QkJGS1RwUGlHZ0E1OEdrNmdiZ0dtTnRvWmxmNVpqYnFHcjJXSEdmUG4tSVdJWE5yOU9aTVBzRjJBZTFNaGx0QVk?oc=5",
+      "pubDate": "2026-12-15 10:12:06",
+      "author": "Business Insider Africa",
+      "summary": "Singaporean firm targets West Africa’s first battery-grade lithium carbonate refinery with plans to produce 18,270 tonnes annually Business Insider Africa",
       "lang": "en",
-      "source": "Brave New Coin",
+      "source": "Business Insider Africa",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2977230798",
+      "title": "U.S. Lithium Mining Market Growth, Outlook and Forecast - SNS Insider",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DQXBGUTBTaTN2NmFhTFNhaW1SMF9ZejdzZ1VLZ0RtWTc0d2FEWE8yTWp6SWxHYTJvZ1pSako5YTQ0b1N2aU5USFRhZmY2TGZDYVRfbGgyLU16eTNhaUlHUTJkNTQxU0poUnB3?oc=5",
+      "pubDate": "2026-12-15 09:06:34",
+      "author": "SNS Insider",
+      "summary": "U.S. Lithium Mining Market Growth, Outlook and Forecast SNS Insider",
+      "lang": "en",
+      "source": "SNS Insider",
+      "categories": [
+        "supply",
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3330165392",
+      "title": "CMFC, Singapore’s Greta Minerals sign contract for Nigeria’s first lithium carbonate refinery - Vanguard News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRlN0Snh4WXNLVE1rU1VlVWtTZFBOX1dKYXplUGlTS19RU01tMjRYOFNDeG5NaE9IN0gxZmd1cG9Jd0d2clpKUVVzYkZVdURSMTc0ZjZRY21DMWJGOGZvZ1Jrd1VrQjNRY0VFQXZxSVRqeG5BclpHYldTRTRIM2F3NjR5TlhJZWRWMS1sRGhZSVVTTl9Fb3lUZHFCM3hzQ3E2M2Y3QndDUVFZelE0QTVOT0o1VFpLQV9mVUpkQlVxck40djd3emfSAcsBQVVfeXFMTVdIb21LcGx1eVkwd2xsVmp6UmxBSjF3akpTYWJDcVBMWm9aSFVJOEFZYW1XSnluVHpKSDZaWG1hTVZNemhKemlRdEFnYmZxcGVSUmR3NlBlT05BMm5PVHBJYkVrdVdBdWZ2SmsyS2RvYjVFZmN1VWh1Q1h5cGVEaGlqQlB1c3publhCQVBNMmdUazBBUzZOcjJTVXpRYXlCajZDcnhGZmlQelduZFdzX3ZEZ1M4WTdPeG1xY2hmeVJPaXA4QTh6MFA3MlU?oc=5",
+      "pubDate": "2026-12-15 09:01:44",
+      "author": "Vanguard News",
+      "summary": "CMFC, Singapore’s Greta Minerals sign contract for Nigeria’s first lithium carbonate refinery Vanguard News",
+      "lang": "en",
+      "source": "Vanguard News",
       "categories": [
         "supply"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2495213915",
+      "title": "碳酸锂市场价格评估日度报告（20261215）_期市动态 - 中金在线",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Fbkc0czlYQS0yWHFlQk5jbFAxMnUtM1JlMzBPdEhTYnkwOTVPVG1iZWxKdGxTOGl1WkNBMGFvUDk2dF9RblBmdGcwWHNLdjRLam8wanhFTFNKd1ZRUl9xWVA5M3hvOGV6RnVWa0l3?oc=5",
+      "pubDate": "2026-12-15 05:34:09",
+      "author": "中金在线",
+      "summary": "碳酸锂市场价格评估日度报告（20261215）_期市动态 中金在线",
+      "lang": "zh",
+      "source": "中金在线",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "4078292274",
+      "title": "KOSDAQ Lithium Producer Investigated for Swapping Borrowed Lithium Carbonate - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS1BWQ1hDUnVLZmZNQzhwTFZFUjVwcklWRFVBX3RGUjloM29vSWlLeWJYVUFYMmJCR0h2MHp3VlRUaGpKQXVEMmJLZ3hEd2R6V2pZR1pyeXFjdlN2TmFuQmkyOEcxRXZFdElfWl93VUt4dDRITDRrTGxVUkhGU2JNeXQ3MFc3S0Vk?oc=5",
+      "pubDate": "2026-12-15 04:48:19",
+      "author": "조선일보",
+      "summary": "KOSDAQ Lithium Producer Investigated for Swapping Borrowed Lithium Carbonate 조선일보",
+      "lang": "en",
+      "source": "조선일보",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1691161736",
+      "title": "目标“十五五”，锂矿年开采量较“十四五”末增长超50%丨关注四川“十五五”自然资源① - 四川新闻",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KemV0ZFlMMnAyWDRzSzNFSzVldkRxOUpKWEk2d19hbF94aUY1aERuS3pZeDVVNE9RNjZRUWRwZ3dlcmdZSkxhUlRPd0s5TmNIcWhFamVQNmpBd3p5SVVTR3MtMA?oc=5",
+      "pubDate": "2026-12-15 04:47:11",
+      "author": "四川新闻",
+      "summary": "目标“十五五”，锂矿年开采量较“十四五”末增长超50%丨关注四川“十五五”自然资源① 四川新闻",
+      "lang": "zh",
+      "source": "四川新闻",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1258467719",
+      "title": "碳酸锂期现背离，锂电股全线走低，宁德时代跌超4% - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGRrbDNGX2FiV3YwcF9WRThhRGlPb21jWXU0VEJWNks5TXFzM3p5SXJPZmpTOGNnY0tSMDVVVXlfdEE5cktmVHZLVFRZZnRsemw5YWFXWjFZTWxuUS15RFQ3MUo3TlpISG9hN3dJcnd5b2FMUk1WTmduMy1YMzlMN0NNME8xXzM5?oc=5",
+      "pubDate": "2026-12-15 02:38:14",
+      "author": "Sohu",
+      "summary": "碳酸锂期现背离，锂电股全线走低，宁德时代跌超4% Sohu",
+      "lang": "zh",
+      "source": "Sohu",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2520708539",
+      "title": "光大期货1214热点追踪：碳酸锂逆势上涨，未来还有多大空间？ - 新浪财经_金融信息服务商",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVFFzYzBEaHlFVUlTaEV1RlB5N2gtQjdreFhUUXBaLTlpZTQ3Yno4ak5YeTRVUG1pMjNObEdrdUU4R25vNV9MQkZsd3RFN29rengzZ2toZGJ5WHRUUndSb1RPSUI0WkRtUE9YN25ZSzlfU3cta2hLWXdtT3VCaFZHMHdmNk9xNGdodVl6eGo4X1lkN3FyenRReA?oc=5",
+      "pubDate": "2026-12-15 02:15:43",
+      "author": "新浪财经_金融信息服务商",
+      "summary": "光大期货1214热点追踪：碳酸锂逆势上涨，未来还有多大空间？ 新浪财经_金融信息服务商",
+      "lang": "zh",
+      "source": "新浪财经_金融信息服务商",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3674343467",
+      "title": "津巴布韦面临锂矿库存积压风险 - 国际储能网",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QcERRd2JEOVRHWWlSaUlBSzR6Zkt1blkweGVyY2Z0c2ZGX3htWWlSRmxDU1JzdDR1bTlWeVc5R2xQUUktSDVIeEwtcG5kVEljY3dkN2tMMll5RFAwVTdHOTFB?oc=5",
+      "pubDate": "2026-12-15 01:54:25",
+      "author": "国际储能网",
+      "summary": "津巴布韦面临锂矿库存积压风险 国际储能网",
+      "lang": "zh",
+      "source": "国际储能网",
+      "categories": [
+        "supply",
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "107002775",
+      "title": "洛浦县和田昆冈经济技术开发区新疆锂驰年产6000吨碳酸锂项目建设稳步推进 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSk9iVWZNU3otVC1aQllOd19GejVzcFp4SkxFR0FZSVdIS0NQMDQ3Wmt3LVR1V0Y2QVdLZVM4cEVxdjJmZGR6M3o3T0hzeXRlQnJxTS1GMVdyYlI0b2plZjduN3k3YmgwN25JSjNHRFdTTkdwNGVWNEtwdFRkUmplQzRjdw?oc=5",
+      "pubDate": "2026-12-14 11:33:35",
+      "author": "中国新闻网",
+      "summary": "洛浦县和田昆冈经济技术开发区新疆锂驰年产6000吨碳酸锂项目建设稳步推进 中国新闻网",
+      "lang": "zh",
+      "source": "中国新闻网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "272358662",
+      "title": "期货收评：抢出口窗口引爆锂市！碳酸锂暴涨超4% 能化系集体重挫 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHFyWGl3b2pWdTRxdFFBMDdOMm05WXJsbGk3V2t3d3dCODU0Ukd2LVlYS1JwRWpPLU0xQzNoNjFoM1dOeWh3SkV1Vk02aUVIdml4ZzA2Mm5GcWdDQ0ZycmFyb01WWGxtNWJqSE91NXMxQWhhTWNCRW9LS2c3dGtzRUJCY2U5SGx4V1M0ZQ?oc=5",
+      "pubDate": "2026-12-14 07:28:28",
+      "author": "21财经",
+      "summary": "期货收评：抢出口窗口引爆锂市！碳酸锂暴涨超4% 能化系集体重挫 21财经",
+      "lang": "zh",
+      "source": "21财经",
+      "categories": [
+        "policy"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "556000462",
+      "title": "期货收评：抢出口窗口引爆锂市！碳酸锂暴涨超4% 能化系集体重挫 - 同花顺",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VeVFlX2pUTEJQd01haFljUnRZa3Z0Y3BFa1ZFOUhRWkxoejh6bTNEbmR1QktJcDRDNlVvMEdEWExsMEwwMUR4cVktVG03OFNVOXFWRmlkb1BqcVI4OFE?oc=5",
+      "pubDate": "2026-12-14 07:06:05",
+      "author": "同花顺",
+      "summary": "期货收评：抢出口窗口引爆锂市！碳酸锂暴涨超4% 能化系集体重挫 同花顺",
+      "lang": "zh",
+      "source": "同花顺",
+      "categories": [
+        "policy"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "249828368",
+      "title": "电池板块大涨超2%！碳酸锂价格复苏上游材料走强 - Jiemian.com",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCQU9hUXFwdUhXaXJ1bVFmSlRPYjdSUnJOS3B1Z2RkYVZVVTgtQ2tFTk1UeXFkUFFkNWpKZXFmSmphV1BNT1Y2eFpzbnRsMHZKdXZFb0p3?oc=5",
+      "pubDate": "2026-12-14 02:24:43",
+      "author": "Jiemian.com",
+      "summary": "电池板块大涨超2%！碳酸锂价格复苏上游材料走强 Jiemian.com",
+      "lang": "zh",
+      "source": "Jiemian.com",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1039556079",
+      "title": "COMMENTARY: Lithium has a double problem — price and pricing - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPalhRV0ZMaDJXdVFaeTlsVDNrSndYOU5QNHZIVUkxVkJUYVV3LW9vVURzU0Vlb3VTa1JPbFBaVEVDWDZwQW9ya1RwNnpJZ0lzT0hqYlNqa0EwLVdvUG5VMDFkTjFITHIyWGRBeU9TNVBPUGV1bEdlUHBUenNDclNNVUtQa1BNMEtfTVBmaml4VDlSeWt2T3Y1RmNoOTRCZDJUMjU0R1Z4RkJ4a0Z1MHc?oc=5",
+      "pubDate": "2026-12-11 13:31:42",
+      "author": "Reuters",
+      "summary": "COMMENTARY: Lithium has a double problem — price and pricing Reuters",
+      "lang": "en",
+      "source": "Reuters",
+      "categories": [
+        "demand"
       ],
       "sentiment": 0
     },
@@ -107311,20 +107752,6 @@
       "sentiment": 0
     },
     {
-      "id": "1739948280",
-      "title": "POSCO acquires 30% stake in Australian lithium mining subsidiary - The Korea Times",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR2UycTl0MUg0UUVlM01tUU96VXNzYlo2MGJaeHc1TUZIT1V0M1ltVnV3NXd1VEU5ejcwSmtBdXl0cXZFSmhNbXBqOVRndzNPbGhhVTRBRmVndGE1cnVUbmJwc3ZWMS1HUkRhaExLcHloZ1FYY2lHMkRZV3ZkNGZ4WW8xS0RkSVNPV1lzUG03ZGU4a3dpV1hsMGFpRUFvZElNMGFkMWtmaTYtMU56SlhVdkNrOE10UjNCSzZYc9IBwgFBVV95cUxQWFRWU0gwSWNBQzR0LV9UOWthZkp0WloxQWhzc3BPUE5Ib1o5Z2xEUzdzNXJRUzU1MW01bFREOWc3LUJXM3ZpcDB6Rlh3b0pSWDBxSTVqTEU5aG1STDJwYWlwb09SVlNteXVsNDhISkI4TElnMXFjTmRSY3VSQjRlS18xd2R5NmNNQjY3S2xLQ29jVzg4X05PNVM3MkV2cU1qMENfUndHZGFEenhienpGeldZTGY4azJUZzRZLXJEODQ4dw?oc=5",
-      "pubDate": "2026-12-11 04:39:04",
-      "author": "The Korea Times",
-      "summary": "POSCO acquires 30% stake in Australian lithium mining subsidiary The Korea Times",
-      "lang": "en",
-      "source": "The Korea Times",
-      "categories": [
-        "supply"
-      ],
-      "sentiment": 0
-    },
-    {
       "id": "1674226512",
       "title": "Lithium’s next dependency: Who sets the price? - Benchmark Source",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWx3ZlBLWHlSR3lBdVBHdWtBOUFSdGdrV0NMWHJYdnNWR2xQWHA3YUF0Qm1EMXpOaDNJQ0FLakZlNWJON3I5akNGWnYxTUQyT2hnS0Mwb0VJLS00cmxhcURrbnoxTHlzY1IwVjZSZFpNNXgyeC1JSGNBZDVhaGtXMGJMRE5IZGNOQXdod2J3NFBkZw?oc=5",
@@ -107339,60 +107766,16 @@
       "sentiment": 0
     },
     {
-      "id": "1954583329",
-      "title": "Albemarle Abandons Kemerton Restart Amid Lithium Price Weakness - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb2E1bkduN0hMMkE0MkNmLTl5bzNtRmNPdDBNT0VQUktLTHFjZ1ZaOVJRQ3p0OU85eURnTG5GUTBxbGlZd0lyY19WdUNOOVh5YWxlaUZxaUN4Qi1qenpWVlhCMU85V1VEUkdxcy05SDJ2YWRVUUhRSE1HbF9IbnpSOThRZU8wcXpRSXc5SmVMNVJQM1Y2NEl0V1l6Zw?oc=5",
-      "pubDate": "2026-12-10 12:45:00",
-      "author": "Nasdaq",
-      "summary": "Albemarle Abandons Kemerton Restart Amid Lithium Price Weakness Nasdaq",
-      "lang": "en",
-      "source": "Nasdaq",
+      "id": "1443316302",
+      "title": "广期所公告多晶硅期货PS2712合约、碳酸锂期货LC2712合约有关事项 - 经济观察网",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tNzI4R1AzeDFYNl9JbkdEUkxtck1ReHJMQk0zQWF0ZDhVbGxzaU5rMUVwbXhZTDlnLVRmaE91WDUtR1pTUm95V1BzSTA2QlFQazJUMnU4SC0?oc=5",
+      "pubDate": "2026-12-10 09:28:00",
+      "author": "经济观察网",
+      "summary": "广期所公告多晶硅期货PS2712合约、碳酸锂期货LC2712合约有关事项 经济观察网",
+      "lang": "zh",
+      "source": "经济观察网",
       "categories": [
         "demand"
-      ],
-      "sentiment": 0.3333333333333333
-    },
-    {
-      "id": "3573865947",
-      "title": "SMM Lithium Flash | Argentina's October lithium carbonate output hits 12,058 t, up 12.6% YoY - Shanghai Metals Market",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOFdKRXI2MUp1VXQ2OFlPN3pUbDdPNU9sZWM3d3JJSFhqV0JpRG56Vmw1WldxRUJCWTBkeTVwdU1feFlFQUt2Q21qbm0tdjVUNnhiQzktSWhpSGJucHIzdUtpV3gxYllkTXUwY2FuYW1STUdzSi1LaXJiaWlIZGtsR1p6TzZEQU83NUs5MW50bXAyMzBLMDFwNV9PZ3pRTlRrYmtfeWZJWHJKaTE3am42ZFR1X2ZGUjZHT3BScXBrVEU2T3FTbXE4RUVjTW5hTW1NaDFOd1dVS1BGRVpkWHh1LVRNU1ZEdFBqcnhiQUVhQng1UQ?oc=5",
-      "pubDate": "2026-12-10 01:37:00",
-      "author": "Shanghai Metals Market",
-      "summary": "SMM Lithium Flash | Argentina's October lithium carbonate output hits 12,058 t, up 12.6% YoY Shanghai Metals Market",
-      "lang": "en",
-      "source": "Shanghai Metals Market",
-      "categories": [
-        "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1189695966",
-      "title": "Kodal Minerals advances lithium mining in Mali - African Mining Market",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN3FmQ1BXVjdpWE16QWpEMUJ1Y2VXMGUtWndwTnBlWVZaZkV3cTU2SXFKd0VodVZnMzFTMDdvTkRBcXFZWEF5Xzd5dEphOG5uMzdpWElTckc5RDJkZ3g0UUdiS0ZPMmt5WGJDUTY2VnpfZzFGbl9oNEtpNlJ1UEptbmxpQjhCTnV2YWRobHN3?oc=5",
-      "pubDate": "2026-12-09 13:47:32",
-      "author": "African Mining Market",
-      "summary": "Kodal Minerals advances lithium mining in Mali African Mining Market",
-      "lang": "en",
-      "source": "African Mining Market",
-      "categories": [
-        "supply",
-        "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2626225974",
-      "title": "Lithium Price Outlook Worsens as Demand Faces Headwinds -- Market Talk - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVNKX2llR0JIVE44M3Vvc21BbGQ5R0Z5T010WDNTUm9reGU3ampObWpYT0gwRFFWM1BPVnEwZzM4d3FqUWNVLTVJWlZOdnFCeFFqdEFWWGc5TEd3TVk5SVRTU3FjQS1uRTZaZXYwQlJoNmxUa216YW5tNzJ3OFVvNE5sRGQ2UGhFTTcxSHZUcmlvaFNkam5aSm9uQkdfeU0xZ1dFRk5CYTBzdEdERjZCeg?oc=5",
-      "pubDate": "2026-12-08 06:26:24",
-      "author": "Moomoo",
-      "summary": "Lithium Price Outlook Worsens as Demand Faces Headwinds -- Market Talk Moomoo",
-      "lang": "en",
-      "source": "Moomoo",
-      "categories": [
-        "demand",
-        "macro"
       ],
       "sentiment": 0
     },
@@ -107400,153 +107783,13 @@
       "id": "4256731783",
       "title": "Lithium Carbonate CIF CJK (Fastmarkets) Futures - CME Group",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUlhrOWx5dE5BdFpaSFNJTXJINVhoRnpBWGNzakNsdzMyWU00TjI3c0QwVWVzaUZyYWN4NXhuUzNLS3VsREo0dWFla29CblE2SjY2U0RGMDBoQjhEVGNqeW8yZG41aV8xZzBtVkgwdVdZa2NMS3pHbGYtUGliY3VnVjZCYlZfWEZyMmZPRm15eWpicnNRaFcw?oc=5",
-      "pubDate": "2026-12-07 00:00:00",
+      "pubDate": "2026-12-06 08:00:00",
       "author": "CME Group",
       "summary": "Lithium Carbonate CIF CJK (Fastmarkets) Futures CME Group",
       "lang": "en",
       "source": "CME Group",
       "categories": [
         "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2656356874",
-      "title": "天华新能宜春锂矿获采矿证，公司称矿山尚未开建 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0gyNDdsQnBaVkhoUUlzYk9yaXY2RVBiRGVtbnRybktCODZNcklQQ0lhSVFlSkh6cDFNc3E3dUt1RElWcVFPRG9qLVNVMmFtQ29Ec0FYM09zTG1lYWRKUDNzbXBWVjFVSVloMF9feFBWQl9ka29Zem1SMXhXRThqSzZDM3BpSmg3?oc=5",
-      "pubDate": "2026-12-05 09:39:00",
-      "author": "Sohu",
-      "summary": "天华新能宜春锂矿获采矿证，公司称矿山尚未开建 Sohu",
-      "lang": "zh",
-      "source": "Sohu",
-      "categories": [
-        "supply"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "296179538",
-      "title": "广期所李震：构建风险管理“工具箱” 以绿色期货服务新质生产力 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVkVRVm1RYUlPdm1yX1hyVkRfVnViRVlXRmVINU9udEhod1dIOHdoaUNsYUdjcGF5MFpQUWFKTERzT2xMVmx0SGRKanpwa3VYSDFEU3RsbF9YODU1bDlnVmtueVlkYnR6dnkyaHFLMjR1OGpnUzJIOEFKLTQ1RjhyZXZyNmNaeHhkSHFTMFhLcw?oc=5",
-      "pubDate": "2026-12-05 04:59:21",
-      "author": "21财经",
-      "summary": "广期所李震：构建风险管理“工具箱” 以绿色期货服务新质生产力 21财经",
-      "lang": "zh",
-      "source": "21财经",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1064245855",
-      "title": "天齐锂业12月4日回应锂矿话题：77.93亿现金收购实控人锂矿资产，扩界审批存不确定性_公司新闻 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56dDNiRFhGRFhXYWhZSTFqb0pyT3VWSDY1dGl1S3ZtWEI2T1BDb01kUDBLcTNlY0VUR0pxX1RUbGZLUzUxZ1VsR0ZXeDZteHJveHFZbGV3UmFoZVVkOFcxNkt3?oc=5",
-      "pubDate": "2026-12-04 23:10:14",
-      "author": "证券之星",
-      "summary": "天齐锂业12月4日回应锂矿话题：77.93亿现金收购实控人锂矿资产，扩界审批存不确定性_公司新闻 证券之星",
-      "lang": "zh",
-      "source": "证券之星",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3887392956",
-      "title": "期货收评：沪锡暴跌超6%！氢氧化锂、碳酸锂集体走弱 - 同花顺财经",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MejRLOTNRWVhZWXdXNFNGVWo3TFZhbXN3TFAxUC1YV0M3elM5cFJYSDNFRmgwdlJvbjRSNlVndU5QeF9qOVRBOXBYMlVLRlo1ZlhEbzlRZWNJRmJxVWc?oc=5",
-      "pubDate": "2026-12-04 07:05:47",
-      "author": "同花顺财经",
-      "summary": "期货收评：沪锡暴跌超6%！氢氧化锂、碳酸锂集体走弱 同花顺财经",
-      "lang": "zh",
-      "source": "同花顺财经",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2266857779",
-      "title": "广期所氢氧化锂主力合约大跌5% - 大河财立方",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jQ2FBTW03NDBrLUxmTG9yVU9IOWVtQ0U1cnVBOFVHZC1wd05HSm1MSmhRT3R1UWZXemdBaTNoSktycWc3RTFxdDUtMnhGcVN1bkQw?oc=5",
-      "pubDate": "2026-12-04 02:36:18",
-      "author": "大河财立方",
-      "summary": "广期所氢氧化锂主力合约大跌5% 大河财立方",
-      "lang": "zh",
-      "source": "大河财立方",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "956753980",
-      "title": "金属多下行 锡、纽银、氢氧化锂、碳酸锂领跌 铜、沪铝沪镍、铂钯下挫【SMM午评】 - 上海有色金属网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TZUNYeXBVQTFXd3laNWRrTk96aTMtNmMzaGZ0QjM4Q1JscERTMDVTSHlrck5ydk91ajJWNVlOOHJJZ1EwaVhZY1A2V3BkOURPbmlPOTZjcnc2ZHB2NDhvaTgtcVZtVVVPZVV4cmpYS2ZDUQ?oc=5",
-      "pubDate": "2026-12-03 14:24:00",
-      "author": "上海有色金属网",
-      "summary": "金属多下行 锡、纽银、氢氧化锂、碳酸锂领跌 铜、沪铝沪镍、铂钯下挫【SMM午评】 上海有色金属网",
-      "lang": "zh",
-      "source": "上海有色金属网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "37980367",
-      "title": "A股异动丨碳酸锂主力合约大涨超4%，锂矿股全线走强，雅化集团涨超7% - 新浪财经_金融信息服务商",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JXzl3TXRCUUVhTjN1OTl0SVJ1aTIyRjdiU1BIY0gybUEyU1c5RlpMb2ZrRFA1MXFYSFFybllVOGwtVGRlQVBiUU9jdVp6OFpHUHdKRlFGZFhkb1k0clNhWWNwbDZiemVlNUNoR29pYTI4UXZnMllqZQ?oc=5",
-      "pubDate": "2026-12-03 03:24:57",
-      "author": "新浪财经_金融信息服务商",
-      "summary": "A股异动丨碳酸锂主力合约大涨超4%，锂矿股全线走强，雅化集团涨超7% 新浪财经_金融信息服务商",
-      "lang": "zh",
-      "source": "新浪财经_金融信息服务商",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "20398323",
-      "title": "碳酸锂期货主力合约日内涨5%，报90640元/吨 - 每日经济新闻",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zdjNnQy1CR01sSWFJRndVRUpHU0tBSnBiMU9zNW1nZGVPSXpZQVF1N2MybXQtdmtveTlMM0pnU200V05haEQ2dnIxdnFBNjBpMUVNYXJkYk90YW9NY3pZTWh3VUx5ODBB?oc=5",
-      "pubDate": "2026-12-03 03:24:00",
-      "author": "每日经济新闻",
-      "summary": "碳酸锂期货主力合约日内涨5%，报90640元/吨 每日经济新闻",
-      "lang": "zh",
-      "source": "每日经济新闻",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1498953466",
-      "title": "碳酸锂期货主力合约日内涨幅达4% 报89780元/吨 - 东方财富网",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wdUwtNDI5TXBvUk9HNkpNU1FXSGZiTDFfV2kyUm1PX2hmc0I1c3FNNDlKdlBKQjZQNVhUWWFJQThIS2tzYTU4RlpLZUUzVTlSTnRNTHJyTlNwM0hUWjNUVQ?oc=5",
-      "pubDate": "2026-12-03 03:12:56",
-      "author": "东方财富网",
-      "summary": "碳酸锂期货主力合约日内涨幅达4% 报89780元/吨 东方财富网",
-      "lang": "zh",
-      "source": "东方财富网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1726878586",
-      "title": "碳酸锂期货主力合约日内涨幅扩大至4% - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zcmlPdk9EZnlpb1NjVkpHeHRRR3c1dkhKbVVLVTFxTmt0eVkxbjlHLWdwNVhZOGhjOVJNOEhDZXFLclJfZjdVSDRrTU9YN2NKX210bUxzUmdTcXM4SjE0QQ?oc=5",
-      "pubDate": "2026-12-02 21:11:36",
-      "author": "东方财富",
-      "summary": "碳酸锂期货主力合约日内涨幅扩大至4% 东方财富",
-      "lang": "zh",
-      "source": "东方财富",
-      "categories": [
-        "demand"
       ],
       "sentiment": 0
     },
@@ -107561,6 +107804,20 @@
       "source": "Yahoo Finance",
       "categories": [
         "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3425996089",
+      "title": "Can lithium mining take off in Europe? - Chemical &amp; Engineering News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa01nb3B6SjJnSXo3ZzJDOXVMWlNsdm9VT0RzTjFFRGd6ankwc2U4OUtKMkwxWHVOZVphUU1sMFd2cFRPR2M2eF9ITG1qQldvbkQ5WTdIZjcycGlaNi1fT1NIc2VLMjN2eVhfQ0FZdlVZTE1NSWhnbUJIY1Ntd3hETm5DRVl5SzVQVHRzbGhuSmlCRVlYUFNmdlM0SQ?oc=5",
+      "pubDate": "2026-11-12 08:00:00",
+      "author": "Chemical &amp; Engineering News",
+      "summary": "Can lithium mining take off in Europe? Chemical & Engineering News",
+      "lang": "en",
+      "source": "Chemical &amp; Engineering News",
+      "categories": [
+        "supply"
       ],
       "sentiment": 0
     }
@@ -107594,8 +107851,8 @@
   "sourceStatus": [
     {
       "label": "期货主力",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "现货参考",
@@ -107609,38 +107866,38 @@
     },
     {
       "label": "股价 赣锋锂业",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 天齐锂业",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 盐湖股份",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 宁德时代",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 赣锋锂业H",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 天齐锂业H",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 Albemarle",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 SQM",
@@ -107649,8 +107906,8 @@
     },
     {
       "label": "宏观 美元指数",
-      "ok": false,
-      "message": "fetch failed"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "宏观 沪深300",
