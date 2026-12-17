@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:58:56.501Z",
+  "generatedAt": "2026-12-17T20:25:07.868Z",
   "futures": {
     "secid": "225.lc2705",
     "name": "碳酸锂2705",
@@ -53791,10 +53791,10 @@
       "name": "美国雅保",
       "code": "ALB",
       "role": "国际锂业",
-      "price": 78.25,
-      "changePct": 1.93,
-      "volume": 3041755,
-      "amount": 238369377,
+      "price": 81.78,
+      "changePct": 4.51,
+      "volume": 1364902,
+      "amount": 111551761,
       "klines": [
         {
           "d": "2024-01-02",
@@ -62711,6 +62711,18 @@
           "amp": 2.79,
           "chg": 1.93,
           "delta": 1.48
+        },
+        {
+          "d": "2026-12-17",
+          "o": 79.25,
+          "c": 81.78,
+          "h": 82.455,
+          "l": 79.25,
+          "v": 1364901,
+          "amount": 111551680,
+          "amp": 4.1,
+          "chg": 4.51,
+          "delta": 3.53
         }
       ]
     },
@@ -62720,10 +62732,10 @@
       "name": "智利矿业化工",
       "code": "SQM",
       "role": "国际锂业",
-      "price": 48.07,
-      "changePct": 0.59,
-      "volume": 1290821,
-      "amount": 62592296,
+      "price": 49,
+      "changePct": 1.93,
+      "volume": 872015,
+      "amount": 42569697,
       "klines": [
         {
           "d": "2024-01-02",
@@ -71640,6 +71652,18 @@
           "amp": 4.25,
           "chg": 0.59,
           "delta": 0.28
+        },
+        {
+          "d": "2026-12-17",
+          "o": 48.9,
+          "c": 49,
+          "h": 49.17,
+          "l": 48.5,
+          "v": 872015,
+          "amount": 42569697,
+          "amp": 1.39,
+          "chg": 1.93,
+          "delta": 0.93
         }
       ]
     }
@@ -71650,9 +71674,9 @@
       "secid": "100.NDX",
       "name": "纳斯达克",
       "code": "NDX",
-      "price": 23448.5,
-      "changePct": 1.48,
-      "volume": 8589333248,
+      "price": 24414.42,
+      "changePct": 4.12,
+      "volume": 6182924800,
       "amount": 0,
       "klines": [
         {
@@ -80570,6 +80594,18 @@
           "amp": 2.16,
           "chg": 1.48,
           "delta": 342.07
+        },
+        {
+          "d": "2026-12-17",
+          "o": 23881.12,
+          "c": 24414.72,
+          "h": 24424.09,
+          "l": 23860.51,
+          "v": 6182924800,
+          "amount": 0,
+          "amp": 2.4,
+          "chg": 4.12,
+          "delta": 966.22
         }
       ]
     },
@@ -80578,9 +80614,9 @@
       "secid": "102.CL00Y",
       "name": "NYMEX原油",
       "code": "CL00Y",
-      "price": 79.9,
-      "changePct": 1.99,
-      "volume": 8032,
+      "price": 81.24,
+      "changePct": 3.7,
+      "volume": 54025,
       "amount": 0,
       "klines": [
         {
@@ -89766,14 +89802,14 @@
         {
           "d": "2026-12-17",
           "o": 78.69,
-          "c": 79.9,
-          "h": 80.06,
+          "c": 81.24,
+          "h": 82.05,
           "l": 78.59,
-          "v": 8032,
+          "v": 54025,
           "amount": 0,
-          "amp": 1.88,
-          "chg": 1.99,
-          "delta": 1.56
+          "amp": 4.42,
+          "chg": 3.7,
+          "delta": 2.9
         }
       ]
     },
@@ -89782,8 +89818,8 @@
       "secid": "100.UDI",
       "name": "美元指数",
       "code": "UDI",
-      "price": 106.25,
-      "changePct": -0.32,
+      "price": 106.04,
+      "changePct": -0.52,
       "volume": 0,
       "amount": 0,
       "klines": [
@@ -99066,14 +99102,14 @@
         {
           "d": "2026-12-17",
           "o": 106.59,
-          "c": 106.25,
+          "c": 106.04,
           "h": 106.6,
-          "l": 106.24,
+          "l": 106.01,
           "v": 0,
           "amount": 0,
-          "amp": 0.34,
-          "chg": -0.32,
-          "delta": -0.34
+          "amp": 0.55,
+          "chg": -0.52,
+          "delta": -0.55
         }
       ]
     },
@@ -107992,8 +108028,8 @@
   "sourceStatus": [
     {
       "label": "期货主力",
-      "ok": false,
-      "message": "No futures quote"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "现货参考",
@@ -108007,63 +108043,63 @@
     },
     {
       "label": "股价 赣锋锂业",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 天齐锂业",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 盐湖股份",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 宁德时代",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 赣锋锂业H",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 天齐锂业H",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 Albemarle",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "股价 SQM",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "宏观 美元指数",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "宏观 沪深300",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "宏观 纳斯达克",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     },
     {
       "label": "宏观 NYMEX原油",
-      "ok": false,
-      "message": "HTTP 502"
+      "ok": true,
+      "message": "成功"
     }
   ]
 }
