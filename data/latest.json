@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:59:30.496Z",
+  "generatedAt": "2026-12-25T20:28:39.787Z",
   "futures": {
     "secid": "225.lc2705",
     "name": "碳酸锂2705",
@@ -108524,17 +108524,215 @@
   ],
   "news": [
     {
-      "id": "1953430952",
-      "title": "China's Lithium Carbonate Output Declines, Prices and Inventory Show Mixed Trends - Shanghai Metals Market",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaFJOczc4bV9qb1lxRm9ZdWpBUXg3aG5sYlZydll5MFNwYVhSb3JDYnE1VUZJMFdsRHdNRzhfUEZUdF9kS2Z0Si1BeWxIeDFaV0liUVl5a0M2Tm5hQ0VrNjNqNVE2ZDU4bUltLUdmaWp4RjNSNHRvcFg2OTB5TW05YjBpVmtrWTREWHRLRnFqOU1lbHR1SHQteE0tTTdlUS1ydnhlVFBEVUh5VkI3elRVeDE0SExLcHZ1THBOQjJ4ektJUWl5ZDd2TV9CbVBNWHFUVDFLSmNsZnhnQk5uTHp1MHJXa29EZVlWTFE?oc=5",
-      "pubDate": "2026-12-24 08:32:00",
+      "id": "2781024324",
+      "title": "EFCC Secures Conviction Of Seven Chinese Nationals, Two Firms Over Illegal Lithium Mining - AIT LIVE",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjlHamtlUkk1aVE3MElzWWxIRGw0RlpPY0dnaTFSTUJ3NE10aFJhbTlDUEpENWs3MHN2d3FBV3Rtb1lncTRtMVhjR180MHh0T2VKVkt2NU5zVnZnNnd0Wjg4eDFVcjBVSFNhdW5vRTdNLTlfRFExaGlWUWdmQzlENUt4NHFBcjU1Vjd2OE5PYWxjTUFsbERoWE00SnhLZFFOWGxBVGlmY19aZw?oc=5",
+      "pubDate": "2026-12-25 13:31:49",
+      "author": "AIT LIVE",
+      "summary": "EFCC Secures Conviction Of Seven Chinese Nationals, Two Firms Over Illegal Lithium Mining AIT LIVE",
+      "lang": "en",
+      "source": "AIT LIVE",
+      "categories": [
+        "supply",
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3977017082",
+      "title": "【今日盘面线索·12月25日复盘】津巴布韦锂矿出口禁令或松动，碳酸锂、氢氧化锂双双跌超5%！-市场参考 - 金十数据",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCcWlrdTduTUV1NWQ5S2hfclctNFZTYUprRjNlMFJsd1hCd1VMbmp4WkltaDRwcGZ3S2hIcEltM3VBdnlMRVRlYi1BM2hFajA?oc=5",
+      "pubDate": "2026-12-25 11:05:00",
+      "author": "金十数据",
+      "summary": "【今日盘面线索·12月25日复盘】津巴布韦锂矿出口禁令或松动，碳酸锂、氢氧化锂双双跌超5%！-市场参考 金十数据",
+      "lang": "zh",
+      "source": "金十数据",
+      "categories": [
+        "policy"
+      ],
+      "sentiment": 0.3333333333333333
+    },
+    {
+      "id": "2392366324",
+      "title": "广期所：12月29日起标准仓单国债作保证金手续费调整为0 - 观点网",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0MGJycDZpNUNVN3hvY0J4T0l1NWJ0MG9lNTJmeVJoeUtuQWpkT2NTUFktMFZwRW81aUVwak1DVnhNUFozQy02ck9oUXY5OXJMT2gwQTA2LXdKc0dLcnBiZFh3?oc=5",
+      "pubDate": "2026-12-25 10:10:50",
+      "author": "观点网",
+      "summary": "广期所：12月29日起标准仓单国债作保证金手续费调整为0 观点网",
+      "lang": "zh",
+      "source": "观点网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "714950798",
+      "title": "广期所发布有价证券作为保证金业务有关事项_证券要闻 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sVlVLSV9hNnZ2dm8xWGdUWWYwMUZIcVVzdFozRDVRakNVVHMzVTlnU0cwbWNpand2R2R4c1VPLU8xZV8yaUV6RnFrM2VDOVVPZEJLamJJVWd6QWQycXh2UQ?oc=5",
+      "pubDate": "2026-12-25 10:05:24",
+      "author": "证券之星",
+      "summary": "广期所发布有价证券作为保证金业务有关事项_证券要闻 证券之星",
+      "lang": "zh",
+      "source": "证券之星",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "4274508966",
+      "title": "广期所调整多晶硅期货相关合约交易手续费标准 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUmZub0xVNW1nc0stUlRfSUEtOHpCM2QydGJWbERCYUV0bGtkc1FJR3huRkk1Zk11UE5relJ6Tk9VaWF4LVJQaFRiZU41Z0RhVmMwdkdOMnV4LWZ3N3NOdXdaRkdTS2JUYklZQ0s4QXlYRWxyT05FdjAyeFgzc2xyRzJMVHRMLVg0X0RKYQ?oc=5",
+      "pubDate": "2026-12-25 09:26:01",
+      "author": "搜狐网",
+      "summary": "广期所调整多晶硅期货相关合约交易手续费标准 搜狐网",
+      "lang": "zh",
+      "source": "搜狐网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "477142727",
+      "title": "广期所调整多晶硅期货相关合约交易手续费标准 - AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xNDN6Yk1TUjBGbzFwWWtvMnRJa3NfT0hhWEFqOXRJb2xjSXRzUEREWmtGTWdXME0zN0lZTVdESmxLQmZWSW4tQ1FzV1FLdXNreEE0VDNzWGJScVM3c1R0MmYwRmJ6QkJycmZNZVcxZw?oc=5",
+      "pubDate": "2026-12-25 08:52:00",
+      "author": "AASTOCKS.com",
+      "summary": "广期所调整多晶硅期货相关合约交易手续费标准 AASTOCKS.com",
+      "lang": "zh",
+      "source": "AASTOCKS.com",
+      "categories": [
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3475504760",
+      "title": "期货收评：欧线集运暴跌超6%！低硫燃油、碳酸锂重挫逾5%，合成橡胶逆势涨4% - 同花顺",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBscVVzb0FDOEpYZ3NwZ2RyazlVOXd6RGl3ejVLSlhaY0czckswS2tQRXNBRTZBLUtMQ2E0R2t0VU9KRWp2b1hyOGgweDRBMFF6NDEyNWNlMFh3RG8teEE?oc=5",
+      "pubDate": "2026-12-25 08:38:27",
+      "author": "同花顺",
+      "summary": "期货收评：欧线集运暴跌超6%！低硫燃油、碳酸锂重挫逾5%，合成橡胶逆势涨4% 同花顺",
+      "lang": "zh",
+      "source": "同花顺",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "419682569",
+      "title": "审批受阻！超12亿锂矿收购案“黄了” - 同花顺",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xdFUzMkdFYzg2UkpRdDl2VVVFZUN3aUNoVWxQbUwwNC1HNVUwRzBDMFp5UkI2VTBlMjg4OU1xOUloRjJHb1JxRGcxRnVTVUdQVGxhZFgxVVhkTEpjOUlQbnpn?oc=5",
+      "pubDate": "2026-12-24 23:07:23",
+      "author": "同花顺",
+      "summary": "审批受阻！超12亿锂矿收购案“黄了” 同花顺",
+      "lang": "zh",
+      "source": "同花顺",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "4119835739",
+      "title": "华友钴业溢价七成求购Andrada 离锂矿“控制权”还隔着全球锂业巨头SQM - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Yc1hHdlgtRlVaVmp1a1hFTkllcUVNdjlrc0JfeUdyNnVTN3VPeTRJUmVZcXRfWTNjT0xJNjZtbWxqbENjcnoyRFltV1Joa0UwMTBpQTNxVXIxcHQxdG94Q3lmOA?oc=5",
+      "pubDate": "2026-12-24 22:39:03",
+      "author": "东方财富",
+      "summary": "华友钴业溢价七成求购Andrada 离锂矿“控制权”还隔着全球锂业巨头SQM 东方财富",
+      "lang": "zh",
+      "source": "东方财富",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3004282367",
+      "title": "Lithium Price Bottom Debate: Rebound Expected in Q2 Next Year on Chinese Battery Recovery - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBydWdFQUt3cWNmQkRka1FvOXpHeGh4NGNFN3Rpem9UVGZDNGpreHotVFFQbFNLR05JSmF3VVlnZTdhX0NvNDRfajl0eEw2cjk3VDR1WlhveXczZWhmc1NNUEpfc3U4MTVNNS12dHBNSHk0OHIydkE?oc=5",
+      "pubDate": "2026-12-24 22:35:00",
+      "author": "BigGo Finance",
+      "summary": "Lithium Price Bottom Debate: Rebound Expected in Q2 Next Year on Chinese Battery Recovery BigGo Finance",
+      "lang": "en",
+      "source": "BigGo Finance",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2196362948",
+      "title": "Court sentences seven Chinese nationals, fines two firms over illegal lithium mining - Premium Times Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeC1KeFNhM0FTV2JlRkhoa29iTkY4RlYtXy14V3IxOFJMeFIzSFpFY0pGWWo2ZE82RXhZMWs3YTZJdHBCemlNYVJSaTFua0dPWndJa0hZMllsUWpzU2Q3OERtSVlGNkRBZFFpVEtNdGRWeUtqdUhxWHNsT1p6VUtpVzNQX1hkSUxqYnlvV3ROY2JTNU9BYk9ac2IydmwwNlFsVHhabV9QbjNDMWpLZjRLMzVLWmtRS1NlakJDT0t6NFhUanp4ZEVsOWRVNlpuTDJQMGl4TFJTcw?oc=5",
+      "pubDate": "2026-12-24 20:09:59",
+      "author": "Premium Times Nigeria",
+      "summary": "Court sentences seven Chinese nationals, fines two firms over illegal lithium mining Premium Times Nigeria",
+      "lang": "en",
+      "source": "Premium Times Nigeria",
+      "categories": [
+        "supply",
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1951141043",
+      "title": "内盘金属涨跌互现 沪铜领涨 碳酸锂氢氧化锂重挫 沪铝镍铸造铝跟跌 【SMM日评】 - 上海有色金属网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BcEFzTXNISks1MWo3b0l0a1lWU0U0OENDSmdFY096VmFXQWNYV0pTNVM1WXhyMWhvRVNabVZ2VXhiellkd0htMzdhVG5aODFMX0FKMGRrWkJTZF9NOGp6aVU3SFR6QnZTUDBrUDY3N3FVQQ?oc=5",
+      "pubDate": "2026-12-24 18:35:00",
+      "author": "上海有色金属网",
+      "summary": "内盘金属涨跌互现 沪铜领涨 碳酸锂氢氧化锂重挫 沪铝镍铸造铝跟跌 【SMM日评】 上海有色金属网",
+      "lang": "zh",
+      "source": "上海有色金属网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3473758256",
+      "title": "One World Lithium Inc. (CSE:OWLI) Assembles and Pre-Tests Direct Lithium Carbonate Extraction Systems at UCI and UBC - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd2JpMzdZZ0NhUHZxckFPdkhScE5JWUV5YkFORjhNaF9HazFzaXB5ZVotdFB3akEydWM5LW5FdS1lSHVlcVd2UU9TUU9WZHJDU1BkaEszZy1qcEkyM0hEd3JYSExTMnlOY1UzSVZyXzVhV3Zzam5GcXlxYlVCVlI0Q0cwNE1XNGZXOHc?oc=5",
+      "pubDate": "2026-12-24 14:00:11",
+      "author": "Yahoo Finance",
+      "summary": "One World Lithium Inc. (CSE:OWLI) Assembles and Pre-Tests Direct Lithium Carbonate Extraction Systems at UCI and UBC Yahoo Finance",
+      "lang": "en",
+      "source": "Yahoo Finance",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1322490458",
+      "title": "[SMM Analysis] Spot lithium carbonate average price rose 1.5% WoW, production continued to decline, destocking narrowed - Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxObExyM0EyOFJfcVRyM2N4RXpDcUpMRjNNMFo1Ry02YWktRGl4TmNTamtoRmdZamNNVjhvVTZzblFIczZrRmJkZ0lRNUhqS0ZZdjdTUk16NHZEd1hKZjRLNGRnVVREUUdfT0ZveTczRlN6UzNkQ3EyMVRMNkR3SEhINDkzU2REVWpfSFZkd3VsSkJ6RWZPVmp4cUxBOXFiSzBfVi1reHNUaTJJcVgycDNtdk1GVWFHcVFuSTdaSVhEbDZmOE8xV3BUMDN2MmEyYjVhYU43T050Nm1DbkVtOTFobFJVdVVJVlp3aHJKYzctY1d4eG16X2FPQS1ZYWNVcWpxTEs3czRpM0N1RV9HTWdFTlYyak5oNmM?oc=5",
+      "pubDate": "2026-12-24 08:56:00",
       "author": "Shanghai Metals Market",
-      "summary": "China's Lithium Carbonate Output Declines, Prices and Inventory Show Mixed Trends Shanghai Metals Market",
+      "summary": "[SMM Analysis] Spot lithium carbonate average price rose 1.5% WoW, production continued to decline, destocking narrowed Shanghai Metals Market",
       "lang": "en",
       "source": "Shanghai Metals Market",
       "categories": [
         "supply",
         "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2159905718",
+      "title": "碳酸锂期货主力合约日内跌幅达3% - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tZkVIQTdyRFg3NWxHMk0tNG9fM1ZpYnlWNVBsSDVyN3R3VnNORDhWQk1pM1lPT1JTRlo3SDdLbjlhYnhPZWVBWDQxa1hSaXhlNElWWHFpSlJTQ3UzN1dhcg?oc=5",
+      "pubDate": "2026-12-24 08:03:45",
+      "author": "东方财富",
+      "summary": "碳酸锂期货主力合约日内跌幅达3% 东方财富",
+      "lang": "zh",
+      "source": "东方财富",
+      "categories": [
+        "demand"
       ],
       "sentiment": 0
     },
@@ -108549,160 +108747,6 @@
       "source": "Sunsirs",
       "categories": [
         "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "362843245",
-      "title": "碳酸锂主力合约日内大跌4.00% - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrSUVZd256dWhndHQ0aDJNMkZuNWJFLVJQNDFnQ2FDZHJrZ3hMQTlsa1FabW1LdjVQcGVVZmNkWm5zSjBkRWhVbUtqYnljMUhuNS05b2xjaVd5cHJZOEtnVg?oc=5",
-      "pubDate": "2026-12-24 06:57:16",
-      "author": "东方财富",
-      "summary": "碳酸锂主力合约日内大跌4.00% 东方财富",
-      "lang": "zh",
-      "source": "东方财富",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1691218259",
-      "title": "广期所铂期货主力合约日内涨幅达6% - 大河财立方",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZckYzbkJXMlZOUVFhellRNHdiYTRPaUhQeTQ5Slhfa1NYTHJkeVRZN2NNREFzSS14VThjOGJDSlMxU0Ztc2t6eWc5eGg2YnJNYlFV?oc=5",
-      "pubDate": "2026-12-24 06:28:43",
-      "author": "大河财立方",
-      "summary": "广期所铂期货主力合约日内涨幅达6% 大河财立方",
-      "lang": "zh",
-      "source": "大河财立方",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2245324627",
-      "title": "碳酸锂期货主力合约日内跌幅达3% - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMZmpjOWJybUlncjZha0lwRjYxekZVc2cwWXFQVk1BU1N4d0gyUnY5bnNaQmZyN3BWZHBHOEN4cXJ0cjFudjhHWHg3S1Z3MV8wbFhEM3V4ZHR5ei1WZms1V1hUUHIxZw?oc=5",
-      "pubDate": "2026-12-24 06:05:36",
-      "author": "东方财富",
-      "summary": "碳酸锂期货主力合约日内跌幅达3% 东方财富",
-      "lang": "zh",
-      "source": "东方财富",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1072894408",
-      "title": "【持仓分析】碳酸锂前20期商净空头持仓上升 - 同花顺财经",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iTkI1MHJqNHBvQk5hYzZ1d0J0Q3dDaktRaFZtcnY1aGs2SjVpTFJpT1FqQ1d4UDBHcTdnckpPNDlDcG1TTW1EbDM0eXdfMzNLOUxJNF9lcm5hdW9OZGpPQnBn?oc=5",
-      "pubDate": "2026-12-24 04:37:04",
-      "author": "同花顺财经",
-      "summary": "【持仓分析】碳酸锂前20期商净空头持仓上升 同花顺财经",
-      "lang": "zh",
-      "source": "同花顺财经",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1677267242",
-      "title": "小米认购中创新航叠加碳酸锂回暖，锂电产业链需求预期边际改善 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYkJPaFhfTDZWcHJzZmUzZmdJOHMxWERybTF4czdyVWtMN3ZTZ1RjVzVUQS1leDh3WmNQUGxUeVdRUHc4RUVyY09sQVd6V21UbEdDbkk5SHVhUUxiYUYxbVgxQjFSYnNpcXUwelpkR3J5WGU5dmFPUXVYVVk0WDViYVBvLS1uUDB4OXpIQg?oc=5",
-      "pubDate": "2026-12-24 02:28:00",
-      "author": "搜狐网",
-      "summary": "小米认购中创新航叠加碳酸锂回暖，锂电产业链需求预期边际改善 搜狐网",
-      "lang": "zh",
-      "source": "搜狐网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "754825860",
-      "title": "金属涨跌互现 铂钯跳涨 伦铜锡、金银涨幅居前 碳酸锂氢氧化锂受挫【SMM日评】 - 上海有色金属网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hQTBTSWFSXzBuMWNDbFBtbS1RamY2dS1rZWxiLVhVRVd1Z2tPYS1ka09wU29FRVRaM2NFRlVOMGdVSVZHY05sUG9IcGRYczVWNFA1cExib0FzaDlsUi1QTVhfTUVWSUM4R3Myelk2VFgyQQ?oc=5",
-      "pubDate": "2026-12-23 19:05:00",
-      "author": "上海有色金属网",
-      "summary": "金属涨跌互现 铂钯跳涨 伦铜锡、金银涨幅居前 碳酸锂氢氧化锂受挫【SMM日评】 上海有色金属网",
-      "lang": "zh",
-      "source": "上海有色金属网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2188480097",
-      "title": "【现货】12月1日各地区碳酸锂市场价格汇总 - 同花顺财经",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aRlo0R1JIamc4bnFWMUVrNWt5eHk3OGVqWEJ3NlVFek43Y2RBa0oyLWVicTVLNk5MXzFJRjY2Nk1zRGVKODNFUHNVdVpxUmN0cTZzR3RpN2Q5X3Jza1E?oc=5",
-      "pubDate": "2026-12-23 07:25:21",
-      "author": "同花顺财经",
-      "summary": "【现货】12月1日各地区碳酸锂市场价格汇总 同花顺财经",
-      "lang": "zh",
-      "source": "同花顺财经",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1241860406",
-      "title": "碳酸锂：“排产大跌”和“需求崩塌”的双簧已经破产 - 雪球",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RV050M2xfMl9uR2VudE5GSnRrOUV6OGpIQWFnZ2dZVmpqVWxoWHZwNHFtZkJ3VkMxSG0yWXJTbktIRzBFYWdPQnA5M2Ftb1lTSk9KQWFB?oc=5",
-      "pubDate": "2026-12-22 09:23:00",
-      "author": "雪球",
-      "summary": "碳酸锂：“排产大跌”和“需求崩塌”的双簧已经破产 雪球",
-      "lang": "zh",
-      "source": "雪球",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2980160073",
-      "title": "锂矿上市公司一季度业绩频报喜 - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMioAVBVV95cUxNUTdOZEppMW94akNzbVJBeE1UYWhFeW40TWgzQzh4MXNpLU5Ua1duZHgzVm5FX21TakFUQW5lU205LS02Rmxuc3pDZmEzU1dvRlpTbFgxQmJWc2RwZFJENkU5bGNfdFg1RWUzbmtSWGd6Qk5IMXBpb044ZE5nb3l6LXRYeFp0aFdmRHN6N0ltbzJ6YWtlYzJFdnFDTkVuRHNtekhqZ2YxTndkRjRqcldGZlJnRDVSMDFoZ1R2NWE2anlIaUlKaElDZmg3TGhQYU1XZWYzOElGTlpGQzd1cjc4WDVMczRBU2hPN0FHLVVyYlh2eno2YU83WWJRcW5GcWc3UjNhNGVuZk1xLUVCTng5RkV3VWtYZUF0QUxOVWFVSXhRUDFIV0UyWnVaa2hTZzNlcERSY2ZoRm1OLXN3WnB4bUZYa0RSS2pDdndJblhUSTVoYkhUMUpqcm1RX3JMTVQ5ZXJUUzRGR21mWGJkOVBySnpUbHd6Q1NuaUd5YUlWdHNMMzdCcnFTcW15TnFfdWJlcFZieklrLU1ISWhJRjhDOGhveEowN0dlbUdoa0VLM3lDa04xU0I2TTVHYnF1R01BLTlWU09tckJoV01PeTQzVE1JYUxIdWc3Wnc1N1B2bF9jTXhxVEJYLU10dk5GRjd6NkkwQVRJcnNDckZtRXA1VHMxNm9mQlhhTTkwUk1LNEpScG9NVHE4WjhMd0lJbUdlaFB1dEpUa2UtWG5JZUVsZjJxU2FtbjM1UE9vOC11WlhJYjNWN0tiMXc4TXVBclFsMmc3eWNnZlJRU1ZpYkZfUFEwd3VyTzQ5b3I4SjNNb0hNSW5vaERXZEJUbllnQm5JeG5yOG5Tei1DS0Y2bVh2UDVFb21mcWFuU25tY2tmSWc?oc=5",
-      "pubDate": "2026-12-21 09:16:05",
-      "author": "新浪财经",
-      "summary": "锂矿上市公司一季度业绩频报喜 新浪财经",
-      "lang": "zh",
-      "source": "新浪财经",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "192515647",
-      "title": "MMLC电池级碳酸锂早盘中间价较上日跌850元/吨 - 观点网",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNSGpJRWdYUHhrU3dEeTlJLXUyNmlIaTJ2Z3VVVDJkUG80a1VZX0JWel9Wa05mRlUtajNKdVVMMGU3aXlVMmxMaThWMzE0Q1I5UUtuR1J2T1oySi1faEhtd1hR?oc=5",
-      "pubDate": "2026-12-21 02:45:10",
-      "author": "观点网",
-      "summary": "MMLC电池级碳酸锂早盘中间价较上日跌850元/吨 观点网",
-      "lang": "zh",
-      "source": "观点网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1607599534",
-      "title": "Lithium Carbonate Sourcing: Latin America Dominates China’s Imports - The China-Global South Project",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR0NnUUFDTmFfNTZJZm9DNmdDQVl1aHh5Um5nSkV5WUlMLUh5UTRaUFRnX3AyZjRPbGhfeXpEUDhMZ21vQW4wQ25aZW50c0w0NTBVOWo3VGU4c0RyX3BOM2stM2p4T2VBYnU1TFlTeXVSTjl5Ujd5TTRUNG5oUTRhQjQ4aWxITjMxZ2FjOHhZZGp6UWtBeWJheQ?oc=5",
-      "pubDate": "2026-12-18 16:10:00",
-      "author": "",
-      "summary": "Lithium Carbonate Sourcing: Latin America Dominates China’s Imports The China-Global South Project",
-      "lang": "en",
-      "source": "Global lithium news",
-      "categories": [
-        "demand"
       ],
       "sentiment": 0
     },
@@ -108761,49 +108805,6 @@
         "demand"
       ],
       "sentiment": 0
-    },
-    {
-      "id": "1489980482",
-      "title": "Lithium Price Volatility: 4 Stocks With Long-Term Potential - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDNDZTI2TnExUkcxTEtaaFRHWGhHaHVIVTAyYk5lRGtpWmtoLVFoMHdLMTgxaEI4NGVyWDRzMmdmR18tZEVfNklkMlZpUDZXZExuRkRWYS1ENnlWb3ltY0c2TUVIQVo2ODVkaTRwcGxQUjFOTUY4VFNrUmhPY3hrVWZfem1zaExQMm1uQVVyaXBpeklqVkVKRkthZkhQeTA?oc=5",
-      "pubDate": "2026-11-30 08:00:00",
-      "author": "Yahoo Finance",
-      "summary": "Lithium Price Volatility: 4 Stocks With Long-Term Potential Yahoo Finance",
-      "lang": "en",
-      "source": "Yahoo Finance",
-      "categories": [
-        "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3425996089",
-      "title": "Can lithium mining take off in Europe? - Chemical &amp; Engineering News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa01nb3B6SjJnSXo3ZzJDOXVMWlNsdm9VT0RzTjFFRGd6ankwc2U4OUtKMkwxWHVOZVphUU1sMFd2cFRPR2M2eF9ITG1qQldvbkQ5WTdIZjcycGlaNi1fT1NIc2VLMjN2eVhfQ0FZdlVZTE1NSWhnbUJIY1Ntd3hETm5DRVl5SzVQVHRzbGhuSmlCRVlYUFNmdlM0SQ?oc=5",
-      "pubDate": "2026-11-12 08:00:00",
-      "author": "Chemical &amp; Engineering News",
-      "summary": "Can lithium mining take off in Europe? Chemical & Engineering News",
-      "lang": "en",
-      "source": "Chemical &amp; Engineering News",
-      "categories": [
-        "supply"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3847838595",
-      "title": "USA: Boom in lithium mining across Nevada is violating the rights of Indigenous Peoples - Amnesty International",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd0JPb1I5eEswZlZwRHQtNm5XZDdIV2V0TVluUDNaT3pQY0VkQWJGZWduLWFoQUJhcXZaUnpRMXFNYUtrUEFNbl9ZY1VCWDB4dWZNbG9rR0t3Z2pPNW5QaGFEdnF2aGJSWXl2aUFOUWN6N2lPa09RNzI4OHVtZ0xKZU4tVmVScnJhMmtMSnU1dkxzbGdTUzZIWDJPSEE4UHdMSlltN3c2MWNhVnQ4VjhDd0pTX0VRNTNXYmc2UTFzR3VfanMxc3hSOUVfeEdIRWc?oc=5",
-      "pubDate": "2026-05-12 07:00:00",
-      "author": "Amnesty International",
-      "summary": "USA: Boom in lithium mining across Nevada is violating the rights of Indigenous Peoples Amnesty International",
-      "lang": "en",
-      "source": "Amnesty International",
-      "categories": [
-        "supply",
-        "demand"
-      ],
-      "sentiment": 0
     }
   ],
   "sources": [
@@ -108836,7 +108837,7 @@
     {
       "label": "期货主力",
       "ok": false,
-      "message": "No futures quote"
+      "message": "fetch failed"
     },
     {
       "label": "现货参考",
