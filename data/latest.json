@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:36:25.549Z",
+  "generatedAt": "2026-12-30T11:31:10.826Z",
   "futures": {
     "secid": "225.lc2705",
     "name": "碳酸锂2705",
@@ -109021,6 +109021,77 @@
   ],
   "news": [
     {
+      "id": "2110275653",
+      "title": "易主一个多月后 上市公司拟剥离连亏碳酸锂业务！ - 上海有色金属网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZemtuWGtQSzZCZUR2MXJ6aGs5OG9wT3NLdUNKTGp0akdYNUY2ZndDU3RhZHVlbHFESVpxTTNGYjVKclVrWHVjN2JseXVSRWdhSGZSa1Q4ektKdmdUMG12a09VeUlMNmRrQjV1ay1IdkIzUQ?oc=5",
+      "pubDate": "2026-12-30 02:02:42",
+      "author": "上海有色金属网",
+      "summary": "易主一个多月后 上市公司拟剥离连亏碳酸锂业务！ 上海有色金属网",
+      "lang": "zh",
+      "source": "上海有色金属网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2968952791",
+      "title": "Lithium price plunge weighs on Korean cathode makers' earnings - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONHdrTENEU0UwTGxCbWM0a3dXMk8xLXNQUkcxMXllcE1fVnFZRXhidDBBWFhLSW1GdXNfSEQxVmQydlVIVGNLdEstc01vT3NKZWh3MHZZWEJETjlDX1R6bGdWYnB0SnltQlJuTzVVVU9SMXQzQWhZVUpyTndRYW1YQ2lR0gGWAUFVX3lxTE5rNXhnUmM4WC02enBxR0xRbkNlNmUxdng5eFRZdWw3eDhTY1h0Q2dadjdyQzdmb0txSU5OcGlGTFhTeXNDOTlBcWsxNTUweHdFcnhMZTlUbGVIQ0tiUFJfMlM1V3JsRXhadEJDUUJRWE53MWwzSExsUUNwYzFwcmg3SFRjd0I3aFVPUVJGY2I2UGk4QWc2QQ?oc=5",
+      "pubDate": "2026-12-29 21:00:00",
+      "author": "Chosunbiz",
+      "summary": "Lithium price plunge weighs on Korean cathode makers' earnings Chosunbiz",
+      "lang": "en",
+      "source": "Chosunbiz",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2408994123",
+      "title": "12月29日碳酸锂期货收盘下跌0.4%，报84380元_综合资讯 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJV1IybW1ZVjJNVktjV19YcTMtdnIxSDczNXFxMW56d1lHSUxEek04SjVPTFduYVhpejBwbzlYZ0tQWDVHRVkwc1RTWVhzaEozSjJ1RGlaTmk0aFRBaUxrTEFCeUo?oc=5",
+      "pubDate": "2026-12-29 07:31:25",
+      "author": "证券之星",
+      "summary": "12月29日碳酸锂期货收盘下跌0.4%，报84380元_综合资讯 证券之星",
+      "lang": "zh",
+      "source": "证券之星",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": -0.3333333333333333
+    },
+    {
+      "id": "2043666152",
+      "title": "SQM (NYSE:SQM) Stock Sees Modest Fair Value Cut As Lithium Price Caution Hits Targets - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWVGT01xbDFCLVM4ZXNJajRnWS1VTmlXTkR0bVJjRkxDZWRTa3VkWHhfOEpwbUsxN2ZTOVVxNVp4aE5QZ0NWRTU5b0FnV1M4WFRZMXd3N2V4QkJZSU5RS3dqaUhWZnhGWDJEUEowazR0Szh5d044bVl4MTNjSVpDRm50a3hkLUVDa05uRmdjR2JQUQ?oc=5",
+      "pubDate": "2026-12-29 04:21:00",
+      "author": "Yahoo Finance",
+      "summary": "SQM (NYSE:SQM) Stock Sees Modest Fair Value Cut As Lithium Price Caution Hits Targets Yahoo Finance",
+      "lang": "en",
+      "source": "Yahoo Finance",
+      "categories": [
+        "macro"
+      ],
+      "sentiment": 0.3333333333333333
+    },
+    {
+      "id": "2678488679",
+      "title": "SMM Lithium Flash | Nigeria clears transfer of three lithium mining leases to Chariot venture, including Fonlo main pit - Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQT2JqOVppWWVEaVBoZFJYSDhndlRkM3pNNkEydngzSkNzZUVNQko0MHZXbFFRQ0JoRlNOelJHcUJEZmMzbGQ4THZjTE5xZGJ2QzJwMTJNYjVqcktUZnNrSm5hWHNoUlV6bWNvcFd6b2NOOXVLbVY5Q285Y19wRDRXaFBNekl3ODBnYnhnNDNISWFMa3RaOVZyazJabXhmRWpDdW5vWXJQU1BVRzdxV3NmSjZJYWFVZTBxdF83aGtYUWxUOEFHN2U1X3NpQUdyaDl0N2xMTHJzZ1pfMHA2cHd4YjV1RVJOTDJQTXhQMnRZeDNNaXZKbG1ScmtESGdoMVRBMzJ1NmxJOXdyS0cxRjEwdHlBemhkV0FGaUtj?oc=5",
+      "pubDate": "2026-12-29 01:22:00",
+      "author": "Shanghai Metals Market",
+      "summary": "SMM Lithium Flash | Nigeria clears transfer of three lithium mining leases to Chariot venture, including Fonlo main pit Shanghai Metals Market",
+      "lang": "en",
+      "source": "Shanghai Metals Market",
+      "categories": [
+        "supply",
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
       "id": "405311771",
       "title": "【碳酸锂现货价格-1800元/吨，富宝电池级碳酸锂报87900元/吨】_期市动态 - 中金在线",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ydXV6THVYYjhlSlFwcFpqdXRoNkJnQ2NNN2NEcnNyVTdIbWJtSmJtV29SUzJ3QUs3ajVibENTaWxKRGY3a25sUEpQaUUyandWWGdGUHA1OTNDaXJ3cUNiTWpoRWhhQzcwcG1kLUZB?oc=5",
@@ -109041,20 +109112,6 @@
       "pubDate": "2026-12-27 18:52:00",
       "author": "上海有色金属网",
       "summary": "内盘金属普跌 多晶硅跳涨 沪锡、碳酸锂氢氧化锂领跌 沪铝沪银跟跌【SMM日评】 上海有色金属网",
-      "lang": "zh",
-      "source": "上海有色金属网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2120670661",
-      "title": "内盘金属多飘绿 沪铝、碳酸锂领跌 金银铂钯齐落 多晶硅逆势走强【SMM午评】 - 上海有色金属网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wcXhNdUIyZVNRNkhPMXJsbExqMW9RQ3dKcnR3U0oxWFdTUEJCNHhKOElKeTRBV3lOTVFrd3pXVTJWMkU3T3JoTFN6NTFMVHVkVDhtWVFJVWpIVEszdE1URm92QXZGd2I1T1N0Tnc3V0xCZw?oc=5",
-      "pubDate": "2026-12-27 14:30:00",
-      "author": "上海有色金属网",
-      "summary": "内盘金属多飘绿 沪铝、碳酸锂领跌 金银铂钯齐落 多晶硅逆势走强【SMM午评】 上海有色金属网",
       "lang": "zh",
       "source": "上海有色金属网",
       "categories": [
@@ -109091,41 +109148,12 @@
       "sentiment": 0
     },
     {
-      "id": "3429169774",
-      "title": "【仓单】12月24日广期所碳酸锂期货仓单较上一日下降220手 - 同花顺财经",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUZ2FfdmV1QnhyT2Y3TVM2aXFKODZuWVBGUjdRYm1vQXRfZkZIeDBYT3NQVzFNdzQyYWJQYnRuTlgtcXl2NVJLR09UVGo0OHlfTkw2azZHUTNIc2VqOFVjYVZ3?oc=5",
-      "pubDate": "2026-12-25 05:55:48",
-      "author": "同花顺财经",
-      "summary": "【仓单】12月24日广期所碳酸锂期货仓单较上一日下降220手 同花顺财经",
-      "lang": "zh",
-      "source": "同花顺财经",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1953430952",
-      "title": "China's Lithium Carbonate Output Declines, Prices and Inventory Show Mixed Trends - Shanghai Metals Market",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaFJOczc4bV9qb1lxRm9ZdWpBUXg3aG5sYlZydll5MFNwYVhSb3JDYnE1VUZJMFdsRHdNRzhfUEZUdF9kS2Z0Si1BeWxIeDFaV0liUVl5a0M2Tm5hQ0VrNjNqNVE2ZDU4bUltLUdmaWp4RjNSNHRvcFg2OTB5TW05YjBpVmtrWTREWHRLRnFqOU1lbHR1SHQteE0tTTdlUS1ydnhlVFBEVUh5VkI3elRVeDE0SExLcHZ1THBOQjJ4ektJUWl5ZDd2TV9CbVBNWHFUVDFLSmNsZnhnQk5uTHp1MHJXa29EZVlWTFE?oc=5",
-      "pubDate": "2026-12-24 08:32:00",
-      "author": "Shanghai Metals Market",
-      "summary": "China's Lithium Carbonate Output Declines, Prices and Inventory Show Mixed Trends Shanghai Metals Market",
-      "lang": "en",
-      "source": "Shanghai Metals Market",
-      "categories": [
-        "supply",
-        "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2159905718",
-      "title": "碳酸锂期货主力合约日内跌幅达3% - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tZkVIQTdyRFg3NWxHMk0tNG9fM1ZpYnlWNVBsSDVyN3R3VnNORDhWQk1pM1lPT1JTRlo3SDdLbjlhYnhPZWVBWDQxa1hSaXhlNElWWHFpSlJTQ3UzN1dhcg?oc=5",
-      "pubDate": "2026-12-24 08:03:45",
+      "id": "233016532",
+      "title": "盟固利：拟开展碳酸锂等期货套期保值业务 保证金上限3亿元 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ1E5cGozaW5BckVLS0Y1S0FhZHIzS3h2UFMwQjFtRU94X0ZGUEdPbzhWZ2RzZnhNa3l3MzdCRV9hTzRZc3hZYktoLTJ5THg4SUN5d29qdTBvM2thMWl3TnlHTFBCQQ?oc=5",
+      "pubDate": "2026-12-25 10:40:45",
       "author": "东方财富",
-      "summary": "碳酸锂期货主力合约日内跌幅达3% 东方财富",
+      "summary": "盟固利：拟开展碳酸锂等期货套期保值业务 保证金上限3亿元 东方财富",
       "lang": "zh",
       "source": "东方财富",
       "categories": [
@@ -109134,26 +109162,12 @@
       "sentiment": 0
     },
     {
-      "id": "4149718615",
-      "title": "【仓单】12月23日广期所碳酸锂期货仓单较上一日下降32手 - 同花顺财经",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96RXpRdUxjLXFKMGZVbnZJQXRkeENZeVkwMExwY0xSQzJwU19OUm9Ja0pNRl9SVlZaVUVYQm0wWi1lS2tIS0pYOTZtM2lHVnc2VkhXV2lrRUZGWHhGUXFRdDVB?oc=5",
-      "pubDate": "2026-12-24 07:27:24",
+      "id": "3429169774",
+      "title": "【仓单】12月24日广期所碳酸锂期货仓单较上一日下降220手 - 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUZ2FfdmV1QnhyT2Y3TVM2aXFKODZuWVBGUjdRYm1vQXRfZkZIeDBYT3NQVzFNdzQyYWJQYnRuTlgtcXl2NVJLR09UVGo0OHlfTkw2azZHUTNIc2VqOFVjYVZ3?oc=5",
+      "pubDate": "2026-12-25 05:55:48",
       "author": "同花顺财经",
-      "summary": "【仓单】12月23日广期所碳酸锂期货仓单较上一日下降32手 同花顺财经",
-      "lang": "zh",
-      "source": "同花顺财经",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "1072894408",
-      "title": "【持仓分析】碳酸锂前20期商净空头持仓上升 - 同花顺财经",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iTkI1MHJqNHBvQk5hYzZ1d0J0Q3dDaktRaFZtcnY1aGs2SjVpTFJpT1FqQ1d4UDBHcTdnckpPNDlDcG1TTW1EbDM0eXdfMzNLOUxJNF9lcm5hdW9OZGpPQnBn?oc=5",
-      "pubDate": "2026-12-24 04:37:04",
-      "author": "同花顺财经",
-      "summary": "【持仓分析】碳酸锂前20期商净空头持仓上升 同花顺财经",
+      "summary": "【仓单】12月24日广期所碳酸锂期货仓单较上一日下降220手 同花顺财经",
       "lang": "zh",
       "source": "同花顺财经",
       "categories": [
@@ -109218,18 +109232,18 @@
       "sentiment": 0
     },
     {
-      "id": "1954583329",
-      "title": "Albemarle Abandons Kemerton Restart Amid Lithium Price Weakness - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb2E1bkduN0hMMkE0MkNmLTl5bzNtRmNPdDBNT0VQUktLTHFjZ1ZaOVJRQ3p0OU85eURnTG5GUTBxbGlZd0lyY19WdUNOOVh5YWxlaUZxaUN4Qi1qenpWVlhCMU85V1VEUkdxcy05SDJ2YWRVUUhRSE1HbF9IbnpSOThRZU8wcXpRSXc5SmVMNVJQM1Y2NEl0V1l6Zw?oc=5",
-      "pubDate": "2026-12-10 08:00:00",
-      "author": "Nasdaq",
-      "summary": "Albemarle Abandons Kemerton Restart Amid Lithium Price Weakness Nasdaq",
-      "lang": "en",
-      "source": "Nasdaq",
+      "id": "2139041917",
+      "title": "锁定碳酸锂长协订单，供应链更安全 - 人民日报",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0NURmhVOWE0M1ZKMlVVQVlvdVA4S2luTTA0SDl4MkZUMWllYzRucW9TYTBRVGdoeGFWaFhYeF9rRTd6SDM0ck1WV0pQakZPdHRVNklMY2stVkVzRkl1RFBXdFFuM3NtMWN0UEpWSlhxbVpDNjNBbFZTcmJFRUd5LQ?oc=5",
+      "pubDate": "2026-12-07 08:00:00",
+      "author": "人民日报",
+      "summary": "锁定碳酸锂长协订单，供应链更安全 人民日报",
+      "lang": "zh",
+      "source": "人民日报",
       "categories": [
-        "demand"
+        "supply"
       ],
-      "sentiment": 0.3333333333333333
+      "sentiment": 0
     },
     {
       "id": "3425996089",
@@ -109255,21 +109269,6 @@
       "lang": "en",
       "source": "Psychiatry Online",
       "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3454515664",
-      "title": "Lithium Mining in Australia - International Institute for Sustainable Development",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YbV9GSF9FUDF4M25PSEFtbzhYYV9RZ2gzdzgyMmF5a3BmclJRcy01d3h4TDdXT0FGWlliZDFrNERiR2VHajBBcU0xOXdRV01vYm5ST2F6UXcwblB4QzQ1cndRMTh4Q3V2NXhvVnRxWHp5d2s?oc=5",
-      "pubDate": "2026-09-15 15:14:30",
-      "author": "International Institute for Sustainable Development",
-      "summary": "Lithium Mining in Australia International Institute for Sustainable Development",
-      "lang": "en",
-      "source": "International Institute for Sustainable Development",
-      "categories": [
-        "supply",
         "demand"
       ],
       "sentiment": 0
@@ -109333,8 +109332,8 @@
   "sourceStatus": [
     {
       "label": "期货主力",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "现货参考",
@@ -109348,63 +109347,63 @@
     },
     {
       "label": "股价 赣锋锂业",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 天齐锂业",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 盐湖股份",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 宁德时代",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 赣锋锂业H",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 天齐锂业H",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 Albemarle",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "股价 SQM",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "宏观 美元指数",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "宏观 沪深300",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "宏观 纳斯达克",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     },
     {
       "label": "宏观 NYMEX原油",
-      "ok": true,
-      "message": "成功"
+      "ok": false,
+      "message": "fetch failed"
     }
   ]
 }
