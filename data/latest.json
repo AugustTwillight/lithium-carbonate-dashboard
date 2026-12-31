@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:01:08.167Z",
+  "generatedAt": "2026-12-31T15:35:07.050Z",
   "futures": {
     "secid": "225.lc2705",
     "name": "碳酸锂2705",
@@ -7,7 +7,7 @@
     "price": 86200,
     "changePct": 0.63,
     "volume": 195533,
-    "amount": 16820321024,
+    "amount": 16820320980,
     "contract": "lc2705",
     "klines": [
       {
@@ -1841,7 +1841,7 @@
         "h": 87380,
         "l": 85040,
         "v": 195533,
-        "amount": 16820321024,
+        "amount": 16820320980,
         "amp": 2.73,
         "chg": 0.63,
         "delta": 540
@@ -54593,10 +54593,10 @@
       "name": "美国雅保",
       "code": "ALB",
       "role": "国际锂业",
-      "price": 79.56,
-      "changePct": -2.51,
-      "volume": 2011548,
-      "amount": 161003652,
+      "price": 81.275,
+      "changePct": 2.16,
+      "volume": 230201,
+      "amount": 18696835,
       "klines": [
         {
           "d": "2024-01-02",
@@ -63621,6 +63621,18 @@
           "amp": 3.14,
           "chg": -2.51,
           "delta": -2.05
+        },
+        {
+          "d": "2026-12-31",
+          "o": 80.54,
+          "c": 81.275,
+          "h": 81.85,
+          "l": 80.54,
+          "v": 230201,
+          "amount": 18696835,
+          "amp": 1.65,
+          "chg": 2.16,
+          "delta": 1.715
         }
       ]
     },
@@ -63630,10 +63642,10 @@
       "name": "智利矿业化工",
       "code": "SQM",
       "role": "国际锂业",
-      "price": 46.81,
-      "changePct": -1.78,
-      "volume": 500423,
-      "amount": 23548333,
+      "price": 47.48,
+      "changePct": 1.43,
+      "volume": 48092,
+      "amount": 2282001,
       "klines": [
         {
           "d": "2024-01-02",
@@ -72658,6 +72670,18 @@
           "amp": 2.68,
           "chg": -1.78,
           "delta": -0.85
+        },
+        {
+          "d": "2026-12-31",
+          "o": 47.25,
+          "c": 47.48,
+          "h": 47.71,
+          "l": 47.12,
+          "v": 48092,
+          "amount": 2282001,
+          "amp": 1.26,
+          "chg": 1.43,
+          "delta": 0.67
         }
       ]
     }
@@ -72668,9 +72692,9 @@
       "secid": "100.NDX",
       "name": "纳斯达克",
       "code": "NDX",
-      "price": 24729.82,
-      "changePct": -0.83,
-      "volume": 7001674496,
+      "price": 24478.57,
+      "changePct": -1.02,
+      "volume": 1597705584,
       "amount": 0,
       "klines": [
         {
@@ -81696,6 +81720,18 @@
           "amp": 1.74,
           "chg": -0.83,
           "delta": -206.51
+        },
+        {
+          "d": "2026-12-31",
+          "o": 24691.88,
+          "c": 24478.23,
+          "h": 24704.32,
+          "l": 24476.69,
+          "v": 1597705584,
+          "amount": 0,
+          "amp": 0.92,
+          "chg": -1.02,
+          "delta": -251.59
         }
       ]
     },
@@ -81704,9 +81740,9 @@
       "secid": "102.CL00Y",
       "name": "NYMEX原油",
       "code": "CL00Y",
-      "price": 79.64,
-      "changePct": 4.3,
-      "volume": 31942,
+      "price": 81.26,
+      "changePct": 6.42,
+      "volume": 114632,
       "amount": 0,
       "klines": [
         {
@@ -91000,14 +91036,14 @@
         {
           "d": "2026-12-31",
           "o": 77.43,
-          "c": 79.64,
-          "h": 79.71,
+          "c": 81.26,
+          "h": 81.64,
           "l": 77.19,
-          "v": 31942,
+          "v": 114632,
           "amount": 0,
-          "amp": 3.3,
-          "chg": 4.3,
-          "delta": 3.28
+          "amp": 5.83,
+          "chg": 6.42,
+          "delta": 4.9
         }
       ]
     },
@@ -91016,8 +91052,8 @@
       "secid": "100.UDI",
       "name": "美元指数",
       "code": "UDI",
-      "price": 107.05,
-      "changePct": 0.06,
+      "price": 107.2,
+      "changePct": 0.2,
       "volume": 0,
       "amount": 0,
       "klines": [
@@ -93652,14 +93688,14 @@
         {
           "d": "2024-11-01",
           "o": 103.88,
-          "c": 104.28,
+          "c": 104.32,
           "h": 104.35,
           "l": 103.67,
           "v": 0,
           "amount": 0,
           "amp": 0.65,
-          "chg": 0.37,
-          "delta": 0.38
+          "chg": 0.4,
+          "delta": 0.42
         },
         {
           "d": "2024-11-04",
@@ -93670,8 +93706,8 @@
           "v": 0,
           "amount": 0,
           "amp": 0.39,
-          "chg": -0.36,
-          "delta": -0.38
+          "chg": -0.4,
+          "delta": -0.42
         },
         {
           "d": "2024-11-05",
@@ -94780,14 +94816,14 @@
         {
           "d": "2025-03-13",
           "o": 103.59,
-          "c": 103.86,
+          "c": 103.83,
           "h": 104.08,
           "l": 103.51,
           "v": 0,
           "amount": 0,
           "amp": 0.55,
-          "chg": 0.26,
-          "delta": 0.27
+          "chg": 0.23,
+          "delta": 0.24
         },
         {
           "d": "2025-03-14",
@@ -94798,8 +94834,8 @@
           "v": 0,
           "amount": 0,
           "amp": 0.51,
-          "chg": -0.13,
-          "delta": -0.13
+          "chg": -0.1,
+          "delta": -0.1
         },
         {
           "d": "2025-03-17",
@@ -100420,14 +100456,14 @@
         {
           "d": "2026-12-31",
           "o": 106.95,
-          "c": 107.05,
-          "h": 107.08,
-          "l": 106.93,
+          "c": 107.2,
+          "h": 107.33,
+          "l": 106.89,
           "v": 0,
           "amount": 0,
-          "amp": 0.14,
-          "chg": 0.06,
-          "delta": 0.06
+          "amp": 0.41,
+          "chg": 0.2,
+          "delta": 0.21
         }
       ]
     },
@@ -109170,12 +109206,124 @@
   ],
   "news": [
     {
-      "id": "2110275653",
-      "title": "易主一个多月后 上市公司拟剥离连亏碳酸锂业务！ - 上海有色金属网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZemtuWGtQSzZCZUR2MXJ6aGs5OG9wT3NLdUNKTGp0akdYNUY2ZndDU3RhZHVlbHFESVpxTTNGYjVKclVrWHVjN2JseXVSRWdhSGZSa1Q4ektKdmdUMG12a09VeUlMNmRrQjV1ay1IdkIzUQ?oc=5",
-      "pubDate": "2026-12-30 02:02:42",
+      "id": "2794057169",
+      "title": "上期所、广期所同日修订业务规则 1 月 1 日起实施 - 中国经营网",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03UVhQdG1uVnZfMmJfWFdNVnJRNzVPZk5xSGxhNlpvUVN3TS1XM3gtLXV5N2FrUlhpbmFfUEZQUHlrSUFxVnN5OTNoQlBWdkxhblJoNG10dURaNTdrVTFnZ1Rn?oc=5",
+      "pubDate": "2026-12-31 00:42:00",
+      "author": "中国经营网",
+      "summary": "上期所、广期所同日修订业务规则 1 月 1 日起实施 中国经营网",
+      "lang": "zh",
+      "source": "中国经营网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "370891885",
+      "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies - Global Voices",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTXBKMGt3cHczeUdLWndkOHhKOXRaSkJjVkllTkVFSW85bXU1aXFlQzlpLVNyMVQtUFdYQ3NCOEpVdGt5WER2ZVlUTHhGQ1BxRW1RTTBqdW1qaGJ1eXZHc2FvZTJfaFh3NlUxRGptZlQtQTNpMVZRUTl4Y3c3d19zWHBTd2haQW9oLWthN01WUFNEQnFqclk0X1hoY2tDeTlhOTFSb01PTXhFLU1rVTdQMk5YZEVNMGNBaXJvdlozSEJUYng1OE0weV9B?oc=5",
+      "pubDate": "2026-12-30 20:14:02",
+      "author": "Global Voices",
+      "summary": "A community fighting over lithium mining in Portugal is using social media to gain new allies Global Voices",
+      "lang": "en",
+      "source": "Global Voices",
+      "categories": [
+        "supply"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "676657378",
+      "title": "大中矿业：全资子公司取得加达锂矿采矿权证及采矿许可证 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93Uk5pS3JNTDlkVWxOcXdaSFRHQ1BPOXJBMDdMcVlkSkozTGprQVNWTDhnLWFjTDQxdzZBc2Z0bzlfZWFxWG51cXU5UjVRcnBkSVg2OWpsMFBFNkZMZkpBWkJDUQ?oc=5",
+      "pubDate": "2026-12-30 19:53:22",
+      "author": "东方财富",
+      "summary": "大中矿业：全资子公司取得加达锂矿采矿权证及采矿许可证 东方财富",
+      "lang": "zh",
+      "source": "东方财富",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "267778119",
+      "title": "Royalties to be phased in for eligible lithium mining projects - LakelandToday.ca",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaG5QQkdCR1lYR2c3RXlOcUVzOWw4eFBHZGJjY2pIMEpNR0tZOVRqSTFLZTlxMHlmajJ2Mk92ZGRXZVBZTzFLWUxGczNEZkRWVEhZRDd0cFZQVThhaWdIY3o2ZWlUTzAzeTktYndRZHJnM0YxODlIS2RKb0RPemxicVAxRjMtN3daamYwSTJtR1J0Wl9SWkRFaFd4T0pwaU1PWDVDcm1VRTUtZmpzb21vVGVIaw?oc=5",
+      "pubDate": "2026-12-30 17:00:00",
+      "author": "LakelandToday.ca",
+      "summary": "Royalties to be phased in for eligible lithium mining projects LakelandToday.ca",
+      "lang": "en",
+      "source": "LakelandToday.ca",
+      "categories": [
+        "supply"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1522956509",
+      "title": "大中矿业(001203.SZ)子公司取得加达锂矿采矿权及采矿许可证 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wS1BQYXZRdEV0SnVQVE90dDRmSloyaHJ6aUJXdjU1bk9KakdQSzVVTy1mQWp2Y2hTQXZUU2NxekdvRWk3MklUWGQxUkw?oc=5",
+      "pubDate": "2026-12-30 13:03:38",
+      "author": "凤凰网",
+      "summary": "大中矿业(001203.SZ)子公司取得加达锂矿采矿权及采矿许可证 凤凰网",
+      "lang": "zh",
+      "source": "凤凰网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1332036357",
+      "title": "大中矿业：全资子公司取得加达锂矿采矿权证及采矿许可证 - 大河财立方",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNQjVzeHF5R3hIOGFuM2FIeTFCSExVQ01vQUF2SkxSaC04cmhCQVpKeXl6cWZ2NDJiNzJERjhZckk1SHhSX2VaNWdKQzBFMzdGX2tz?oc=5",
+      "pubDate": "2026-12-30 11:46:48",
+      "author": "大河财立方",
+      "summary": "大中矿业：全资子公司取得加达锂矿采矿权证及采矿许可证 大河财立方",
+      "lang": "zh",
+      "source": "大河财立方",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2221557678",
+      "title": "大中矿业：全资子公司取得加达锂矿采矿许可证，开采规模260万吨/年_股市直击 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXMW5kb0xocDZwYmpBa0ppYjc4MG5YNDFMVzBGd0xPd0FLMktfNTlJV2FhdDlsMUIwVnF1NHNkSXl5R0lvOURkSG9IRFNKaVJ5TTR5dUxxOURkVkp0RlRESjRR?oc=5",
+      "pubDate": "2026-12-30 11:46:33",
+      "author": "证券之星",
+      "summary": "大中矿业：全资子公司取得加达锂矿采矿许可证，开采规模260万吨/年_股市直击 证券之星",
+      "lang": "zh",
+      "source": "证券之星",
+      "categories": [
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3520386714",
+      "title": "A股三大指数午后集体转涨 锂矿概念等涨幅居前 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YMnBIcFFPM2JzVjhMdGVySEhzMzVndU5QTWVsT3N5bjRiaXE3d3M4OFRsdHhoQS10WXZ6andGSnctbXljYkxvUTE4TlZhUnBhUDVnaWdCMkxqNHZxMkVOVkVB?oc=5",
+      "pubDate": "2026-12-30 05:25:46",
+      "author": "证券之星",
+      "summary": "A股三大指数午后集体转涨 锂矿概念等涨幅居前 证券之星",
+      "lang": "zh",
+      "source": "证券之星",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2016706586",
+      "title": "康普化学拟开展铜、碳酸锂、锌期货套期保值业务 - 上海有色金属网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TZ2F2WFBxWVdFdmtTRGJyVmtuSUVoR0RrRDJ4ekpqT2UwTF96VWQ2LURqY3AwMDhhRjB1YzQ5Z18teThGZXV3VkhMXzE1b0VYQllBdEo0V29FaER6elBaMG1OMDZDMGFBQWhWaXJ0NjRqdw?oc=5",
+      "pubDate": "2026-12-30 05:25:03",
       "author": "上海有色金属网",
-      "summary": "易主一个多月后 上市公司拟剥离连亏碳酸锂业务！ 上海有色金属网",
+      "summary": "康普化学拟开展铜、碳酸锂、锌期货套期保值业务 上海有色金属网",
       "lang": "zh",
       "source": "上海有色金属网",
       "categories": [
@@ -109184,32 +109332,18 @@
       "sentiment": 0
     },
     {
-      "id": "2968952791",
-      "title": "Lithium price plunge weighs on Korean cathode makers' earnings - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONHdrTENEU0UwTGxCbWM0a3dXMk8xLXNQUkcxMXllcE1fVnFZRXhidDBBWFhLSW1GdXNfSEQxVmQydlVIVGNLdEstc01vT3NKZWh3MHZZWEJETjlDX1R6bGdWYnB0SnltQlJuTzVVVU9SMXQzQWhZVUpyTndRYW1YQ2lR0gGWAUFVX3lxTE5rNXhnUmM4WC02enBxR0xRbkNlNmUxdng5eFRZdWw3eDhTY1h0Q2dadjdyQzdmb0txSU5OcGlGTFhTeXNDOTlBcWsxNTUweHdFcnhMZTlUbGVIQ0tiUFJfMlM1V3JsRXhadEJDUUJRWE53MWwzSExsUUNwYzFwcmg3SFRjd0I3aFVPUVJGY2I2UGk4QWc2QQ?oc=5",
-      "pubDate": "2026-12-29 21:00:00",
-      "author": "Chosunbiz",
-      "summary": "Lithium price plunge weighs on Korean cathode makers' earnings Chosunbiz",
-      "lang": "en",
-      "source": "Chosunbiz",
+      "id": "763813509",
+      "title": "【数据分析】碳酸锂产业链库存情况分析 - 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93bHpFb3NXQTBuZUI2LWJadjdmQ2N4SjkwNW9EMXRTcXJUN2t3S2FzTFN4dnR4Y1JQOG41SDdSMXVGWi1QbjZYbDNoQ2ZnbWdBUEV6YXhDZkxnSnF4SE1mbFRB?oc=5",
+      "pubDate": "2026-12-29 10:24:05",
+      "author": "同花顺财经",
+      "summary": "【数据分析】碳酸锂产业链库存情况分析 同花顺财经",
+      "lang": "zh",
+      "source": "同花顺财经",
       "categories": [
-        "demand"
+        "supply"
       ],
       "sentiment": 0
-    },
-    {
-      "id": "2408994123",
-      "title": "12月29日碳酸锂期货收盘下跌0.4%，报84380元_综合资讯 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJV1IybW1ZVjJNVktjV19YcTMtdnIxSDczNXFxMW56d1lHSUxEek04SjVPTFduYVhpejBwbzlYZ0tQWDVHRVkwc1RTWVhzaEozSjJ1RGlaTmk0aFRBaUxrTEFCeUo?oc=5",
-      "pubDate": "2026-12-29 07:31:25",
-      "author": "证券之星",
-      "summary": "12月29日碳酸锂期货收盘下跌0.4%，报84380元_综合资讯 证券之星",
-      "lang": "zh",
-      "source": "证券之星",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": -0.3333333333333333
     },
     {
       "id": "2043666152",
@@ -109226,57 +109360,14 @@
       "sentiment": 0.3333333333333333
     },
     {
-      "id": "2678488679",
-      "title": "SMM Lithium Flash | Nigeria clears transfer of three lithium mining leases to Chariot venture, including Fonlo main pit - Shanghai Metals Market",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQT2JqOVppWWVEaVBoZFJYSDhndlRkM3pNNkEydngzSkNzZUVNQko0MHZXbFFRQ0JoRlNOelJHcUJEZmMzbGQ4THZjTE5xZGJ2QzJwMTJNYjVqcktUZnNrSm5hWHNoUlV6bWNvcFd6b2NOOXVLbVY5Q285Y19wRDRXaFBNekl3ODBnYnhnNDNISWFMa3RaOVZyazJabXhmRWpDdW5vWXJQU1BVRzdxV3NmSjZJYWFVZTBxdF83aGtYUWxUOEFHN2U1X3NpQUdyaDl0N2xMTHJzZ1pfMHA2cHd4YjV1RVJOTDJQTXhQMnRZeDNNaXZKbG1ScmtESGdoMVRBMzJ1NmxJOXdyS0cxRjEwdHlBemhkV0FGaUtj?oc=5",
-      "pubDate": "2026-12-29 01:22:00",
-      "author": "Shanghai Metals Market",
-      "summary": "SMM Lithium Flash | Nigeria clears transfer of three lithium mining leases to Chariot venture, including Fonlo main pit Shanghai Metals Market",
-      "lang": "en",
-      "source": "Shanghai Metals Market",
-      "categories": [
-        "supply",
-        "macro"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "405311771",
-      "title": "【碳酸锂现货价格-1800元/吨，富宝电池级碳酸锂报87900元/吨】_期市动态 - 中金在线",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ydXV6THVYYjhlSlFwcFpqdXRoNkJnQ2NNN2NEcnNyVTdIbWJtSmJtV29SUzJ3QUs3ajVibENTaWxKRGY3a25sUEpQaUUyandWWGdGUHA1OTNDaXJ3cUNiTWpoRWhhQzcwcG1kLUZB?oc=5",
-      "pubDate": "2026-12-28 10:17:02",
-      "author": "中金在线",
-      "summary": "【碳酸锂现货价格-1800元/吨，富宝电池级碳酸锂报87900元/吨】_期市动态 中金在线",
+      "id": "1961711991",
+      "title": "锂矿概念回落，金圆股份逼近跌停 - 雪球",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVFljSm5hcHJWaS1lQ1lxODdpUUNJd3V4TTBBRlliWnBvSlVkaFBHQTZxVDhGTVpuNkd6amIxcm1PV2lYZlF6VEkyX00zZnJvcEJ1UldRdllXVnAtLTFDcHRUbExjQlVXWUtvclZNcmJpbU1WeTdPdHFWblI0SS04OG93SjN6bl9Xd3ZJdzFyRVlzLVo1cHl2Qnp1NA?oc=5",
+      "pubDate": "2026-12-29 02:14:10",
+      "author": "雪球",
+      "summary": "锂矿概念回落，金圆股份逼近跌停 雪球",
       "lang": "zh",
-      "source": "中金在线",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3929560641",
-      "title": "内盘金属普跌 多晶硅跳涨 沪锡、碳酸锂氢氧化锂领跌 沪铝沪银跟跌【SMM日评】 - 上海有色金属网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oMjFXaWlCZDNBTEFmT3kwZ2IzM1pXZkQ2bEZLZXhJMUlhUEpoVFJQWXBmcWRrR0dqYzIzZFFPRThQV0dwdVJSUmZkNkZHNnhVY3cyLTM3QmxtclhKdEVvVEtBYjlKVEYxSFE0QmZ1Zlhldw?oc=5",
-      "pubDate": "2026-12-27 18:52:00",
-      "author": "上海有色金属网",
-      "summary": "内盘金属普跌 多晶硅跳涨 沪锡、碳酸锂氢氧化锂领跌 沪铝沪银跟跌【SMM日评】 上海有色金属网",
-      "lang": "zh",
-      "source": "上海有色金属网",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "697486836",
-      "title": "*ST威领拟剥离持续亏损的碳酸锂冶炼业务 - 中国基金报",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0VEhZV3ZrOWRkVWstNXoxSHNRUUptQ0k2SzBqY2VWeDJTelVmUFF6aDVmZFplVVRCUDROVk5ieXNXUU1lUzVpX3Y3SzZvWEw0Tmh3NFk0Q1VUTlNuZXhmamo0c3hidzJfWkV3dmpvQVA0OG9FZGZhTy1B?oc=5",
-      "pubDate": "2026-12-26 11:21:00",
-      "author": "中国基金报",
-      "summary": "*ST威领拟剥离持续亏损的碳酸锂冶炼业务 中国基金报",
-      "lang": "zh",
-      "source": "中国基金报",
+      "source": "雪球",
       "categories": [
         "demand"
       ],
@@ -109291,34 +109382,6 @@
       "summary": "华友钴业溢价七成求购Andrada 离锂矿“控制权”还隔着全球锂业巨头SQM 东方财富",
       "lang": "zh",
       "source": "东方财富",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "233016532",
-      "title": "盟固利：拟开展碳酸锂等期货套期保值业务 保证金上限3亿元 - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ1E5cGozaW5BckVLS0Y1S0FhZHIzS3h2UFMwQjFtRU94X0ZGUEdPbzhWZ2RzZnhNa3l3MzdCRV9hTzRZc3hZYktoLTJ5THg4SUN5d29qdTBvM2thMWl3TnlHTFBCQQ?oc=5",
-      "pubDate": "2026-12-25 10:40:45",
-      "author": "东方财富",
-      "summary": "盟固利：拟开展碳酸锂等期货套期保值业务 保证金上限3亿元 东方财富",
-      "lang": "zh",
-      "source": "东方财富",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "3429169774",
-      "title": "【仓单】12月24日广期所碳酸锂期货仓单较上一日下降220手 - 同花顺财经",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUZ2FfdmV1QnhyT2Y3TVM2aXFKODZuWVBGUjdRYm1vQXRfZkZIeDBYT3NQVzFNdzQyYWJQYnRuTlgtcXl2NVJLR09UVGo0OHlfTkw2azZHUTNIc2VqOFVjYVZ3?oc=5",
-      "pubDate": "2026-12-25 05:55:48",
-      "author": "同花顺财经",
-      "summary": "【仓单】12月24日广期所碳酸锂期货仓单较上一日下降220手 同花顺财经",
-      "lang": "zh",
-      "source": "同花顺财经",
       "categories": [
         "demand"
       ],
@@ -109381,20 +109444,6 @@
       "sentiment": 0
     },
     {
-      "id": "2139041917",
-      "title": "锁定碳酸锂长协订单，供应链更安全 - 人民日报",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0NURmhVOWE0M1ZKMlVVQVlvdVA4S2luTTA0SDl4MkZUMWllYzRucW9TYTBRVGdoeGFWaFhYeF9rRTd6SDM0ck1WV0pQakZPdHRVNklMY2stVkVzRkl1RFBXdFFuM3NtMWN0UEpWSlhxbVpDNjNBbFZTcmJFRUd5LQ?oc=5",
-      "pubDate": "2026-12-07 08:00:00",
-      "author": "人民日报",
-      "summary": "锁定碳酸锂长协订单，供应链更安全 人民日报",
-      "lang": "zh",
-      "source": "人民日报",
-      "categories": [
-        "supply"
-      ],
-      "sentiment": 0
-    },
-    {
       "id": "3425996089",
       "title": "Can lithium mining take off in Europe? - Chemical &amp; Engineering News",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa01nb3B6SjJnSXo3ZzJDOXVMWlNsdm9VT0RzTjFFRGd6ankwc2U4OUtKMkwxWHVOZVphUU1sMFd2cFRPR2M2eF9ITG1qQldvbkQ5WTdIZjcycGlaNi1fT1NIc2VLMjN2eVhfQ0FZdlVZTE1NSWhnbUJIY1Ntd3hETm5DRVl5SzVQVHRzbGhuSmlCRVlYUFNmdlM0SQ?oc=5",
@@ -109417,20 +109466,6 @@
       "summary": "New Research Sheds Light on Lithium Carbonate Failures Psychiatry Online",
       "lang": "en",
       "source": "Psychiatry Online",
-      "categories": [
-        "demand"
-      ],
-      "sentiment": 0
-    },
-    {
-      "id": "2812563092",
-      "title": "长协订单成碳酸锂交易主流 - 人民日报",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTmRHZTMwUktuTTRTelEzeVFzSHR3amtEdUVQZXRNb1JIUk5xN2R2SzY0TjZINVAwSFV3YmtfaVplNGRIdlhMZjNhZDNmeFcwa3BONURUREVGQ19XY1BQRENxd3pGeXN5MXU0dHlRYkJfazBFZXFfSUhmeTg5SjVKMw?oc=5",
-      "pubDate": "2026-08-24 07:00:00",
-      "author": "人民日报",
-      "summary": "长协订单成碳酸锂交易主流 人民日报",
-      "lang": "zh",
-      "source": "人民日报",
       "categories": [
         "demand"
       ],
