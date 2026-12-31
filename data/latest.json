@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:59:28.094Z",
+  "generatedAt": "2026-12-31T00:23:45.219Z",
   "futures": {
     "secid": "225.lc2705",
     "name": "碳酸锂2705",
@@ -109019,7 +109019,290 @@
       ]
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "id": "2110275653",
+      "title": "易主一个多月后 上市公司拟剥离连亏碳酸锂业务！ - 上海有色金属网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZemtuWGtQSzZCZUR2MXJ6aGs5OG9wT3NLdUNKTGp0akdYNUY2ZndDU3RhZHVlbHFESVpxTTNGYjVKclVrWHVjN2JseXVSRWdhSGZSa1Q4ektKdmdUMG12a09VeUlMNmRrQjV1ay1IdkIzUQ?oc=5",
+      "pubDate": "2026-12-30 02:02:42",
+      "author": "上海有色金属网",
+      "summary": "易主一个多月后 上市公司拟剥离连亏碳酸锂业务！ 上海有色金属网",
+      "lang": "zh",
+      "source": "上海有色金属网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2968952791",
+      "title": "Lithium price plunge weighs on Korean cathode makers' earnings - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONHdrTENEU0UwTGxCbWM0a3dXMk8xLXNQUkcxMXllcE1fVnFZRXhidDBBWFhLSW1GdXNfSEQxVmQydlVIVGNLdEstc01vT3NKZWh3MHZZWEJETjlDX1R6bGdWYnB0SnltQlJuTzVVVU9SMXQzQWhZVUpyTndRYW1YQ2lR0gGWAUFVX3lxTE5rNXhnUmM4WC02enBxR0xRbkNlNmUxdng5eFRZdWw3eDhTY1h0Q2dadjdyQzdmb0txSU5OcGlGTFhTeXNDOTlBcWsxNTUweHdFcnhMZTlUbGVIQ0tiUFJfMlM1V3JsRXhadEJDUUJRWE53MWwzSExsUUNwYzFwcmg3SFRjd0I3aFVPUVJGY2I2UGk4QWc2QQ?oc=5",
+      "pubDate": "2026-12-29 21:00:00",
+      "author": "Chosunbiz",
+      "summary": "Lithium price plunge weighs on Korean cathode makers' earnings Chosunbiz",
+      "lang": "en",
+      "source": "Chosunbiz",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2408994123",
+      "title": "12月29日碳酸锂期货收盘下跌0.4%，报84380元_综合资讯 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJV1IybW1ZVjJNVktjV19YcTMtdnIxSDczNXFxMW56d1lHSUxEek04SjVPTFduYVhpejBwbzlYZ0tQWDVHRVkwc1RTWVhzaEozSjJ1RGlaTmk0aFRBaUxrTEFCeUo?oc=5",
+      "pubDate": "2026-12-29 07:31:25",
+      "author": "证券之星",
+      "summary": "12月29日碳酸锂期货收盘下跌0.4%，报84380元_综合资讯 证券之星",
+      "lang": "zh",
+      "source": "证券之星",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": -0.3333333333333333
+    },
+    {
+      "id": "2043666152",
+      "title": "SQM (NYSE:SQM) Stock Sees Modest Fair Value Cut As Lithium Price Caution Hits Targets - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWVGT01xbDFCLVM4ZXNJajRnWS1VTmlXTkR0bVJjRkxDZWRTa3VkWHhfOEpwbUsxN2ZTOVVxNVp4aE5QZ0NWRTU5b0FnV1M4WFRZMXd3N2V4QkJZSU5RS3dqaUhWZnhGWDJEUEowazR0Szh5d044bVl4MTNjSVpDRm50a3hkLUVDa05uRmdjR2JQUQ?oc=5",
+      "pubDate": "2026-12-29 04:21:00",
+      "author": "Yahoo Finance",
+      "summary": "SQM (NYSE:SQM) Stock Sees Modest Fair Value Cut As Lithium Price Caution Hits Targets Yahoo Finance",
+      "lang": "en",
+      "source": "Yahoo Finance",
+      "categories": [
+        "macro"
+      ],
+      "sentiment": 0.3333333333333333
+    },
+    {
+      "id": "2678488679",
+      "title": "SMM Lithium Flash | Nigeria clears transfer of three lithium mining leases to Chariot venture, including Fonlo main pit - Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQT2JqOVppWWVEaVBoZFJYSDhndlRkM3pNNkEydngzSkNzZUVNQko0MHZXbFFRQ0JoRlNOelJHcUJEZmMzbGQ4THZjTE5xZGJ2QzJwMTJNYjVqcktUZnNrSm5hWHNoUlV6bWNvcFd6b2NOOXVLbVY5Q285Y19wRDRXaFBNekl3ODBnYnhnNDNISWFMa3RaOVZyazJabXhmRWpDdW5vWXJQU1BVRzdxV3NmSjZJYWFVZTBxdF83aGtYUWxUOEFHN2U1X3NpQUdyaDl0N2xMTHJzZ1pfMHA2cHd4YjV1RVJOTDJQTXhQMnRZeDNNaXZKbG1ScmtESGdoMVRBMzJ1NmxJOXdyS0cxRjEwdHlBemhkV0FGaUtj?oc=5",
+      "pubDate": "2026-12-29 01:22:00",
+      "author": "Shanghai Metals Market",
+      "summary": "SMM Lithium Flash | Nigeria clears transfer of three lithium mining leases to Chariot venture, including Fonlo main pit Shanghai Metals Market",
+      "lang": "en",
+      "source": "Shanghai Metals Market",
+      "categories": [
+        "supply",
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "405311771",
+      "title": "【碳酸锂现货价格-1800元/吨，富宝电池级碳酸锂报87900元/吨】_期市动态 - 中金在线",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ydXV6THVYYjhlSlFwcFpqdXRoNkJnQ2NNN2NEcnNyVTdIbWJtSmJtV29SUzJ3QUs3ajVibENTaWxKRGY3a25sUEpQaUUyandWWGdGUHA1OTNDaXJ3cUNiTWpoRWhhQzcwcG1kLUZB?oc=5",
+      "pubDate": "2026-12-28 10:17:02",
+      "author": "中金在线",
+      "summary": "【碳酸锂现货价格-1800元/吨，富宝电池级碳酸锂报87900元/吨】_期市动态 中金在线",
+      "lang": "zh",
+      "source": "中金在线",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3929560641",
+      "title": "内盘金属普跌 多晶硅跳涨 沪锡、碳酸锂氢氧化锂领跌 沪铝沪银跟跌【SMM日评】 - 上海有色金属网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oMjFXaWlCZDNBTEFmT3kwZ2IzM1pXZkQ2bEZLZXhJMUlhUEpoVFJQWXBmcWRrR0dqYzIzZFFPRThQV0dwdVJSUmZkNkZHNnhVY3cyLTM3QmxtclhKdEVvVEtBYjlKVEYxSFE0QmZ1Zlhldw?oc=5",
+      "pubDate": "2026-12-27 18:52:00",
+      "author": "上海有色金属网",
+      "summary": "内盘金属普跌 多晶硅跳涨 沪锡、碳酸锂氢氧化锂领跌 沪铝沪银跟跌【SMM日评】 上海有色金属网",
+      "lang": "zh",
+      "source": "上海有色金属网",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "697486836",
+      "title": "*ST威领拟剥离持续亏损的碳酸锂冶炼业务 - 中国基金报",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0VEhZV3ZrOWRkVWstNXoxSHNRUUptQ0k2SzBqY2VWeDJTelVmUFF6aDVmZFplVVRCUDROVk5ieXNXUU1lUzVpX3Y3SzZvWEw0Tmh3NFk0Q1VUTlNuZXhmamo0c3hidzJfWkV3dmpvQVA0OG9FZGZhTy1B?oc=5",
+      "pubDate": "2026-12-26 11:21:00",
+      "author": "中国基金报",
+      "summary": "*ST威领拟剥离持续亏损的碳酸锂冶炼业务 中国基金报",
+      "lang": "zh",
+      "source": "中国基金报",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "294832450",
+      "title": "华友钴业溢价七成求购Andrada 离锂矿“控制权”还隔着全球锂业巨头SQM - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lMFBRb2dLWWNYUl9QazdQZTVGN2xkYkEzZklydUNXZk1BbXZzTEpua0pHcUUyNE1nQmRLdFhXT1ZEUVFEc1RodFZKdlpHNUtPT2RDRDdoU0loQlAyUHZ2MmlSazRvQQ?oc=5",
+      "pubDate": "2026-12-25 20:35:51",
+      "author": "东方财富",
+      "summary": "华友钴业溢价七成求购Andrada 离锂矿“控制权”还隔着全球锂业巨头SQM 东方财富",
+      "lang": "zh",
+      "source": "东方财富",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "233016532",
+      "title": "盟固利：拟开展碳酸锂等期货套期保值业务 保证金上限3亿元 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ1E5cGozaW5BckVLS0Y1S0FhZHIzS3h2UFMwQjFtRU94X0ZGUEdPbzhWZ2RzZnhNa3l3MzdCRV9hTzRZc3hZYktoLTJ5THg4SUN5d29qdTBvM2thMWl3TnlHTFBCQQ?oc=5",
+      "pubDate": "2026-12-25 10:40:45",
+      "author": "东方财富",
+      "summary": "盟固利：拟开展碳酸锂等期货套期保值业务 保证金上限3亿元 东方财富",
+      "lang": "zh",
+      "source": "东方财富",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3429169774",
+      "title": "【仓单】12月24日广期所碳酸锂期货仓单较上一日下降220手 - 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUZ2FfdmV1QnhyT2Y3TVM2aXFKODZuWVBGUjdRYm1vQXRfZkZIeDBYT3NQVzFNdzQyYWJQYnRuTlgtcXl2NVJLR09UVGo0OHlfTkw2azZHUTNIc2VqOFVjYVZ3?oc=5",
+      "pubDate": "2026-12-25 05:55:48",
+      "author": "同花顺财经",
+      "summary": "【仓单】12月24日广期所碳酸锂期货仓单较上一日下降220手 同花顺财经",
+      "lang": "zh",
+      "source": "同花顺财经",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "4256731783",
+      "title": "Lithium Carbonate CIF CJK (Fastmarkets) Futures - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUlhrOWx5dE5BdFpaSFNJTXJINVhoRnpBWGNzakNsdzMyWU00TjI3c0QwVWVzaUZyYWN4NXhuUzNLS3VsREo0dWFla29CblE2SjY2U0RGMDBoQjhEVGNqeW8yZG41aV8xZzBtVkgwdVdZa2NMS3pHbGYtUGliY3VnVjZCYlZfWEZyMmZPRm15eWpicnNRaFcw?oc=5",
+      "pubDate": "2026-12-23 11:56:50",
+      "author": "CME Group",
+      "summary": "Lithium Carbonate CIF CJK (Fastmarkets) Futures CME Group",
+      "lang": "en",
+      "source": "CME Group",
+      "categories": [
+        "macro"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "12231050",
+      "title": "Cronyism and co-option: The challenges facing Nigeria’s lithium mining industry - The New Humanitarian",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUdJVDdKQV8zOUlISFpSUm5kaW5PQ3M0Z0p2NEZkT2Rta3JaZEpPWTRGbXVTVFZKdFB2NHduS0JxMERqR19XMmVJRmNmTm9obm4tWEthQ3NTZHgwd0lHQ2VQSkhkY3BrMTdsZkdaVUJ5LUZTSUVPRDJqVVZOTGZNUWp3RFY3WEhEbEJiRWtKYlVvTm5INTkzc293SXdLVWZVeEZLUmF5M3ozUHU3Zi16OGoxbnBqR0tnV0l3?oc=5",
+      "pubDate": "2026-12-17 11:20:18",
+      "author": "The New Humanitarian",
+      "summary": "Cronyism and co-option: The challenges facing Nigeria’s lithium mining industry The New Humanitarian",
+      "lang": "en",
+      "source": "The New Humanitarian",
+      "categories": [
+        "supply"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1674226512",
+      "title": "Lithium’s next dependency: Who sets the price? - Benchmark Source",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWx3ZlBLWHlSR3lBdVBHdWtBOUFSdGdrV0NMWHJYdnNWR2xQWHA3YUF0Qm1EMXpOaDNJQ0FLakZlNWJON3I5akNGWnYxTUQyT2hnS0Mwb0VJLS00cmxhcURrbnoxTHlzY1IwVjZSZFpNNXgyeC1JSGNBZDVhaGtXMGJMRE5IZGNOQXdod2J3NFBkZw?oc=5",
+      "pubDate": "2026-12-11 08:00:00",
+      "author": "Benchmark Source",
+      "summary": "Lithium’s next dependency: Who sets the price? Benchmark Source",
+      "lang": "en",
+      "source": "Benchmark Source",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "1039556079",
+      "title": "COMMENTARY: Lithium has a double problem — price and pricing - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPalhRV0ZMaDJXdVFaeTlsVDNrSndYOU5QNHZIVUkxVkJUYVV3LW9vVURzU0Vlb3VTa1JPbFBaVEVDWDZwQW9ya1RwNnpJZ0lzT0hqYlNqa0EwLVdvUG5VMDFkTjFITHIyWGRBeU9TNVBPUGV1bEdlUHBUenNDclNNVUtQa1BNMEtfTVBmaml4VDlSeWt2T3Y1RmNoOTRCZDJUMjU0R1Z4RkJ4a0Z1MHc?oc=5",
+      "pubDate": "2026-12-11 08:00:00",
+      "author": "Reuters",
+      "summary": "COMMENTARY: Lithium has a double problem — price and pricing Reuters",
+      "lang": "en",
+      "source": "Reuters",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2139041917",
+      "title": "锁定碳酸锂长协订单，供应链更安全 - 人民日报",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0NURmhVOWE0M1ZKMlVVQVlvdVA4S2luTTA0SDl4MkZUMWllYzRucW9TYTBRVGdoeGFWaFhYeF9rRTd6SDM0ck1WV0pQakZPdHRVNklMY2stVkVzRkl1RFBXdFFuM3NtMWN0UEpWSlhxbVpDNjNBbFZTcmJFRUd5LQ?oc=5",
+      "pubDate": "2026-12-07 08:00:00",
+      "author": "人民日报",
+      "summary": "锁定碳酸锂长协订单，供应链更安全 人民日报",
+      "lang": "zh",
+      "source": "人民日报",
+      "categories": [
+        "supply"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3425996089",
+      "title": "Can lithium mining take off in Europe? - Chemical &amp; Engineering News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa01nb3B6SjJnSXo3ZzJDOXVMWlNsdm9VT0RzTjFFRGd6ankwc2U4OUtKMkwxWHVOZVphUU1sMFd2cFRPR2M2eF9ITG1qQldvbkQ5WTdIZjcycGlaNi1fT1NIc2VLMjN2eVhfQ0FZdlVZTE1NSWhnbUJIY1Ntd3hETm5DRVl5SzVQVHRzbGhuSmlCRVlYUFNmdlM0SQ?oc=5",
+      "pubDate": "2026-11-12 08:00:00",
+      "author": "Chemical &amp; Engineering News",
+      "summary": "Can lithium mining take off in Europe? Chemical & Engineering News",
+      "lang": "en",
+      "source": "Chemical &amp; Engineering News",
+      "categories": [
+        "supply"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3930659198",
+      "title": "New Research Sheds Light on Lithium Carbonate Failures - Psychiatry Online",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Hc2kybm1iNnV0d1UwTFpGbkZGRWh2TFFjNVB0ZnFEV2I5Q25TMm5BUmNDVjZrTkhWNHEtUjZtZzRYRkNnM091T29TNEdNazgxUVhvMGhQc004dExteFhaWTZabUs0YW1mdjVPU1Fqaw?oc=5",
+      "pubDate": "2026-09-20 03:00:19",
+      "author": "Psychiatry Online",
+      "summary": "New Research Sheds Light on Lithium Carbonate Failures Psychiatry Online",
+      "lang": "en",
+      "source": "Psychiatry Online",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "2812563092",
+      "title": "长协订单成碳酸锂交易主流 - 人民日报",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTmRHZTMwUktuTTRTelEzeVFzSHR3amtEdUVQZXRNb1JIUk5xN2R2SzY0TjZINVAwSFV3YmtfaVplNGRIdlhMZjNhZDNmeFcwa3BONURUREVGQ19XY1BQRENxd3pGeXN5MXU0dHlRYkJfazBFZXFfSUhmeTg5SjVKMw?oc=5",
+      "pubDate": "2026-08-24 07:00:00",
+      "author": "人民日报",
+      "summary": "长协订单成碳酸锂交易主流 人民日报",
+      "lang": "zh",
+      "source": "人民日报",
+      "categories": [
+        "demand"
+      ],
+      "sentiment": 0
+    },
+    {
+      "id": "3847838595",
+      "title": "USA: Boom in lithium mining across Nevada is violating the rights of Indigenous Peoples - Amnesty International",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd0JPb1I5eEswZlZwRHQtNm5XZDdIV2V0TVluUDNaT3pQY0VkQWJGZWduLWFoQUJhcXZaUnpRMXFNYUtrUEFNbl9ZY1VCWDB4dWZNbG9rR0t3Z2pPNW5QaGFEdnF2aGJSWXl2aUFOUWN6N2lPa09RNzI4OHVtZ0xKZU4tVmVScnJhMmtMSnU1dkxzbGdTUzZIWDJPSEE4UHdMSlltN3c2MWNhVnQ4VjhDd0pTX0VRNTNXYmc2UTFzR3VfanMxc3hSOUVfeEdIRWc?oc=5",
+      "pubDate": "2026-05-12 07:00:00",
+      "author": "Amnesty International",
+      "summary": "USA: Boom in lithium mining across Nevada is violating the rights of Indigenous Peoples Amnesty International",
+      "lang": "en",
+      "source": "Amnesty International",
+      "categories": [
+        "supply",
+        "demand"
+      ],
+      "sentiment": 0
+    }
+  ],
   "sources": [
     {
       "name": "东方财富行情接口",
